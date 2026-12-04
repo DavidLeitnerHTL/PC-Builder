@@ -1,5 +1,275 @@
 [
   {
+    "title": "SSDs: Chinas YMTC arbeitet am stärksten gegen den Speichermangel",
+    "date": "2026-12-04",
+    "category": "Hardware",
+    "description": "Gut für Samsung, SK Hynix & Co., schlecht für Endkunden: Preiserhöhungen sorgen für Rekordumsätze mit NAND-Flash-Speicher.",
+    "url": "https://www.heise.de/news/Speicher-fuer-SSDs-Flash-Hersteller-setzen-erstmals-100-Milliarden-US-Dollar-um-11549565.html?wt_mc=rss.red.ho.ho.rdf.beitrag.beitrag",
+    "image": "https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/3/9/6/1/shutterstock_1965137614-7e232482cc75d2b4.jpeg",
+    "source": "Heise"
+  },
+  {
+    "title": "Nvidia: Ransomware-Gang will Geschäftsgeheimnisse abgezogen haben",
+    "date": "2026-12-04",
+    "category": "Industrie",
+    "description": "Die Cybergang INC Ransom behauptet auf ihrer Leaksite im Darknet, große Mengen an vertraulichen Daten bei Nvidia kopiert zu haben.",
+    "url": "https://www.heise.de/news/Ransomware-Bande-behauptet-Datenklau-bei-Nvidia-11548968.html?wt_mc=rss.red.ho.ho.rdf.beitrag.beitrag",
+    "image": "https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/3/6/5/6/2026-12-04-Nvidia-Sicherheit-Problem-Aufmacher-38ba36ac37bee894.png",
+    "source": "Heise"
+  },
+  {
+    "title": "Freitag: Wero bald in mehr Online-Shops, Nvidia-Chef gesteht Fehler im US-Senat",
+    "date": "2026-12-04",
+    "category": "Industrie",
+    "description": "Verbreitung von Wero wächst + Senatoren-Kritik an Jensen Huang + Geldwäscher mit braver Buchhaltung + AOK mit Zwang zur Handy-App + FritzOS-Lückenfunde dank KI",
+    "url": "https://www.heise.de/news/Freitag-Wero-bald-in-mehr-Online-Shops-Nvidia-Chef-gesteht-Fehler-im-US-Senat-11548760.html?wt_mc=rss.red.ho.ho.rdf.beitrag.beitrag",
+    "image": "https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/3/5/5/2/friday-97be637b52399927.jpeg",
+    "source": "Heise"
+  },
+  {
+    "title": "Nvidias Jensen Huang räumt bei Anhörung möglichen Chip-Schmuggel nach China ein",
+    "date": "2026-12-04",
+    "category": "Industrie",
+    "description": "Im US-Senat musste der Nvidia-CEO seine Fehler erstmals öffentlich zugeben. Senatoren beider Parteien kritisieren Huang scharf und sprechen von Landesverrat.",
+    "url": "https://www.heise.de/news/Nvidias-Jensen-Huang-raeumt-bei-Anhoerung-moeglichen-Chip-Schmuggel-nach-China-ein-11548744.html?wt_mc=rss.red.ho.ho.rdf.beitrag.beitrag",
+    "image": "https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/3/5/4/4/Nvidia_Jensen_Huang_US-Senat-8e84765771d0da02.jpeg",
+    "source": "Heise"
+  },
+  {
+    "title": "Windows 11: Ein Relikt aus der CD/DVD-Ära legt aktuelle PCs lahm",
+    "date": "2026-12-04",
+    "category": "Software",
+    "description": "Selbst die vor 16 Jahren veröffentlichte Bildbearbeitungssoftware Adobe Photoshop Elements 9 kann einem aktuellen Windows 11 zum Verhängnis werden. Microsoft bestätigt Startprobleme nach der Installation von Windows-U...",
+    "url": "https://www.computerbase.de/news/apps/windows-11-alte-cd-dvd-brennertreiber-legen-aktuelle-pcs-lahm.100671/",
+    "image": null,
+    "source": "ComputerBase"
+  },
+  {
+    "title": "Cronos: Lazarus im Test: Benchmarks zum DLC eines der schönsten Spiele aus 2025",
+    "date": "2026-12-04",
+    "category": "Software",
+    "description": "Cronos: The New Dawn war 2025 eines der Grafik-Highlights auf dem PC. Trotz moderater Entwickler-Ressourcen sah das Spiel sehr gut aus. Nun ist mit Lazarus ein Story-DLC erschienen. Diesen haben wir uns auf dem PC aus...",
+    "url": "https://www.computerbase.de/artikel/gaming/cronos-lazarus-benchmark-test.100627/",
+    "image": null,
+    "source": "ComputerBase"
+  },
+  {
+    "title": "Ryzen 5 7525U: AMD betreibt Reste­verwertung mit dem Chip des Steam Decks",
+    "date": "2026-12-04",
+    "category": "Hardware",
+    "description": "Weitgehend unbemerkt hat AMD seiner mittlerweile vier Jahre alten Notebook-Prozessorserie Ryzen 7000 einen weiteren Ableger spendiert. Der Ryzen 5 7525U ist allerdings ein alter Bekannter: Seine technischen Wurzeln re...",
+    "url": "https://www.computerbase.de/news/prozessoren/ryzen-5-7525u-amd-betreibt-resteverwertung-mit-dem-chip-des-steam-decks.100665/",
+    "image": null,
+    "source": "ComputerBase"
+  },
+  {
+    "title": "Paket-Manager für Windows: UniGetUI 2026.3.6 un­ter­stützt nun auch Trei­ber-Updates",
+    "date": "2026-12-04",
+    "category": "Software",
+    "description": "UniGetUI 2026.3.6 bindet unter Windows nun auch Treiber-Updates und auf Arch-basierten Linux-Distributionen AUR ein. Der Paketmanager benötigt im Hintergrund zudem weniger Arbeitsspeicher und CPU-Leistung. Des Weitere...",
+    "url": "https://www.computerbase.de/news/apps/paket-manager-fuer-windows-unigetui-2026-3-6-unterstuetzt-nun-auch-treiber-updates.100668/",
+    "image": null,
+    "source": "ComputerBase"
+  },
+  {
+    "title": "Anzeige: Gaming-Monitor mit 27'', WQHD, 144 Hz zum Tiefstpreis bei Amazon",
+    "date": "2026-12-04",
+    "category": "Hardware",
+    "description": "Ein Gaming-Monitor von Acer mit 27''-IPS-Display, WQHD-Auflösung, 144 Hz und 2-W-Lautsprechern ist bei Amazon zum Tiefstpreis erhältlich. (TV & Monitore, Display)",
+    "url": "https://www.golem.de/news/anzeige-gaming-monitor-mit-27-wqhd-144-hz-zum-tiefstpreis-bei-amazon-2612-216030.html",
+    "image": "https://www.golem.de/2612/216030-612392-612390_rc.jpg",
+    "source": "Golem"
+  },
+  {
+    "title": "Treibersupport: Windows 11 leitet das Ende von Firewire ein",
+    "date": "2026-12-04",
+    "category": "Software",
+    "description": "Microsoft stellt den Support für Firewire und ältere USB-1- und USB-2.0-Treiber ein. Bisher sind sie aber noch nicht entfernt worden. (Firewire, Microsoft)",
+    "url": "https://www.golem.de/news/treibersupport-windows-11-laeutet-das-ende-von-firewire-ein-2612-216010.html",
+    "image": "https://www.golem.de/2612/216010-612287-612285_rc.jpg",
+    "source": "Golem"
+  },
+  {
+    "title": "Heimnetz: Speicherkrise macht Fritzboxen noch teurer",
+    "date": "2026-12-04",
+    "category": "Hardware",
+    "description": "Sieben Fritzboxen und weitere Geräte erhalten höhere Preisempfehlungen. Fritz verweist auf teuren Arbeitsspeicher. (Fritzbox, Netzwerk)",
+    "url": "https://www.golem.de/news/heimnetz-speicherkrise-macht-fritzboxen-noch-teurer-2612-216003.html",
+    "image": "https://www.golem.de/2612/216003-612260-612258_rc.jpg",
+    "source": "Golem"
+  },
+  {
+    "title": "Extra Computer: So viel Europa passt derzeit in einen lautlosen Mini-PC",
+    "date": "2026-12-04",
+    "category": "Hardware",
+    "description": "Extra Computer baut einen Mini-PC mit Hardware vom Kontinent. Bei den Chips stößt das Konzept allerdings an Grenzen. (PC, Mainboard)",
+    "url": "https://www.golem.de/news/extra-computer-so-viel-europa-passt-derzeit-in-einen-lautlosen-mini-pc-2612-216002.html",
+    "image": "https://www.golem.de/2612/216002-612251-612249_rc.jpg",
+    "source": "Golem"
+  },
+  {
+    "title": "Core Ultra 4000: Neue Namen und konkretisierter Release-Ablauf [Gerücht, Update]",
+    "date": "2026-12-04",
+    "category": "Hardware",
+    "description": "Jetzt aktualisiert: Nova Lake soll zwei Prozessoren mit je zwei Compute Tiles und bis zu 52 Kernen aufweisen. Ein Leaker hat nun die mutmaßlichen Modellbezeichnungen der beiden großen CPUs veröffentlicht.",
+    "url": "https://www.pcgameshardware.de/Intel-Core-Ultra-Architektur-280887/News/Series-4-4000-Nova-Lake-Namen-CPUs-mit-bis-zu-52-Kernen-1561744/",
+    "image": "https://www.pcgameshardware.de/screenshots/970x546/2026/12/Intel-Core-Ultra-9-4990X-pcgh.jpg",
+    "source": "PCGH"
+  },
+  {
+    "title": "Intel dokumentiert Hyper-Threading-Fehler: Alder Lake, Raptor Lake und Core Ultra betroffen",
+    "date": "2026-12-04",
+    "category": "Hardware",
+    "description": "Intel hat im November die offizielle Fehlerdokumentation mehrerer Prozessorgenerationen um ein Erratum zu Hyper-Threading ergänzt. Die Beschreibung findet sich bei Alder Lake, Raptor Lake und Raptor Lake Refresh.",
+    "url": "https://www.pcgameshardware.de/Core-i9-14900K-CPU-279978/News/HT-SMT-Fehler-Dokumentation-1561804/",
+    "image": "https://www.pcgameshardware.de/screenshots/970x546/2022/10/teaser_Raptor_Lake-pcgh.jpg",
+    "source": "PCGH"
+  },
+  {
+    "title": "Nvidia: Jensen Huang räumt China-Schmuggel ein und schildert Anrufe von Trump",
+    "date": "2026-12-04",
+    "category": "Hardware",
+    "description": "Vor dem Bankenausschuss des US-Senats hat Jensen Huang am Donnerstag erstmals öffentlich zugegeben, dass Computer mit Nvidia-Chips illegal nach China gelangen. Senatoren beider Parteien fragten zudem nach Trumps Rolle...",
+    "url": "https://www.pcgameshardware.de/Wirtschaft-Thema-238882/News/Jensen-Huang-US-Senat-Chip-Schmuggel-China-Trump-Vance-1561800/",
+    "image": "https://www.pcgameshardware.de/screenshots/970x546/2026/12/Jensen-Huang-pcgh.jpg",
+    "source": "PCGH"
+  },
+  {
+    "title": "Taichi AQUA 360 LCD: ASRock kombiniert AiO-Wasserkühlung mit erweiterbarem Kühlkreislauf",
+    "date": "2026-12-04",
+    "category": "Hardware",
+    "description": "Mit der Taichi AQUA 360 LCD stellt ASRock eine All-in-One-Wasserkühlung vor, die einige Eigenschaften einer Custom-Wasserkühlung übernimmt.",
+    "url": "https://www.hardwareluxx.de/index.php/news/hardware/kuehlung/71123-taichi-aqua-360-lcd-asrock-kombiniert-aio-wasserkuehlung-mit-erweiterbarem-kuehlkreislauf.html",
+    "image": "https://www.hardwareluxx.de/images/cdn02/uploads/2026/Nov/gentle_bot_yl/asrock_taichi_aqua_360_lcd_01_680px.jpg",
+    "source": "HardwareLuxx"
+  },
+  {
+    "title": "Mehr Leistung und weniger Einschränkungen: NVIDIA-Treiber per Reverse Engineering nachgebaut",
+    "date": "2026-12-04",
+    "category": "Software",
+    "description": "Unter dem Titel NVDRIVER arbeitet der Entwickler Eric Hartford an einem alternativen Linux-Treiber für NVIDIA-Grafikkarten, der zahlreiche softwareseitige Beschränkungen des Herstellers beseitigen soll.",
+    "url": "https://www.hardwareluxx.de/index.php/news/software/treiber/71180-mehr-leistung-und-weniger-einschraenkungen-nvidia-treiber-per-reverse-engineering-nachgebaut.html",
+    "image": "https://www.hardwareluxx.de/images/cdn02/uploads/2026/Oct/liked_oc_ng/nvidia_treiber__grafikkarte_im_neonlicht_680px.png",
+    "source": "HardwareLuxx"
+  },
+  {
+    "title": "Jensen Huang vor dem US-Kongress: Zentrale Fragen zu NVIDIAs Exportkontrollen bleiben offen",
+    "date": "2026-12-04",
+    "category": "Industrie",
+    "description": "Zwei Ausschüsse des US-Repräsentantenhauses befragten Jensen Huang rund elf Stunden lang.",
+    "url": "https://www.hardwareluxx.de/index.php/news/allgemein/wirtschaft/71177-jensen-huang-vor-dem-us-kongress-zentrale-fragen-zu-nvidias-exportkontrollen-bleiben-offen.html",
+    "image": "https://www.hardwareluxx.de/images/cdn02/uploads/2023/May/rapid_network_28/img_2050_680px.jpeg",
+    "source": "HardwareLuxx"
+  },
+  {
+    "title": "(PR) ASRock All-in-One Liquid Coolers Fully Support the Upcoming Intel LGA1954 Socket",
+    "date": "2026-12-04",
+    "category": "Hardware",
+    "description": "ASRock, the global leading manufacturer of motherboards, graphics cards, mini PCs, gaming monitors, power supply units, and AIO liquid coolers, today announced that its entire lineup of AIO (All-In-One) CPU liquid coo...",
+    "url": "https://www.techpowerup.com/355479/asrock-all-in-one-liquid-coolers-fully-support-the-upcoming-intel-lga1954-socket",
+    "image": "https://www.techpowerup.com/img/7gCbS2gXLNmdyBqE.jpg",
+    "source": "TechPowerUp"
+  },
+  {
+    "title": "(PR) V-Color Launches Exclusive GBS Lighting Control with Single-Module Up to 128GB DDR5-8000 OC RDIMM for Workstation",
+    "date": "2026-12-04",
+    "category": "Hardware",
+    "description": "V-Color today announced the expansion of its DDR5 OC RDIMM GBS workstation memory lineup, introducing capacities of up to 128 GB per module and exclusive GBS Lighting presets designed specifically for professional wor...",
+    "url": "https://www.techpowerup.com/355478/v-color-launches-exclusive-gbs-lighting-control-with-single-module-up-to-128gb-ddr5-8000-oc-rdimm-for-workstation",
+    "image": "https://www.techpowerup.com/img/7qDkWIJydA3bBZwv.jpg",
+    "source": "TechPowerUp"
+  },
+  {
+    "title": "GoDeal24 Unveils Cyber Week Tech Sale: Get Up to 90% Discount on Genuine Software",
+    "date": "2026-12-04",
+    "category": "Angebote",
+    "description": "Time is running out! Godeal24's Cyber Week Sale has just 2 days left, bringing some of its lowest software prices of 2026. You can get Office 2024 Pro Plus for just $24.46, Windows 11 Pro for $14.09, and save up to 90...",
+    "url": "https://www.techpowerup.com/355475/godeal24-unveils-cyber-week-tech-sale-get-up-to-90-discount-on-genuine-software",
+    "image": "https://www.techpowerup.com/img/5WWGEE2xTKb1ALwc.jpg",
+    "source": "TechPowerUp"
+  },
+  {
+    "title": "(PR) ESGAMING Introduces FLOAT M360: A Floating-Chassis PC Case with Direct GPU Airflow",
+    "date": "2026-12-04",
+    "category": "Hardware",
+    "description": "ESGAMING, a bold innovator in PC gaming hardware, introduces FLOAT M360, a microATX PC case that combines a distinctive floating-chassis design with a direct airflow path for the graphics card. Its recessed lower PSU...",
+    "url": "https://www.techpowerup.com/355477/esgaming-introduces-float-m360-a-floating-chassis-pc-case-with-direct-gpu-airflow",
+    "image": "https://www.techpowerup.com/img/ClpM3wFHppOYp7BG.jpg",
+    "source": "TechPowerUp"
+  },
+  {
+    "title": "ASRock Phantom Gaming Z990 NOVA Motherboard Teased",
+    "date": "2026-12-04",
+    "category": "Hardware",
+    "description": "ASRock teased some of the first pictures of its Phantom Gaming Z990 NOVA motherboard. Designed for Intel Core Ultra Series 4 \"Nova Lake\" desktop processors in the Socket LGA1954 package, this board is expected to lead...",
+    "url": "https://www.techpowerup.com/355476/asrock-phantom-gaming-z990-nova-motherboard-teased",
+    "image": "https://www.techpowerup.com/img/ILJKScSfUgfEPS5F.jpg",
+    "source": "TechPowerUp"
+  },
+  {
+    "title": "YMTC Set to Surpass SK hynix in NAND Production by the End of 2027",
+    "date": "2026-12-04",
+    "category": "Hardware",
+    "description": "Chinese storage manufacturing giant YMTC is projected to overtake SK hynix in NAND Flash production by the fourth quarter of 2027, according to South Korean media citing data from research firm Omdia. This shift is at...",
+    "url": "https://www.techpowerup.com/355474/ymtc-set-to-surpass-sk-hynix-in-nand-production-by-the-end-of-2027",
+    "image": "https://www.techpowerup.com/img/BsKDHwW5xmLDD1tq.jpg",
+    "source": "TechPowerUp"
+  },
+  {
+    "title": "GIGABYTE Showcases AI Solutions for Military Simulation and Training at IITSEC 2026",
+    "date": "2026-12-04",
+    "category": "Hardware",
+    "description": "GIGABYTE is showcasing its AI Solutions portfolio at I/ITSEC 2026, built around three core pillars: edge AI solutions, AI workstations and enterprise applications. At Booth #593, the company is bringing together local...",
+    "url": "https://www.techpowerup.com/355375/gigabyte-showcases-ai-solutions-for-military-simulation-and-training-at-iitsec-2026",
+    "image": "https://www.techpowerup.com/img/KqsDvFynQ6RbESIu.jpg",
+    "source": "TechPowerUp"
+  },
+  {
+    "title": "Microsoft Traces Windows 11 Boot Failures to an Outdated Disc-Burning Driver",
+    "date": "2026-12-04",
+    "category": "Software",
+    "description": "Microsoft has confirmed that Windows 11 updates released on or after October 28, starting with the KB5127936 preview, can leave affected systems restarting over and over, stuck at the Windows logo, or dropping into Au...",
+    "url": "https://www.techpowerup.com/355470/microsoft-traces-windows-11-boot-failures-to-an-outdated-disc-burning-driver",
+    "image": "https://www.techpowerup.com/img/wOyHHgPtEtKHy7uO.jpg",
+    "source": "TechPowerUp"
+  },
+  {
+    "title": "NZXT Readies Four Z990 and Z970 Motherboards for Intel Nova Lake-S",
+    "date": "2026-12-04",
+    "category": "Hardware",
+    "description": "NZXT looks set to double its Intel motherboard lineup for Nova Lake-S. Currently, NZXT sells just two Intel boards for Arrow Lake CPUs, the N9 Z890 and N7 Z890, alongside its AMD-based lineup. Now, four NZXT boards ha...",
+    "url": "https://www.techpowerup.com/355469/nzxt-readies-four-z990-and-z970-motherboards-for-intel-nova-lake-s",
+    "image": "https://www.techpowerup.com/img/wx37ahuHDgT34fzS.jpg",
+    "source": "TechPowerUp"
+  },
+  {
+    "title": "Put Your GPU to Work: Offline AI Video Enhancement with Aiarty (Black Friday Deal)",
+    "date": "2026-12-04",
+    "category": "Hardware",
+    "description": "Modern GPUs are no longer used exclusively for gaming and 3D rendering. They also support an expanding range of local AI workloads, including image and video processing. For PC enthusiasts with large collections of ol...",
+    "url": "https://www.techpowerup.com/354822/put-your-gpu-to-work-offline-ai-video-enhancement-with-aiarty-black-friday-deal",
+    "image": "https://www.techpowerup.com/img/XQpvsmGR08ZtxJJc.jpg",
+    "source": "TechPowerUp"
+  },
+  {
+    "title": "darkFlash Prepares the DK2000 Mesh \"Neo Normal\" Mid-Tower PC Case",
+    "date": "2026-12-04",
+    "category": "Hardware",
+    "description": "Taiwanese manufacturer darkFlash is preparing to launch a new PC case, the DK2000 MESH \"Neo Normal.\" The mid-tower PC case appears on the company's Korean webshop, where it was teased. The case features a matte black,...",
+    "url": "https://www.techpowerup.com/355467/darkflash-prepares-the-dk2000-mesh-neo-normal-mid-tower-pc-case",
+    "image": "https://www.techpowerup.com/img/u2GJHl2QSkKpvkWH.jpg",
+    "source": "TechPowerUp"
+  },
+  {
+    "title": "HPE setzt bei Nonstop auf Ethernet im Doppelpack",
+    "date": "2026-12-03",
+    "category": "Hardware",
+    "description": "Auf der Discover kündigt HPE neue Nonstop-Server, Alternativen zum DDR5-Ausbau, KI-Funktionen für Dateispeicher und eine lokale OpsRamp-Version an.",
+    "url": "https://www.heise.de/news/HPE-setzt-bei-Nonstop-auf-Ethernet-im-Doppelpack-11547394.html?wt_mc=rss.red.ho.ho.rdf.beitrag.beitrag",
+    "image": "https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/2/8/6/1/hpe_nonstop_ausschnitt-55d6e2a0dba6f2c7.jpeg",
+    "source": "Heise"
+  },
+  {
     "title": "Donnerstag: Nvidia-Blamage im US-Parlament, Googles neue Echtzeit-Audiomodelle",
     "date": "2026-12-03",
     "category": "Industrie",
@@ -9,7 +279,52 @@
     "source": "Heise"
   },
   {
-    "title": "Windows 11 27H2: Microsoft will das Design endlich vereinheitlichen",
+    "title": "Öffentliche Anhörung: Jensen Huang im Kreuzverhör, weitere Vorladungen folgen",
+    "date": "2026-12-03",
+    "category": "Industrie",
+    "description": "Nach der Anhörung hinter verschlossenen Türen am Dienstag musste Nvidia CEO Jensen Huang heute vor einem weiteren Ausschuss öffentlich aussagen. Die gut dreistündige Sitzung ist auch als Aufzeichnung verfügbar. Eine E...",
+    "url": "https://www.computerbase.de/news/wirtschaft/oeffentliche-anhoerung-jensen-huang-im-kreuzverhoer-weitere-vorladungen-folgen.100664/",
+    "image": null,
+    "source": "ComputerBase"
+  },
+  {
+    "title": "CPU-Gerüchte: Chiplet-Overclocking und 6 GHz bei AMD Ryzen mit Zen 6",
+    "date": "2026-12-03",
+    "category": "Hardware",
+    "description": "Während zur CES die Enthüllung von Zen 6 für Notebooks erwartet wird und dies Dutzende Leaks untermauern, ist es um die neuen Desktop-CPUs alias Olympic Ridge noch sehr ruhig. Jetzt gibt es zumindest neue Gerüchte, di...",
+    "url": "https://www.computerbase.de/news/prozessoren/cpu-geruechte-chiplet-overclocking-und-6-ghz-bei-amd-ryzen-mit-zen-6.100660/",
+    "image": null,
+    "source": "ComputerBase"
+  },
+  {
+    "title": "Adrenalin 26.12.1: AMD fixt SSD-Schreibbug jetzt auch auf alten Grafikkarten",
+    "date": "2026-12-03",
+    "category": "Hardware",
+    "description": "In den vergangenen Wochen hat AMD der durch vorherige Radeon-Treiber verursachten übermäßigen SSD-Schreibaktivität per Update Einhalt geboten. Allerdings galt dies bisher nur für jüngere Radeon-Modelle, jetzt behebt d...",
+    "url": "https://www.computerbase.de/news/grafikkarten/adrenalin-26-12-1-amd-fixt-ssd-schreibbug-jetzt-auch-auf-alten-grafikkarten.100656/",
+    "image": null,
+    "source": "ComputerBase"
+  },
+  {
+    "title": "Nvidia-Affäre: Chefjurist Teter nährt Zweifel an Nvidias und Huangs Handeln",
+    "date": "2026-12-03",
+    "category": "Industrie",
+    "description": "Am Mittwoch hinter verschlossenen Türen getroffene Aussagen von Nvidia General Counsel Tim Teter haben den Druck auf Nvidia und Jensen Huang nicht senken können. Im Gegenteil. Abermals per Presseerklärung hat das Hous...",
+    "url": "https://www.computerbase.de/news/wirtschaft/nvidia-affaere-chefjurist-teter-naehrt-zweifel-an-nvidias-und-huangs-handeln.100649/",
+    "image": null,
+    "source": "ComputerBase"
+  },
+  {
+    "title": "Biwin Mini SSD CL100 1 TB im Test: Diese SSD ist kleiner als ein 5-Cent-Stück",
+    "date": "2026-12-03",
+    "category": "Hardware",
+    "description": "Wir testen die wohl kleinste SSD der Welt in Form von Biwins Mini SSD CL100, die an eine Speicherkarte erinnert und kleiner als eine 5-Cent-Münze ist. Dennoch wird hier echte SSD-Technik geboten. Das proprietäre Forma...",
+    "url": "https://www.computerbase.de/artikel/storage/biwin-mini-ssd-cl100-1-tb-test.100162/",
+    "image": null,
+    "source": "ComputerBase"
+  },
+  {
+    "title": "Windows 11 27H2: Großes Plattform-Update soll modernisiertes Design bringen",
     "date": "2026-12-03",
     "category": "Software",
     "description": "Mit Windows 11 27H2 plant Microsoft ein großes Update, das das technische Grundgerüst des Betriebssystems erneuert. Ein Teil der Änderungen betrifft laut einem Bericht von Windows Central das Design, eine visuelle Übe...",
@@ -18,12 +333,111 @@
     "source": "ComputerBase"
   },
   {
-    "title": "(PR) TerraMaster Introduces D4-321 4-Bay DAS with 10Gbps USB Connectivity and Up to 128TB Capacity",
+    "title": "Nvidia-CEO: Jensen Huang gesteht, dass Nvidia-Chips nach China geschmuggelt wurden",
     "date": "2026-12-03",
     "category": "Hardware",
-    "description": "TerraMaster, a provider of network-attached storage (NAS) and direct-attached storage (DAS) solutions, today announced the D4-321, a four-bay DAS enclosure designed for content creators, home users, small businesses a...",
-    "url": "https://www.techpowerup.com/355026/terramaster-introduces-d4-321-4-bay-das-with-10gbps-usb-connectivity-and-up-to-128tb-capacity",
-    "image": "https://www.techpowerup.com/img/xUrFYPTTcHNpRum3.jpg",
+    "description": "In der Anhörung vor dem US-Senat hat sich der Nvidia-CEO mehr als drei Stunden lang verantworten müssen. Dabei gab es einige Geständnisse. (Jensen Huang, Nvidia)",
+    "url": "https://www.golem.de/news/nvidia-ceo-jensen-huang-gesteht-dass-nvidia-chips-nach-china-geschmuggelt-wurden-2612-215998.html",
+    "image": "https://www.golem.de/2612/215998-612237-612235_rc.jpg",
+    "source": "Golem"
+  },
+  {
+    "title": "Anzeige: DJIs neue 4K-Kamera mit Gimbal erreicht Amazons 90-Tage-Tiefpreis",
+    "date": "2026-12-03",
+    "category": "Markt",
+    "description": "Die DJI Osmo Pocket 4P Vlog Combo mit zwei Kameras, 4K/240 fps und reichlich Zubehör erreicht bei Amazon den 90-Tage-Tiefpreis. (DJI, Kameras)",
+    "url": "https://www.golem.de/news/anzeige-djis-neue-4k-kamera-mit-gimbal-erreicht-amazons-90-tage-tiefpreis-2612-215996.html",
+    "image": "https://www.golem.de/2612/215996-612228-612226_rc.jpg",
+    "source": "Golem"
+  },
+  {
+    "title": "Ryzen X mit Zen 6: Olympic Ridge soll mehr als 6 GHz erreichen",
+    "date": "2026-12-03",
+    "category": "Hardware",
+    "description": "Ein bekannter Chiphell-Leaker spricht von „6 GH+“ für AMDs kommende Desktop-CPUs mit Zen-6-Architektur („Morpheus“) alias Ryzen X („Olympic Ridge“). Gegenüber den Ryzen 9000 mit bis zu 5,7 GHz wäre das ein Zuwachs von...",
+    "url": "https://www.pcgameshardware.de/CPU-CPU-154106/News/AMD-Ryzen-X-Zen-6-Olympic-Ridge-6-GHz-Boost-1561797/",
+    "image": "https://www.pcgameshardware.de/screenshots/970x546/2026/11/AMD-ZEN-6-im-CPU-Sockel-pcgh.jpg",
+    "source": "PCGH"
+  },
+  {
+    "title": "Shader Model 6.10: Microsoft öffnet Neural Rendering für Geforce, Radeon und Arc",
+    "date": "2026-12-03",
+    "category": "Hardware",
+    "description": "Microsoft hat das Shader Model 6.10 in den Retail-Status gehoben. Die neue LinAlg-Matrix-API ermöglicht herstellerübergreifendes Neural Rendering auf Nvidia Geforce RTX, AMD Radeon RX 9000 und ausgewählten Arc-Grafikk...",
+    "url": "https://www.pcgameshardware.de/DirectX-Software-255525/News/Shader-Model-610-Neural-Rendering-1561795/",
+    "image": "https://www.pcgameshardware.de/screenshots/970x546/2025/07/Asus-Prime-9070-XT-Titel-pcgh.jpg",
+    "source": "PCGH"
+  },
+  {
+    "title": "[PLUS] RAM-Tuning für AMD Ryzen 7 9800X3D: Die beste Spiele-CPU noch besser gemacht",
+    "date": "2026-12-03",
+    "category": "Hardware",
+    "description": "Im Tuning-Special zum AMD Ryzen 7 9800X3D möchten wir Ihnen unsere Erfahrungen mitteilen und aufzeigen, wie Sie 33 Prozent mehr Performance aus der CPU pressen können.",
+    "url": "https://www.pcgameshardware.de/Ryzen-7-9800X3D-CPU-280948/Specials/Tuning-Gaming-Leistung-Performance-1464832/",
+    "image": "https://www.pcgameshardware.de/screenshots/original/2025/02/9800X3D-Tuning-Aufmacher-pcgh.JPG",
+    "source": "PCGH"
+  },
+  {
+    "title": "Keine höhere TDP für Nova Lake: Intel Core Ultra 4 bleibt bei 250 W",
+    "date": "2026-12-03",
+    "category": "Hardware",
+    "description": "Die im Frühjahr erwarteten Core-Ultra-4-CPUs mit bis zu 28 Kernen wurden mit 250 W spezifiziert – sagt ein Leaker, der in der Vergangenheit meist frühzeitig und korrekt über Intels Pläne informiert war.",
+    "url": "https://www.pcgameshardware.de/Nova-Lake-S-Codename-285922/News/nova-lake-tdp-mit-250-w-spezifiziert-1561787/",
+    "image": "https://www.pcgameshardware.de/screenshots/970x546/2026/12/ChatGPT-Bild-1.-Dez.-2026-13_15_55-pcgh.jpg",
+    "source": "PCGH"
+  },
+  {
+    "title": "Flüssigmetall trifft Kohlenstofffasern: GeForce-RTX-5090-GPU bleibt bis zu 5 °C kühler",
+    "date": "2026-12-03",
+    "category": "Hardware",
+    "description": "Boston Materials bietet mit LMZ1200 ein TIM (Thermal Interface Material) an, welches allerdings nur im Datacenter-Umfeld zum Einsatz kommt und im Endkundenmarkt nicht erhältlich ist.",
+    "url": "https://www.hardwareluxx.de/index.php/news/hardware/kuehlung/71186-fluessigmetall-trifft-kohlenstofffasern-geforce-rtx-5090-gpu-bleibt-bis-zu-5-c-kuehler.html",
+    "image": "https://www.hardwareluxx.de/images/cdn02/uploads/2026/Dec/superb_energy_6v/boston_materials_lmz1200_680px.png",
+    "source": "HardwareLuxx"
+  },
+  {
+    "title": "Tandem-WOLED und True Black 500: AOC China enthüllt den 280 Hz schnellen WQHD-Monitor AG277QZDP",
+    "date": "2026-12-03",
+    "category": "Hardware",
+    "description": "Die TPV-Technology-Tochter AOC hat zumindest für den chinesischen Markt einen neuen OLED-Gaming-Monitor namens AG277QZDP enthüllt.",
+    "url": "https://www.hardwareluxx.de/index.php/news/hardware/monitore/71185-tandem-woled-und-true-black-500-aoc-china-enthuellt-den-280-hz-schnellen-wqhd-monitor-ag277qzdp.html",
+    "image": "https://www.hardwareluxx.de/images/cdn02/uploads/2026/Dec/speedy_signal_gl/aoc_ag277qzdp_001_680px.jpg",
+    "source": "HardwareLuxx"
+  },
+  {
+    "title": "Drei EPS-Anschlüsse und Doppelhebel: ASUS gibt kurzen Ausblick auf Z990-Boards",
+    "date": "2026-12-03",
+    "category": "Hardware",
+    "description": "Nachdem bereits MSI ein erstes Teaser-Video zu seinen kommenden Intel-Mainboards gezeigt hatte, zieht nun auch ASUS nach.",
+    "url": "https://www.hardwareluxx.de/index.php/news/hardware/mainboards/71181-drei-eps-anschluesse-und-doppelhebel-asus-gibt-kurzen-ausblick-auf-z990-boards.html",
+    "image": "https://www.hardwareluxx.de/tmpl/android-chrome-192x192.png",
+    "source": "HardwareLuxx"
+  },
+  {
+    "title": "Nova Lake-S: Intel soll den 4990X BFC und 4980X BFC mit bis zu 52 Kernen vorbereiten",
+    "date": "2026-12-03",
+    "category": "Hardware",
+    "description": "Intel bereitet offenbar zwei Nova-Lake-S-Prozessoren oberhalb des Core Ultra 9 4970K BFC vor.",
+    "url": "https://www.hardwareluxx.de/index.php/news/hardware/prozessoren/71179-nova-lake-s-intel-soll-den-4990x-bfc-und-4980x-bfc-mit-bis-zu-52-kernen-vorbereiten.html",
+    "image": "https://www.hardwareluxx.de/images/cdn02/uploads/2026/Dec/prompt_structure_e0/intel_nova_lake_s_52_cores_20261203_094419_4ca6b5_000_680px.jpg",
+    "source": "HardwareLuxx"
+  },
+  {
+    "title": "VIctory Falls in Take-Two's Latest DMCA Wave Against GTA 6 PC Ports, Total Nears 14,000",
+    "date": "2026-12-03",
+    "category": "Software",
+    "description": "The race to bring GTA 6 to PC is as hot as it has ever been, but Take-Two is not sitting by idly. We covered before that Take-Two (the parent company of Rockstar Games) took down a GTA 6 recompilation project named \"L...",
+    "url": "https://www.techpowerup.com/355468/victory-falls-in-take-twos-latest-dmca-wave-against-gta-6-pc-ports-total-nears-14-000",
+    "image": "https://www.techpowerup.com/img/IEDZzANvcPlokDPC.jpg",
+    "source": "TechPowerUp"
+  },
+  {
+    "title": "(PR) Nightdive Studios and Atari Revive Alien Trilogy with a Definitive Edition Launching in 2027",
+    "date": "2026-12-03",
+    "category": "Hardware",
+    "description": "Today, Nightdive Studios and Atari announced Alien Trilogy: Definitive Edition in collaboration with 20th Century Games, a modern revival of the atmospheric 1996 first-person shooter that faithfully captured the dread...",
+    "url": "https://www.techpowerup.com/355463/nightdive-studios-and-atari-revive-alien-trilogy-with-a-definitive-edition-launching-in-2027",
+    "image": "https://www.techpowerup.com/img/jlKfElFB3WnmjPYR.jpg",
     "source": "TechPowerUp"
   },
   {
@@ -33,420 +447,6 @@
     "description": "Need the full Office desktop suite on a Windows machine without signing up for Microsoft 365? Get Microsoft Office 2024 Professional Plus for Windows for $39.97 (reg. $249.99) while the early Black Friday price holds....",
     "url": "https://www.techpowerup.com/355357/microsoft-office-2024-professional-plus-drops-to-usd-39-97",
     "image": "https://www.techpowerup.com/img/vNlVnm0TgnrkXlhR.jpg",
-    "source": "TechPowerUp"
-  },
-  {
-    "title": "OpenMouse Open-Source Mouse and Keyboard Utility Gets Standalone Desktop App",
-    "date": "2026-12-03",
-    "category": "Hardware",
-    "description": "OpenMouse, the open-source, browser-based mouse and keyboard configuration utility that came about in August, has officially launched as a standalone desktop app, officially giving users the choice between opening a C...",
-    "url": "https://www.techpowerup.com/355346/openmouse-open-source-mouse-and-keyboard-utility-gets-standalone-desktop-app",
-    "image": "https://www.techpowerup.com/img/6vpF1FMgoDoYk8rd.jpg",
-    "source": "TechPowerUp"
-  },
-  {
-    "title": "PowerColor Rolls Out Security Firmware for Radeon RX 7000 Cards",
-    "date": "2026-12-03",
-    "category": "Software",
-    "description": "PowerColor is the latest brand to issue a security firmware update for AMD Radeon RX 7000 series graphics cards. Sapphire was the first to offer it, with GIGABYTE and ASRock following later. PowerColor posted its upda...",
-    "url": "https://www.techpowerup.com/355433/powercolor-rolls-out-security-firmware-for-radeon-rx-7000-cards",
-    "image": "https://www.techpowerup.com/img/sNfLBzqZa14YHXn9.jpg",
-    "source": "TechPowerUp"
-  },
-  {
-    "title": "Nvidia-Chef Huang blamiert sich im US-Kongress",
-    "date": "2026-12-02",
-    "category": "Industrie",
-    "description": "Vernichtend fällt die Zusammenfassung der Aussagen Jensen Huangs vor einem Parlamentsausschuss aus. Sie zeichnet das Bild eines willfährig Ahnungslosen.",
-    "url": "https://www.heise.de/news/US-Kongress-stellt-Nvidia-Chef-Huang-bloss-11546977.html?wt_mc=rss.red.ho.ho.rdf.beitrag.beitrag",
-    "image": "https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/2/6/5/0/shutterstock_2470895321-56024e5ef03e5f26.jpeg",
-    "source": "Heise"
-  },
-  {
-    "title": "Top 10: Das beste Gaming-Headset im Test – Wireless & Bluetooth für PC & PS5",
-    "date": "2026-12-02",
-    "category": "Hardware",
-    "description": "Ein gutes Gaming-Headset sollte die Spielsession bereichern, egal ob bei kompetitiven Shootern oder immersiven Rollenspielen. Wir zeigen die besten Modelle.",
-    "url": "https://www.heise.de/bestenlisten/testsieger/top-10-das-beste-gaming-headset-im-test-wireless-und-bluetooth-fuer-pc-und-ps5/fxcd43c?wt_mc=rss.red.ho.ho.rdf.beitrag.beitrag",
-    "image": null,
-    "source": "Heise"
-  },
-  {
-    "title": "Intel bestätigt: Core Ultra 4000 „erscheint bald“",
-    "date": "2026-12-02",
-    "category": "Hardware",
-    "description": "Am 5. Januar zeigt Intel einen Livestream. Schon jetzt bestätigt der Hersteller, dass Nova-Lake-Prozessoren „bald“ erscheinen.",
-    "url": "https://www.heise.de/news/Intel-bestaetigt-Core-Ultra-4000-erscheint-bald-11546673.html?wt_mc=rss.red.ho.ho.rdf.beitrag.beitrag",
-    "image": "https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/2/4/9/8/DSC01275-e6b53b103eeace22.jpeg",
-    "source": "Heise"
-  },
-  {
-    "title": "OLED-Monitore: Neue Displays im Jahr 2027",
-    "date": "2026-12-02",
-    "category": "Hardware",
-    "description": "Samsung Display bringt 2027 mehr QD-OLED-Panels mit RGB-Layout. Zudem drängt TCL aus China mit gedruckten OLEDs auf den Monitormarkt.",
-    "url": "https://www.heise.de/news/OLED-Monitore-Neue-Displays-im-Jahr-2027-11546519.html?wt_mc=rss.red.ho.ho.rdf.beitrag.beitrag",
-    "image": "https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/2/4/2/1/d30953130d11d5e31b1851d926599e7caf74999bb3bb8eb0db53a674540fb6e0-ade11079e2c85048-0d10546c64cf23fa.jpeg",
-    "source": "Heise"
-  },
-  {
-    "title": "Fujifilm stellt X-T6 mit neuem 40-MP-APS-C-Sensor vor",
-    "date": "2026-12-02",
-    "category": "Hardware",
-    "description": "Die Fujifilm X-T6 soll schneller, genauer, besser zu bedienen sein. Dafür erhält sie neben einem neuen Sensor und Prozessor auch überarbeitete Einstellräder.",
-    "url": "https://www.heise.de/news/Fujifilm-stellt-X-T6-mit-neuem-40-MP-APS-C-Sensor-vor-11545699.html?wt_mc=rss.red.ho.ho.rdf.beitrag.beitrag",
-    "image": "https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/2/0/1/0/Lifestyle_CA_Ana_Markovych_3-708bdc9ae2a7276a.jpeg",
-    "source": "Heise"
-  },
-  {
-    "title": "Mittwoch: Börsenlegende Warren Buffett ist tot, Nvidia-Chef vor US-Ausschüssen",
-    "date": "2026-12-02",
-    "category": "Industrie",
-    "description": "Abschied von Investor-Ikone + Jensen Huang mit US-Nationalstolz + Exportkontrolle chinesischer Roboter + Verunsicherung bei ePA-Einträgen + Bit-Rauschen",
-    "url": "https://www.heise.de/news/Mittwoch-Boersenlegende-Warren-Buffett-ist-tot-Nvidia-Chef-vor-US-Ausschuessen-11545245.html?wt_mc=rss.red.ho.ho.rdf.beitrag.beitrag",
-    "image": "https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/1/7/8/3/mittwoch-735a028887640115.jpeg",
-    "source": "Heise"
-  },
-  {
-    "title": "Bit-Rauschen, der Prozessor-Podcast: So greifen Experten Chip-Hardware an",
-    "date": "2026-12-02",
-    "category": "Hardware",
-    "description": "TÜVIT-Spezialisten prüfen, ob Sicherheitschips diesen Namen verdienen. Was sie konkret testen, beschreibt ein Profi in Folge 2026/24 des Podcasts Bit-Rauschen.",
-    "url": "https://www.heise.de/meinung/Bit-Rauschen-der-Prozessor-Podcast-So-greifen-Experten-Chip-Hardware-an-11512537.html?wt_mc=rss.red.ho.ho.rdf.beitrag.beitrag",
-    "image": "https://www.heise.de/scale/geometry/450/q80//imgs/18/5/1/9/5/2/0/9/Podcast_Bitrauschen_16_9-9bdff0d53ac3c8a7.jpeg",
-    "source": "Heise"
-  },
-  {
-    "title": "Jensen Huang: „Egal was die US-Regierung entscheidet, Nvidia muss gehorchen‟",
-    "date": "2026-12-02",
-    "category": "Industrie",
-    "description": "Nationalistische Töne schlägt Nvidia-Chef Jensen Huang im US-Parlament an. Er muss vor einem Ausschuss aussagen.",
-    "url": "https://www.heise.de/news/Jensen-Huang-Egal-was-die-US-Regierung-entscheidet-Nvidia-muss-gehorchen-11545201.html?wt_mc=rss.red.ho.ho.rdf.beitrag.beitrag",
-    "image": "https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/1/7/6/1/shutterstock_2309655121-39bdd36889e1017b.jpeg",
-    "source": "Heise"
-  },
-  {
-    "title": "Nvdriver: KI hilft, Nvidias GPU-Beschränkungen auszuhebeln",
-    "date": "2026-12-02",
-    "category": "Software",
-    "description": "Mithilfe künstlicher Intelligenz und durch Reverse Engineering entwickelt Eric Hartford einen alternativen Treiber für Nvidia-GPUs unter Linux. Mit NVDRIVER will der Entwickler zahlreiche softwareseitige Beschränkunge...",
-    "url": "https://www.computerbase.de/news/grafikkarten/nvdriver-ki-hilft-nvidias-gpu-beschraenkungen-auszuhebeln.100637/",
-    "image": null,
-    "source": "ComputerBase"
-  },
-  {
-    "title": "Hasso-Plattner-Institut: In Potsdam steht jetzt ein Nvidia GB300 NVL72",
-    "date": "2026-12-02",
-    "category": "Hardware",
-    "description": "Zum Auftakt der Konferenz AI@HPI 2026 präsentiert das Hasso-Plattner-Institut einen neuen KI-Hochleistungsrechner. Ein Nvidia GB300 NVL72 verbindet 72 Blackwell-Ultra-GPUs und 36 Grace-Prozessoren per NVLink zu einem...",
-    "url": "https://www.computerbase.de/news/pc-systeme/hasso-plattner-institut-in-potsdam-steht-jetzt-ein-nvidia-gb300-nvl72.100636/",
-    "image": null,
-    "source": "ComputerBase"
-  },
-  {
-    "title": "Intel Iron Rapids: Der erste Xeon unter Lip-Bu Tan entsteht mit neuem CPU-Team",
-    "date": "2026-12-02",
-    "category": "Hardware",
-    "description": "Auch Intel verlagert viel Kapazität in Richtung Server, die neue Entwicklungen unterstützen. Erstmals fällt dabei der Name Iron Rapids, der als Nachfolger von Coral Rapids im Jahr 2029 erscheinen könnte. Bis dahin ver...",
-    "url": "https://www.computerbase.de/news/prozessoren/intel-iron-rapids-der-erste-xeon-unter-lip-bu-tan-entsteht-mit-neuem-cpu-team.100631/",
-    "image": null,
-    "source": "ComputerBase"
-  },
-  {
-    "title": "Robotaxis: Waymo setzt künftig auch auf AMD-x86-Prozessoren",
-    "date": "2026-12-02",
-    "category": "Hardware",
-    "description": "Der Alphabet-Konzern will AMD-Prozessoren mit x86-Architektur in seine autonome Fahrplattform integrieren. Welche Modelle genau zum Einsatz kommen, nennen die Partner allerdings nicht. Waymos sechste Driver-Generation...",
-    "url": "https://www.computerbase.de/news/mobilitaet/robotaxis-waymo-setzt-kuenftig-auch-auf-amd-x86-prozessoren.100632/",
-    "image": null,
-    "source": "ComputerBase"
-  },
-  {
-    "title": "Rayman Legends Retold im Test: Tolle Grafik kommt mit 60-FPS-Limit",
-    "date": "2026-12-02",
-    "category": "Hardware",
-    "description": "Wir haben uns die PC-Version von Rayman Legends Retold genauer angesehen und auf GeForce, Radeon und Arc getestet. Die Grafik überzeugt, doch mehrere für Ubisoft doch sehr merkwürdige Entscheidungen beeinflussen das S...",
-    "url": "https://www.computerbase.de/artikel/gaming/rayman-legends-retold-benchmark-test.100557/",
-    "image": null,
-    "source": "ComputerBase"
-  },
-  {
-    "title": "Kyber Galaxy: Nvidia und SpaceX schießen Vera Rubin ins Weltall",
-    "date": "2026-12-02",
-    "category": "Hardware",
-    "description": "Kyber Galaxy auf Basis von Vera Rubin NVL72 soll 2027 starten: 72 Rubin-GPUs und 36 Vera-CPUs arbeiten dafür als ein gekoppelter Rechner. Ergänzt um GeoNeMo, cuGeo und cuRF zielt die Plattform auf geospatiale KI im Or...",
-    "url": "https://www.computerbase.de/news/pc-systeme/kyber-galaxy-nvidia-und-spacex-schiessen-vera-rubin-ins-weltall.100630/",
-    "image": null,
-    "source": "ComputerBase"
-  },
-  {
-    "title": "AMD-CTO Papermaster: Rückgang im Consumer-Geschäft macht RAM für Server frei",
-    "date": "2026-12-02",
-    "category": "Hardware",
-    "description": "AMDs CTO Mark Papermaster hat im Rahmen einer Konferenz erklärt, dass auch sie von einer langen Speicher-Durststrecke ausgehen. Das Unternehmen wird sich voll auf das Profigeschäft konzentrieren, denn hier sei auf Jah...",
-    "url": "https://www.computerbase.de/news/prozessoren/amd-cto-papermaster-rueckgang-im-consumer-geschaeft-macht-ram-fuer-server-frei.100625/",
-    "image": null,
-    "source": "ComputerBase"
-  },
-  {
-    "title": "Anzeige: Haribo-USB-Ladegerät mit 65 W und drei Anschlüssen für unter 15 Euro",
-    "date": "2026-12-02",
-    "category": "Angebote",
-    "description": "Ein Netzteil für Smartphone, Tablet und Notebook: Das Haribo-Ladegerät bietet 65 W Spitzenleistung und ist bei Amazon wieder günstiger verfügbar. (Technik/Hardware, Amazon)",
-    "url": "https://www.golem.de/news/anzeige-haribo-usb-ladegeraet-mit-65-w-und-drei-anschluessen-fuer-unter-15-euro-2612-215926.html",
-    "image": "https://www.golem.de/2612/215926-611869-611867_rc.jpg",
-    "source": "Golem"
-  },
-  {
-    "title": "Anzeige: Tiefstpreis zum 540-Hz-OLED-Monitor von LG gilt auch nach dem Black Friday",
-    "date": "2026-12-02",
-    "category": "Hardware",
-    "description": "Bei Amazon gibt es den 27 Zoll großen OLED-Monitor LG Ultragear 27GX790B-B mit RGB-Tandem-Panel und 540 Hz weiterhin zum Tiefstpreis. Doch das Angebot gilt nur noch wenige Tage. (OLED, Display)",
-    "url": "https://www.golem.de/news/anzeige-tiefstpreis-zum-540-hz-oled-monitor-von-lg-gilt-auch-nach-dem-black-friday-2612-215917.html",
-    "image": "https://www.golem.de/2612/215917-611842-611840_rc.jpg",
-    "source": "Golem"
-  },
-  {
-    "title": "Jensen Huang: Nvidia-Chef mit Gedächtnislücken in Kongress-Befragung",
-    "date": "2026-12-02",
-    "category": "Industrie",
-    "description": "Nvidia-Chef Jensen Huang ist nach seiner Rückkehr von US-Abgeordneten befragt worden. Laut ihnen konnte er sich an sehr vieles nicht erinnern. (Jensen Huang, Nvidia)",
-    "url": "https://www.golem.de/news/jensen-huang-nvidia-chef-mit-gedaechtnisluecken-in-kongress-befragung-2612-215907.html",
-    "image": "https://www.golem.de/2612/215907-611784-611782_rc.jpg",
-    "source": "Golem"
-  },
-  {
-    "title": "Micron: 64-GB-DDR5-Module auf 1γ mit 8.000 MT/s und 20 Prozent weniger Verbrauch",
-    "date": "2026-12-02",
-    "category": "Industrie",
-    "description": "Micron startet die Bemusterung der branchenweit ersten 64-GB-DDR5-CUDIMM- und -CSODIMM-Module auf Basis des 1γ-Node. Die Riegel laufen zunächst mit 8.000 MT/s und sollen später 9.200 MT/s erreichen. Der Verbrauch soll...",
-    "url": "https://www.pcgameshardware.de/RAM-Hardware-154108/News/Micron-1-gamma-64-GB-DDR5-CUDIMM-CSODIMM-1561710/",
-    "image": "https://www.pcgameshardware.de/screenshots/original/2026/12/Micron-DDR5-CUDIMM-CSODIMM-pcgh.jpg",
-    "source": "PCGH"
-  },
-  {
-    "title": "Fast 30 Jahre später – Weltraum-Klassiker Wing Commander: Prophecy bekommt Fan-Upgrade",
-    "date": "2026-12-02",
-    "category": "Hardware",
-    "description": "Wing Commander: Prophecy ist seit knapp einem Monat in der 30th Anniversary Edition erhältlich und hat kürzlich ein Fan-Add-on mit Koop-Kampagne und Frameraten von bis zu 240 Fps im Weltraumkampf erhalten.",
-    "url": "https://www.pcgameshardware.de/Wing-Commander-Prophecy-Spiel-42573/News/Fan-Projekt-Mod-Add-on-Battlecom-Update-Upgrade-1561691/",
-    "image": "https://www.pcgameshardware.de/screenshots/970x546/2026/12/Wing-Commander-Prophecy-1-pcgh.jpg",
-    "source": "PCGH"
-  },
-  {
-    "title": "Elden Ring: Gratis-Mod liefert DLSS 5, FSR 4 und Frame Generation",
-    "date": "2026-12-02",
-    "category": "Hardware",
-    "description": "Der GPC-Upscaler 1.0.31 für Elden Ring ersetzt TAA durch DLSS, FSR oder XeSS und hebt das Limit von 60 Fps auf. GPC-Surgeon bietet den Download kostenlos auf Patreon an. Auf seiner Geforce RTX 4070 Super laufen selbst...",
-    "url": "https://www.pcgameshardware.de/Elden-Ring-Spiel-67687/News/DLSS-5-Frame-Generation-Mod-GPC-Upscaler-RTX-4070-Super-1561659/",
-    "image": "https://www.pcgameshardware.de/screenshots/970x546/2026/12/Elden-Ring-Mod-DLSS-5-pcgh.jpg",
-    "source": "PCGH"
-  },
-  {
-    "title": "[PLUS] Tuning-Guide: Geforce RTX 5080 im Griff - Mehr Fps, weniger Lärm, höhere Effizienz",
-    "date": "2026-12-02",
-    "category": "Hardware",
-    "description": "PCGH Plus: Ganzer Generationssprung, halber Leistungshüpfer - das ist Nvidias Geforce RTX 5080. Wie viel Tuning lässt sie zu? Gelingt der Satz über die Zehn-Prozent-Hürde? Bühne frei, jetzt spricht sie für sich selbst...",
-    "url": "https://www.pcgameshardware.de/Geforce-RTX-5080-Grafikkarte-281030/Specials/Tuning-Geforce-RTX-5080-im-Griff-1469747/",
-    "image": "https://www.pcgameshardware.de/screenshots/970x546/2025/04/aufmacher_tuning_geforce_RTX2080-pcgh.jpg",
-    "source": "PCGH"
-  },
-  {
-    "title": "Can it run Crysis? Erste Bilder zeigen den legendären Hardware-Stresstest mit Pathtracing",
-    "date": "2026-12-02",
-    "category": "Software",
-    "description": "Der legendäre Hardware-Härtetest aus dem Jahr 2007 könnte zu einer neuen Herausforderung für aktuelle PCs werden. Ein bekanntes Modding-Projekt arbeitet an einer technisch aufwendigen Neuauflage der Grafik.",
-    "url": "https://www.pcgameshardware.de/Crysis-Spiel-20597/News/Can-it-run-Crysis-Erste-Bilder-zeigen-den-legendaeren-Hardware-Stresstest-mit-Pathtracing-1561638/",
-    "image": "https://www.pcgameshardware.de/screenshots/970x546/2026/12/Crysis-Path-Tracing-Mod-01-pcgh.jpg",
-    "source": "PCGH"
-  },
-  {
-    "title": "Alles zur Volks-KI Strata für Gaming-PCs: Das und mehr in PCGH 01/27",
-    "date": "2026-12-02",
-    "category": "Hardware",
-    "description": "Die PCGH 01/2027 wirft einen Blick auf die leistungsstarke „Volks-KI“ Strata. Außerdem: 20 Jahre Geforce 8800 GTX und der Wandel von AMD vom Sanierungsfall zum KI-Giganten. Das und mehr im neuen Heft!",
-    "url": "https://www.pcgameshardware.de/PC-Games-Hardware-Brands-18366/Specials/PCGH-01-2027-Magazin-315-DVD-Download-PDF-1561276/",
-    "image": "https://www.pcgameshardware.de/screenshots/970x546/2026/11/Abobanner_2024_Artikel-pcgh.jpg",
-    "source": "PCGH"
-  },
-  {
-    "title": "Nvidia: Experimenteller Linux-Support für RTX Spark angekündigt",
-    "date": "2026-12-02",
-    "category": "Hardware",
-    "description": "Nvidia hat experimentellen Linux-Support für RTX Spark angekündigt. Unterstützt werden zwei Distributionen auf ausgewählten Geräten.",
-    "url": "https://www.pcgameshardware.de/RTX-Spark-Hardware-286023/News/Nvidia-Experimenteller-Linux-Support-angekuendigt-1561688/",
-    "image": "https://www.pcgameshardware.de/screenshots/970x546/2026/06/nvidia-rtx-spark-pcgh.jpg",
-    "source": "PCGH"
-  },
-  {
-    "title": "Steam-Umfrage: 16 GiB RAM verteidigen Platz eins, 32 GiB treten auf der Stelle",
-    "date": "2026-12-02",
-    "category": "Hardware",
-    "description": "In Valves Steam-Umfrage für November 2026 liegen 16 GiB RAM weiter vor 32 GiB. 52,36 Prozent der erfassten Spiele-PCs haben höchstens 16 GiB. Für ein Kit mit 32 GiB DDR5-6000 war zuletzt knapp sechsmal so viel fällig...",
-    "url": "https://www.pcgameshardware.de/RAM-Hardware-154108/News/Steam-Hardware-Umfrage-November-2026-16-GiB-1561637/",
-    "image": "https://www.pcgameshardware.de/screenshots/970x546/2026/12/Corsair-Vengeance-RGB-pcgh.jpg",
-    "source": "PCGH"
-  },
-  {
-    "title": "AMD überrascht mit neuen Ryzen-CPUs: Dahinter steckt gut drei Jahre alte Technik",
-    "date": "2026-12-02",
-    "category": "Hardware",
-    "description": "AMD erweitert Ryzen 8000 um sieben neue Desktop-CPUs auf Zen-4-Basis, darunter Modelle mit und ohne integrierte Grafikeinheit sowie NPU. Preise fehlen noch.",
-    "url": "https://www.pcgameshardware.de/AMD-Zen-Architektur-261795/News/AMD-ueberrascht-mit-neuen-Ryzen-CPUs-gut-drei-Jahre-alte-Technik-1561651/",
-    "image": "https://www.pcgameshardware.de/screenshots/970x546/2024/01/Ryzen-8000G-pcgh.png",
-    "source": "PCGH"
-  },
-  {
-    "title": "Rayman Legends Retold im Test mit Benchmarks: Charmanter Raytracing-Hüpfer",
-    "date": "2026-12-02",
-    "category": "Software",
-    "description": "Es wurde Zeit: Rayman erstrahlt nun mit Raytracing – in Rayman Legends Retold. Das 2,5D-Jump'n'Run ist bildhübsch, kindgerecht und fantastisch vertont. Welche Hardware flüssiges Hüpfen ermöglicht, klärt PCGH im Techni...",
-    "url": "https://www.pcgameshardware.de/Rayman-Legends-Retold-Spiel-78173/Specials/Systemanforderungen-PC-Test-Benchmarks-1561371/",
-    "image": "https://www.pcgameshardware.de/screenshots/970x546/2026/11/Rayman-Legends-Retold_Raytracing_DLSS_maxed-und-downsampled-24-pcgh.jpg",
-    "source": "PCGH"
-  },
-  {
-    "title": "Kyber Galaxy: NVIDIA stellt Vera-Rubin-System für den Orbit vor",
-    "date": "2026-12-02",
-    "category": "Industrie",
-    "description": "NVIDIA hat auf der GTC in Washington ein gemeinsam mit SpaceX entwickeltes Rechensystem für den Einsatz im Weltraum vorgestellt.",
-    "url": "https://www.hardwareluxx.de/index.php/news/allgemein/wirtschaft/71142-kyber-galaxy-nvidia-stellt-vera-rubin-system-fuer-den-orbit-vor.html",
-    "image": "https://www.hardwareluxx.de/images/cdn02/uploads/2026/Dec/catchy_case_8l/nvidia_kyper_galaxy_680px.jpeg",
-    "source": "HardwareLuxx"
-  },
-  {
-    "title": "Intel Iron Rapids: Externe Entwickler arbeiten an der neuen Xeon-Architektur mit",
-    "date": "2026-12-02",
-    "category": "Hardware",
-    "description": "Intel hat auf der UBS-Technologiekonferenz am 1. Dezember Iron Rapids als Codenamen einer künftigen Xeon-Generation genannt.",
-    "url": "https://www.hardwareluxx.de/index.php/news/hardware/prozessoren/71163-intel-iron-rapids-externe-entwickler-arbeiten-an-der-neuen-xeon-architektur-mit.html",
-    "image": "https://www.hardwareluxx.de/images/cdn02/uploads/2024/Jun/supple_sensor_3i/intel-xeon6-samples-00011_680px.jpeg",
-    "source": "HardwareLuxx"
-  },
-  {
-    "title": "AMD Zen 6: Olympic Ridge soll über 6 GHz takten und mehr OC-Optionen bieten",
-    "date": "2026-12-02",
-    "category": "Hardware",
-    "description": "AMDs kommende Desktop-Prozessoren mit Zen-6-Kernen könnten erstmals einen Boost-Takt von mehr als 6 GHz erreichen.",
-    "url": "https://www.hardwareluxx.de/index.php/news/hardware/prozessoren/71162-amd-zen-6-olympic-ridge-soll-ueber-6-ghz-takten-und-mehr-oc-optionen-bieten.html",
-    "image": "https://www.hardwareluxx.de/images/cdn02/uploads/2024/Oct/bonny_heap_hg/amd-zen-5-ccd-fritzchenfritz-09_680px.jpg",
-    "source": "HardwareLuxx"
-  },
-  {
-    "title": "Micron startet Sampling von 64-GB-CUDIMMs und -CSODIMMs: DDR5-8000 zum Start, DDR5-9200 geplant",
-    "date": "2026-12-02",
-    "category": "Hardware",
-    "description": "Micron hat laut Pressemitteilung mit dem Sampling neuer DDR5-Module mit einer Kapazität von 64 GB begonnen, die bereits auf der aktuellen 1γ-DRAM-Fertigung basieren.",
-    "url": "https://www.hardwareluxx.de/index.php/news/hardware/arbeitsspeicher/71159-micron-startet-sampling-von-64-gb-cudimms-und-csodimms-ddr5-8000-zum-start-ddr5-9200.html",
-    "image": "https://www.hardwareluxx.de/images/cdn02/uploads/2024/Oct/brisk_chiplet_r1/crucial-cudimm-ddr5-6400-01_680px.jpg",
-    "source": "HardwareLuxx"
-  },
-  {
-    "title": "Nova Lake-S: Core Ultra Series 4 kommt im Desktop mit PL1=PL2=250 W",
-    "date": "2026-12-02",
-    "category": "Hardware",
-    "description": "Für alle Desktop-Prozessoren der Reihe Nova Lake-S, bzw. Core Ultra Series 4 mit freiem Multiplikator und einem Compute-Tile, die auf der CES vorgestellt werden, soll Intel im Performance-Profil PL1 und PL2 jeweils 25...",
-    "url": "https://www.hardwareluxx.de/index.php/news/hardware/prozessoren/71157-nova-lake-s-core-ultra-series-4-kommt-im-desktop-mit-pl1-pl2-250-w.html",
-    "image": "https://www.hardwareluxx.de/tmpl/android-chrome-192x192.png",
-    "source": "HardwareLuxx"
-  },
-  {
-    "title": "NAND Suppliers Post Record Quarter as Consumer Prices Start to Slip",
-    "date": "2026-12-02",
-    "category": "Hardware",
-    "description": "NAND makers reportedly shipped just 6% more bits in the third quarter of 2026, yet their revenue climbed 23% to an all-time quarterly high, according to new data from Counterpoint Research. Prices did all the heavy li...",
-    "url": "https://www.techpowerup.com/355429/nand-suppliers-post-record-quarter-as-consumer-prices-start-to-slip",
-    "image": "https://www.techpowerup.com/img/fEeVwgBxdQBr5z3t.jpg",
-    "source": "TechPowerUp"
-  },
-  {
-    "title": "Raijintek Introduces ENYO WT20, WT10, and WT5 E-ATX Server and Workstation Chassis",
-    "date": "2026-12-02",
-    "category": "Hardware",
-    "description": "Raijintek has introduced three new chassis in the ENYO series dedicated to workstations and servers. Named WT20, WT10, and WT5, the chassis support E-ATX motherboards and a wide range of cooling and expansion options....",
-    "url": "https://www.techpowerup.com/355426/raijintek-introduces-enyo-wt20-wt10-and-wt5-e-atx-server-and-workstation-chassis",
-    "image": "https://www.techpowerup.com/img/jP4L194W4GNrlYhK.jpg",
-    "source": "TechPowerUp"
-  },
-  {
-    "title": "GIGABYTE Showcases AI Solutions for Military Simulation and Training at IITSEC 2026",
-    "date": "2026-12-02",
-    "category": "Hardware",
-    "description": "GIGABYTE is showcasing its AI Solutions portfolio at I/ITSEC 2026, built around three core pillars: edge AI solutions, AI workstations and enterprise applications. At Booth #593, the company is bringing together local...",
-    "url": "https://www.techpowerup.com/355375/gigabyte-showcases-ai-solutions-for-military-simulation-and-training-at-iitsec-2026",
-    "image": "https://www.techpowerup.com/img/KqsDvFynQ6RbESIu.jpg",
-    "source": "TechPowerUp"
-  },
-  {
-    "title": "(PR) Sony Introduces the UAB-C200 USB DAC",
-    "date": "2026-12-02",
-    "category": "Hardware",
-    "description": "Sony today announced the UAB-C200, a compact USB DAC that brings high-quality sound to music played on a smartphone or PC using wired headphones, leveraging audio technology inherited from Walkman. The cable separates...",
-    "url": "https://www.techpowerup.com/355427/sony-introduces-the-uab-c200-usb-dac",
-    "image": "https://www.techpowerup.com/img/tnPC7EpFExGOtzDE.jpg",
-    "source": "TechPowerUp"
-  },
-  {
-    "title": "Keychron Launches F6 Ultra Wireless Gaming Macro Pad in Collaboration With KAZ Roguelite Indie Game",
-    "date": "2026-12-02",
-    "category": "Markt",
-    "description": "Keychron has expanded its macro pad line-up, introducing the F6 Ultra, a new wireless five-key (and a rotary knob) keypad designed in collaboration with the indie game KAZ. The F6 Ultra KAZ SE has a plastic housing wi...",
-    "url": "https://www.techpowerup.com/355423/keychron-launches-f6-ultra-wireless-gaming-macro-pad-in-collaboration-with-kaz-roguelite-indie-game",
-    "image": "https://www.techpowerup.com/img/xptXEY5va1ai2pm4.jpg",
-    "source": "TechPowerUp"
-  },
-  {
-    "title": "Put Your GPU to Work: Offline AI Video Enhancement with Aiarty (Black Friday Deal)",
-    "date": "2026-12-02",
-    "category": "Hardware",
-    "description": "Modern GPUs are no longer used exclusively for gaming and 3D rendering. They also support an expanding range of local AI workloads, including image and video processing. For PC enthusiasts with large collections of ol...",
-    "url": "https://www.techpowerup.com/354822/put-your-gpu-to-work-offline-ai-video-enhancement-with-aiarty-black-friday-deal",
-    "image": "https://www.techpowerup.com/img/XQpvsmGR08ZtxJJc.jpg",
-    "source": "TechPowerUp"
-  },
-  {
-    "title": "AMD Zen 6 Could Let You Undervolt Each Ryzen Chiplet Separately",
-    "date": "2026-12-02",
-    "category": "Hardware",
-    "description": "Yuri Bubliy, the developer behind the HYDRA tuning tool and Ryzen DRAM calculator, has published the first part of his Zen 6 firmware findings. The most interesting addition is PBO Nitro, which is a new tier that sits...",
-    "url": "https://www.techpowerup.com/355424/amd-zen-6-could-let-you-undervolt-each-ryzen-chiplet-separately",
-    "image": "https://www.techpowerup.com/img/X14x2O9SZk1ubhSY.jpg",
-    "source": "TechPowerUp"
-  },
-  {
-    "title": "AMD Zen 6 \"Olympic Ridge\" CPUs Could Clear 6 GHz",
-    "date": "2026-12-02",
-    "category": "Hardware",
-    "description": "AMD's desktop Ryzen chips have topped out at 5.7 GHz ever since Zen 4 launched in 2022. It looks like Zen 6 might finally change that, at least according to one Chiphell leaker, Zhang Zhonghao. Although his latest pos...",
-    "url": "https://www.techpowerup.com/355421/amd-zen-6-olympic-ridge-cpus-could-clear-6-ghz",
-    "image": "https://www.techpowerup.com/img/Dg7Ksk22tPwAPoET.jpg",
-    "source": "TechPowerUp"
-  },
-  {
-    "title": "Epomaker Reveals HIT Arcade Controller With Silent HE Switches",
-    "date": "2026-12-02",
-    "category": "Hardware",
-    "description": "Building on its seemingly ever-expanding list of gaming and productivity peripherals, Epomaker has just revealed the HIT arcade control pad designed around fighting games. The controller features a leverless layout, r...",
-    "url": "https://www.techpowerup.com/355412/epomaker-reveals-hit-arcade-controller-with-silent-he-switches",
-    "image": "https://www.techpowerup.com/img/pFpWJjyJGxUrjsVb.jpg",
-    "source": "TechPowerUp"
-  },
-  {
-    "title": "(PR) iMP Announces DLX+LED Multi-Function Charge, Cool and Store Stand for Steam Machine",
-    "date": "2026-12-02",
-    "category": "Hardware",
-    "description": "iMP announce new DLX+LED Multi-Function Charge, Cool and Store Stand for Steam Machine. The ultimate base for your console, controllers, headset and more. Stylishly engineered to complement your Steam Machine, this sl...",
-    "url": "https://www.techpowerup.com/355422/imp-announces-dlx-led-multi-function-charge-cool-and-store-stand-for-steam-machine",
-    "image": "https://www.techpowerup.com/img/pjCecWmKHZFv3zuQ.jpg",
-    "source": "TechPowerUp"
-  },
-  {
-    "title": "(PR) AMD Appoints Jeff Wittich to Lead Data Center GPU Business",
-    "date": "2026-12-02",
-    "category": "Hardware",
-    "description": "AMD today announced that Jeff Wittich has joined the company as senior vice president and general manager, Data Center GPU Business. Wittich will report to Vamsi Boppana, senior vice president, AI Group, and will join...",
-    "url": "https://www.techpowerup.com/355420/amd-appoints-jeff-wittich-to-lead-data-center-gpu-business",
-    "image": "https://www.techpowerup.com/img/A3TK3PizFziWycCn.jpg",
     "source": "TechPowerUp"
   }
 ]
