@@ -1,5 +1,230 @@
 [
   {
+    "title": "Donnerstag: Milliardenstrafe für Google, Straffreiheit für Sicherheitsforscher",
+    "date": "2026-12-17",
+    "category": "Hardware",
+    "description": "Teurer KI-Zwang für Kinder + Forderung nach Computerstrafrechtsreform + Millionen-Diebstahl von Nvidia-Chips + EA und Scopely als Teil von Savvy + #heiseshow",
+    "url": "https://www.heise.de/news/Donnerstag-Milliardenstrafe-fuer-Google-Straffreiheit-fuer-Sicherheitsforscher-11563816.html?wt_mc=rss.red.ho.ho.rdf.beitrag.beitrag",
+    "image": "https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/2/1/1/8/7/thursday-3620f78a0a394c26.jpeg",
+    "source": "Heise"
+  },
+  {
+    "title": "200-Millionen-Dollar-Diebstahl von Nvidia-Chips in Südkalifornien gestoppt",
+    "date": "2026-12-17",
+    "category": "Hardware",
+    "description": "Zwei gestohlene Sattelzüge voller Nvidia-Chips wurden vor der illegalen Ausfuhr sichergestellt. Chip-Exportverbote sorgen für einen kriminellen Wachstumsmarkt.",
+    "url": "https://www.heise.de/news/200-Millionen-Dollar-Diebstahl-von-Nvidia-Chips-in-Suedkalifornien-gestoppt-11563806.html?wt_mc=rss.red.ho.ho.rdf.beitrag.beitrag",
+    "image": "https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/2/1/1/8/2/Uber-Freight-Lastwagen-LKW-6516ea61a86655f1.jpeg",
+    "source": "Heise"
+  },
+  {
+    "title": "Intel Core Ultra 4 BFC: Nova Lake mit riesigem „Big Fucking Cache“ (L3) gesichtet (Update)",
+    "date": "2026-12-17",
+    "category": "Hardware",
+    "description": "Keine drei Wochen vor der vermuteten Enthüllung auf der CES 2027 gibt es nun das erste Bild von Intel Nova Lake mit riesigem L3-Cache. Der „Die Shot“ macht auch sichtbar, dass durch unterschiedliche Fertigungsstufen d...",
+    "url": "https://www.computerbase.de/news/prozessoren/nova-lake-bfc-die-shot-erste-bilder-zeigen-riesigen-l3-cache-und-tiles-im-details.100876/",
+    "image": null,
+    "source": "ComputerBase"
+  },
+  {
+    "title": "Treiber-Update: AMD Adrenalin 26.12.1 ergänzt Spiele­unter­stützung und DXCGC",
+    "date": "2026-12-17",
+    "category": "Hardware",
+    "description": "AMD hat den Grafiktreiber Adrenalin Edition 26.12.1 veröffentlicht. Das Update ergänzt Unterstützung für drei Spiele und Microsofts DirectX Compute Graph Compiler (DXCGC) auf ausgewählten Radeon- und Ryzen-AI-GPUs. Zu...",
+    "url": "https://www.computerbase.de/news/grafikkarten/treiber-update-amd-adrenalin-26-12-1-ergaenzt-spieleunterstuetzung-und-dxcgc.100880/",
+    "image": null,
+    "source": "ComputerBase"
+  },
+  {
+    "title": "Affären und Chip-Schmuggel: New Yorker Ge­ne­ral­staats­an­wäl­tin ermittelt gegen Nvidia",
+    "date": "2026-12-17",
+    "category": "Industrie",
+    "description": "New Yorks Generalstaatsanwältin Letitia James soll untersuchen, was Nvidias Verwaltungsrat und die Konzernführung über die Affären von CEO Jensen Huang und seine Geschäfte mit Megaspeed wussten. US-Behörden verdächtig...",
+    "url": "https://www.computerbase.de/news/wirtschaft/affaeren-und-chip-schmuggel-new-yorker-generalstaatsanwaeltin-ermittelt-gegen-nvidia.100875/",
+    "image": null,
+    "source": "ComputerBase"
+  },
+  {
+    "title": "Media Enhancement: Frame Generation bringt Kinofilme von 24 auf bis zu 240 FPS",
+    "date": "2026-12-17",
+    "category": "Hardware",
+    "description": "Ein kostenloses Windows-Werkzeug verspricht flüssigere Filme im Media Player Classic Home Cinema: Media Enhancement berechnet mit Nvidias Video Effects SDK bis zu neun zusätzliche Bilder zwischen zwei aufeinanderfolge...",
+    "url": "https://www.computerbase.de/news/audio-video-foto/media-enhancement-frame-generation-bringt-kinofilme-von-24-auf-bis-zu-240-fps.100872/",
+    "image": null,
+    "source": "ComputerBase"
+  },
+  {
+    "title": "EG8 mit PCIe 5.0: Kioxia macht OEM-PC-SSDs schneller und effizienter",
+    "date": "2026-12-17",
+    "category": "Hardware",
+    "description": "Kioxia bringt eine neue SSD-Serie für OEM-PCs heraus. Die EG8 folgt auf die EG7 und bietet unter anderem durch den Wechsel auf PCIe 5.0 noch etwas mehr Leistung. Erneut spricht der Hersteller von „Kosteneffizienz“ und...",
+    "url": "https://www.computerbase.de/news/storage/eg8-mit-pcie-5-0-kioxia-macht-oem-pc-ssds-schneller-und-effizienter.100868/",
+    "image": null,
+    "source": "ComputerBase"
+  },
+  {
+    "title": "Duschen mit Nvidia: Zwei GeForce RTX 4090 sorgen für warmes Wasser",
+    "date": "2026-12-17",
+    "category": "Hardware",
+    "description": "Superheat hatte zur CES 2026 einen Warmwasserbereiter mit integriertem Bitcoin-Miner vorgestellt. Ein Jahr später will das US-Unternehmen seinen Kunden mit dem Superheat I2C nun einen KI-Server für den heimischen Haus...",
+    "url": "https://www.computerbase.de/news/grafikkarten/duschen-mit-nvidia-zwei-geforce-rtx-4090-sorgen-fuer-warmes-wasser.100871/",
+    "image": null,
+    "source": "ComputerBase"
+  },
+  {
+    "title": "Diebstahl von KI-Hardware: Polizei stellt Nvidia-Chips im Wert von über 200 Millionen US-Dollar ...",
+    "date": "2026-12-17",
+    "category": "Hardware",
+    "description": "Die US-Polizei konnte zwei Sattelauflieger voll Nvidia-Chips sicherstellen, den Diebstahl eines dritten verhindern und zwei Personen verhaften. (Nvidia, Prozessor)",
+    "url": "https://www.golem.de/news/diebstahl-von-ki-hardware-polizei-stellt-nvidia-chips-im-wert-von-ueber-200-millionen-us-dollar-sicher-2612-216502.html",
+    "image": "https://www.golem.de/2612/216502-614638-614636_rc.jpg",
+    "source": "Golem"
+  },
+  {
+    "title": "Für 60 Pfund auf Vinted: Krankenhaus-Grafikkarte wird zur Gaming-GPU",
+    "date": "2026-12-17",
+    "category": "Hardware",
+    "description": "Ein Youtuber hat auf Vinted für 60 britische Pfund eine Grafikkarte erworben, die eigentlich für die medizinische Bildgebung vorgesehen ist. Mit einigen Anpassungen lassen sich darauf auch aktuelle Spiele ausführen.",
+    "url": "https://www.pcgameshardware.de/Grafikkarten-Grafikkarte-97980/News/Barco-MXRT-6700-Grafikkarte-Vinted-Gaming-Test-1562755/",
+    "image": "https://www.pcgameshardware.de/screenshots/970x546/2026/12/Gaming-Grafikkarte-fuer-60-Pfund-Kurioser-Fund-auf-Vinted-pcgh.jpg",
+    "source": "PCGH"
+  },
+  {
+    "title": "PS6: Sony arbeitet an KI-Technik gegen ein bekanntes Raytracing-Problem",
+    "date": "2026-12-17",
+    "category": "Software",
+    "description": "Zwei neue Patentanmeldungen von Sony geben einen Einblick in die mögliche Grafiktechnik der Playstation 6. Der Hersteller widmet sich dabei unter anderem einem bekannten Problem bei der Verwendung von Raytracing.",
+    "url": "https://www.pcgameshardware.de/Playstation-6-Konsolen-281371/News/PS6-Sony-Patent-Raytracing-KI-Denoising-1562682/",
+    "image": "https://www.pcgameshardware.de/screenshots/970x546/2025/01/PS6-pcgh.png",
+    "source": "PCGH"
+  },
+  {
+    "title": "[PLUS] Ryzen 7 5800X3D mit drei GPUs im Test: Wo Upsampling wie DLSS an seine Grenzen stößt",
+    "date": "2026-12-17",
+    "category": "Hardware",
+    "description": "PCGH Plus: Mit DLSS, FSR und XeSS haben Sie die Qual der Wahl, welche Komponente zuerst limitiert: Prozessor oder Grafikkarte. Wir haben getestet, wie sich ein Ryzen 7 5800X3D mit drei Grafikkarten schlägt. Der Artike...",
+    "url": "https://www.pcgameshardware.de/Grafikkarten-Grafikkarte-97980/Specials/DLSS-FSR-XeSS-CPU-oder-GPU-Limit-Ryzen-7-5800X3D-1547135/",
+    "image": "https://www.pcgameshardware.de/screenshots/970x546/2026/07/aufmacher_upsampling_dreamteams-pcgh.jpg",
+    "source": "PCGH"
+  },
+  {
+    "title": "Intel Core Ultra 4000 (Nova Lake): Release, Modelle, Leistung im Überblick [Update]",
+    "date": "2026-12-17",
+    "category": "Software",
+    "description": "Intel bereitet mit Nova Lake die nächste Desktop-CPU-Generation vor. Erste Benchmarks zeigen konkurrenzfähige CPU-Leistung, aber auch mögliche Rückschritte bei der integrierten Grafik. Alle Infos zu Release, Modellen...",
+    "url": "https://www.pcgameshardware.de/CPU-CPU-154106/Specials/Nova-Lake-Intel-Core-Ultra-4000-1562410/",
+    "image": "https://www.pcgameshardware.de/screenshots/970x546/2026/12/Intel-Core-Ultra-Nova-Lake-Chip-pcgh.jpg",
+    "source": "PCGH"
+  },
+  {
+    "title": "Samsung Galaxy S27 Plus, Pro und Ultra: Release, Preise, Specs und Gerüchte im Überblick [Update]",
+    "date": "2026-12-17",
+    "category": "Hardware",
+    "description": "Samsung arbeitet an seiner nächsten Generation von High-End-Smartphones. Was ist bereits zum Galaxy S27, Plus, Pro und Ultra bekannt? PCGH sammelt alle relevanten Informationen und Gerüchte zu Release, Prozessor, Auss...",
+    "url": "https://www.pcgameshardware.de/Galaxy-S-Serie-Smartphone-239714/Specials/Samsung-27-Ultra-Release-Preis-Specs-Geruechte-1562398/",
+    "image": "https://www.pcgameshardware.de/screenshots/970x546/2026/11/Galaxy-S27-Pro-Ultra-KI-Render-pcgh.jpg",
+    "source": "PCGH"
+  },
+  {
+    "title": "Core Ultra 7 4850K und 5 4650KF: Geekbench-Einträge für zwei neue Nova-Lake-CPUs",
+    "date": "2026-12-17",
+    "category": "Hardware",
+    "description": "Mit dem Core Ultra 7 4850K und dem Core Ultra 5 4650KF wurden zwei zuvor geleakte CPUs aus Intels kommender Nova-Lake-Generation im Geekbench 7 gesichtet. Neben den Spezifikationen wurden auch Test-Ergebnisse öffentlich.",
+    "url": "https://www.pcgameshardware.de/Intel-Core-Ultra-Architektur-280887/News/7-4850K-5-4650KF-Nova-Lake-Geekbench-Specs-Test-Vergleich-1562725/",
+    "image": "https://www.pcgameshardware.de/screenshots/970x546/2026/12/Intel-Core-Ultra-Nova-Lake-Chip-pcgh.jpg",
+    "source": "PCGH"
+  },
+  {
+    "title": "Core Ultra 4 BFC: Rendering soll Details des Chipaufbaus mit riesigem Cache und CPU-Clustern zeigen",
+    "date": "2026-12-17",
+    "category": "Hardware",
+    "description": "Ein einfaches Profilbild des für Intel-Leaks bekannten X-Nutzers Jaykihn offenbart den vermeintlichen Aufbau der Core-Ultra-4-Prozessoren von Intel.",
+    "url": "https://www.hardwareluxx.de/index.php/news/hardware/prozessoren/71344-core-ultra-4-bfc-rendering-soll-details-des-chipaufbaus-mit-riesigem-cache-und-cpu-clustern.html",
+    "image": "https://www.hardwareluxx.de/images/cdn02/uploads/2026/Dec/eager_energies_wu/intel_nova_lake_s_chip_rendering_2_680px.png",
+    "source": "HardwareLuxx"
+  },
+  {
+    "title": "Diebstahl in Kalifornien: NVIDIA-Chips im Wert von über 200 Millionen US-Dollar sichergestellt",
+    "date": "2026-12-17",
+    "category": "Hardware",
+    "description": "Der Polizei im Süden Kaliforniens ist es gelungen, gestohlene NVIDIA-Chips mit einem geschätzten Verkaufswert von mehr als 200 Millionen US-Dollar sicherzustellen.",
+    "url": "https://www.hardwareluxx.de/index.php/news/allgemein/wirtschaft/71342-diebstahl-in-kalifornien-nvidia-chips-im-wert-von-ueber-200-millionen-us-dollar-sichergestellt.html",
+    "image": "https://www.hardwareluxx.de/images/cdn02/uploads/2025/May/sweet_cores_oz/nvidia_computex_2025_dgx_station_systems_5_680px.jpeg",
+    "source": "HardwareLuxx"
+  },
+  {
+    "title": "Externe Radeon-Grafikkarte: ASUS bringt das XG Core mit Radeon RX 9060 XT LP in den Handel",
+    "date": "2026-12-17",
+    "category": "Hardware",
+    "description": "Bereits auf der Gamescom 2026 konnten wir einen ersten Blick auf das ASUS XG Core werfen.",
+    "url": "https://www.hardwareluxx.de/index.php/news/hardware/grafikkarten/71343-externe-radeon-grafikkarte-asus-bringt-das-xg-core-mit-radeon-rx-9060-xt-lp-in-den-handel.html",
+    "image": "https://www.hardwareluxx.de/images/cdn02/uploads/2026/Dec/agile_chipset_1l/asus_xg_core_radeon_rx_9060_xt_lp_16gb_gddr6_1_680px.png",
+    "source": "HardwareLuxx"
+  },
+  {
+    "title": "Abwärme von GPUs nutzen: Zwei GeForce RTX 4090 sorgen für warmes Wasser",
+    "date": "2026-12-17",
+    "category": "Hardware",
+    "description": "Nachdem das US-amerikanische Unternehmen Superheat bereits zur CES 2026 einen Warmwasserbereiter mit integriertem Bitcoin-Miner vorgestellt hatte, folgt zur CES 2027 ein ähnliches Konzept für KI-Anwendungen.",
+    "url": "https://www.hardwareluxx.de/index.php/news/hardware/grafikkarten/71341-abwaerme-von-gpus-nutzen-zwei-geforce-rtx-4090-sorgen-fuer-warmes-wasser.html",
+    "image": "https://www.hardwareluxx.de/images/cdn02/uploads/2026/Dec/brainy_security_1f/superheat_i2c_1_680px.jpg",
+    "source": "HardwareLuxx"
+  },
+  {
+    "title": "TCOMAS-Lesertest: Testet die ANGL-Wasserkühlung!",
+    "date": "2026-12-17",
+    "category": "Hardware",
+    "description": "In Zusammenarbeit mit TCOMAS suchen wir drei interessierte Hardwareluxx-Leser und Community-Mitglieder, die eine brandaktuelle All-In-One-Wasserkühlung des Herstellers zusammen mit ihrer eigenen Hardware ausführlich a...",
+    "url": "https://www.hardwareluxx.de/index.php/news/hardware/wasserkuehlung/71303-tcomas-lesertest-testet-die-angl-wasserkuehlung.html",
+    "image": "https://www.hardwareluxx.de/images/cdn02/uploads/2026/Dec/softer_structure_3p/3bb58e59_2c95_4277_ae99_b1bbc85d4c88_680px.jpg",
+    "source": "HardwareLuxx"
+  },
+  {
+    "title": "(PR) LG to Unveil Brightest UltraGear 5K2K OLED Gaming Monitor Yet With an AI Sidekick at CES 2027",
+    "date": "2026-12-17",
+    "category": "Hardware",
+    "description": "LG Electronics (LG) will unveil its third-generation LG UltraGear evo GX9 gaming monitor (model 45GX950C) at CES 2027. Featuring a 45-inch 5K2K (5,120 x 2,160) OLED display with peak brightness up to 1,700 nits, the n...",
+    "url": "https://www.techpowerup.com/355900/lg-to-unveil-brightest-ultragear-5k2k-oled-gaming-monitor-yet-with-an-ai-sidekick-at-ces-2027",
+    "image": "https://www.techpowerup.com/img/hK2DXwJn6W47wvs6.jpg",
+    "source": "TechPowerUp"
+  },
+  {
+    "title": "Path Of Exile 2 Free-To-Play Launch Draws in Nearly 1 Million Players",
+    "date": "2026-12-17",
+    "category": "Markt",
+    "description": "Path of Exile 2 officially launched out of Early Access on December 11, also receiving an updated free-to-play pricing structure and a slew of QoL and content updates at the same time—with highlights including the con...",
+    "url": "https://www.techpowerup.com/355895/path-of-exile-2-free-to-play-launch-draws-in-nearly-1-million-players",
+    "image": "https://www.techpowerup.com/img/e0qhFxj3waETCDir.jpg",
+    "source": "TechPowerUp"
+  },
+  {
+    "title": "Replace Per-Seat AI Subscriptions With a $69.97 Lifetime Plan to 1min.AI",
+    "date": "2026-12-17",
+    "category": "Hardware",
+    "description": "Most AI tools bill per seat, so giving a small team chat, writing, and image tools means paying for several accounts every month. A cheaper way to equip everyone is 1min.AI, a single workspace for AI chat, writing, im...",
+    "url": "https://www.techpowerup.com/355728/replace-per-seat-ai-subscriptions-with-a-usd-69-97-lifetime-plan-to-1min-ai",
+    "image": "https://www.techpowerup.com/img/TPR1iBNwQyAckQug.jpg",
+    "source": "TechPowerUp"
+  },
+  {
+    "title": "Intel Nova Lake-S \"Die Shot\" Gives an Early Look at Its Tile Layout and BFC Cache",
+    "date": "2026-12-17",
+    "category": "Hardware",
+    "description": "We may have just gotten an early close look at Intel's big-cache Nova Lake-S chip. This comes from reliable Intel leaker Jaykihn, but not in the usual way. It's actually Jaykihn's new avatar on X, which was spotted by...",
+    "url": "https://www.techpowerup.com/355896/intel-nova-lake-s-die-shot-gives-an-early-look-at-its-tile-layout-and-bfc-cache",
+    "image": "https://www.techpowerup.com/img/Sk27rBXBoTlFbIp2.jpg",
+    "source": "TechPowerUp"
+  },
+  {
+    "title": "Lenovo Legion 7n Leaked as New RTX Spark Gaming Laptop",
+    "date": "2026-12-17",
+    "category": "Hardware",
+    "description": "In the lead-up to CES 2027, we've already seen leaks mention a new Lenovo gaming handheld powered by Intel Arc G3 Extreme CPU, and now, as per a Windows Latest report, it seems as though Lenovo will also be releasing...",
+    "url": "https://www.techpowerup.com/355893/lenovo-legion-7n-leaked-as-new-rtx-spark-gaming-laptop",
+    "image": "https://www.techpowerup.com/img/gI7i0LSrlM9BbYEA.jpg",
+    "source": "TechPowerUp"
+  },
+  {
     "title": "Bosgame M5 im Test: Potenter Mini-PC für lokale KI mit 128 GB RAM für 3000 Euro",
     "date": "2026-12-16",
     "category": "Hardware",
@@ -34,6 +259,24 @@
     "url": "https://www.heise.de/meinung/Bit-Rauschen-der-Prozessor-Podcast-Quantensensoren-messen-supergenau-11524963.html?wt_mc=rss.red.ho.ho.rdf.beitrag.beitrag",
     "image": "https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/0/1/5/1/5/Podcast_Bitrauschen_16_9-9bdff0d53ac3c8a7.jpeg",
     "source": "Heise"
+  },
+  {
+    "title": "Mega-Investition: Samsung baut drei neue Fabs für 75 Mrd. USD in den USA",
+    "date": "2026-12-16",
+    "category": "Industrie",
+    "description": "AI-Bubble oder Abschwung in Sicht? Mitnichten, machen TSMC und Samsung heute klar. Samsung hat wenige Stunden nach TSMCs Ankündigung ebenfalls eine Mega-Investition im Gepäck. Für insgesamt 133 Milliarden US-Dollar we...",
+    "url": "https://www.computerbase.de/news/wirtschaft/mega-investition-samsung-baut-drei-neue-fabs-fuer-75-mrd-usd-in-den-usa.100869/",
+    "image": null,
+    "source": "ComputerBase"
+  },
+  {
+    "title": "Autonomes Fahren: Here und Nvidia verzahnen Live-Karten mit Alpamayo-Stack",
+    "date": "2026-12-16",
+    "category": "Industrie",
+    "description": "Zum Auftakt der CES 2027 wollen Here und Nvidia zeigen, wie aktuelle Kartendaten die Künstliche Intelligenz zum Fahren des Autos unterstützen. Durch die Kombination von Geokontext, Verkehrsregeln und Streckeninformati...",
+    "url": "https://www.computerbase.de/news/mobilitaet/autonomes-fahren-here-und-nvidia-verzahnen-live-karten-mit-alpamayo-stack.100870/",
+    "image": null,
+    "source": "ComputerBase"
   },
   {
     "title": "Apple-Modems erhalten US-DRAM: Micron liefert ab 2028 LPDDR5X im Wert von 8,5 Mrd. US-Dollar",
@@ -99,31 +342,13 @@
     "source": "Golem"
   },
   {
-    "title": "G20-Gipfel: USA und China wollen bei Halbleitern kooperieren",
+    "title": "Nach 14 Jahren und 33,3 TB geschriebener Daten: OCZ Vertex 3 lebt mit 100 Prozent weiter",
     "date": "2026-12-16",
     "category": "Hardware",
-    "description": "Zuletzt verschärften die USA Beschränkungen bei Chips und Halbleiterfertigung. Trump und Xi sollen nun eine engere Zusammenarbeit vereinbart haben. (China, Nvidia)",
-    "url": "https://www.golem.de/news/g20-gipfel-usa-und-china-wollen-bei-halbleitern-kooperieren-2612-216455.html",
-    "image": "https://www.golem.de/2612/216455-614404-614402_rc.jpg",
-    "source": "Golem"
-  },
-  {
-    "title": "Anzeige: 34-Zoll-Curved-Gaming-Monitor im Angebot unter 220 Euro bei Amazon",
-    "date": "2026-12-16",
-    "category": "Hardware",
-    "description": "Ultrawide, 165 Hz und mit UWQHD-Auflösung: Dieser 34-Zoll-Gaming-Monitor ist jetzt bei Amazon im Angebot. (Technik/Hardware, Display)",
-    "url": "https://www.golem.de/news/anzeige-34-zoll-curved-gaming-monitor-im-angebot-unter-220-euro-bei-amazon-2612-216454.html",
-    "image": "https://www.golem.de/2612/216454-614397-614395_rc.jpg",
-    "source": "Golem"
-  },
-  {
-    "title": "Nvidia: Jensen Huang hat weitere Affären ins Ausland eingeräumt",
-    "date": "2026-12-16",
-    "category": "Industrie",
-    "description": "Der Nvidia-Chef hat weitere Seitensprünge zugegeben - und könnte sich mit seinen Aussagen in Widersprüche verstrickt haben. (Jensen Huang, Nvidia)",
-    "url": "https://www.golem.de/news/nvidia-jensen-huang-hat-weitere-affaeren-ins-ausland-eingeraeumt-2612-216438.html",
-    "image": "https://www.golem.de/2612/216438-614320-614318_rc.jpg",
-    "source": "Golem"
+    "description": "Ein Reddit-Nutzer zeigt seine Vertex-3-SSD vom Hersteller OCZ, die er vor 14 Jahren erworben hatte. Die SSD, die aufgrund von Kontroversen verschrien war, hat in der Zeit 33,3 TB an Daten geschrieben und weist keinerl...",
+    "url": "https://www.pcgameshardware.de/SSD-Hardware-255552/News/OCZ-Vertex-3-Verschleiss-geschriebene-Daten-Alter-1562710/",
+    "image": "https://www.pcgameshardware.de/screenshots/970x546/2026/12/OCZ-Vertex-3-Gesundheitszustand-pcgh.jpg",
+    "source": "PCGH"
   },
   {
     "title": "[PLUS] Windows 11 ohne KI: Copilot, Recall und weitere KI-Funktionen entfernen",
@@ -144,58 +369,13 @@
     "source": "PCGH"
   },
   {
-    "title": "AMD Ryzen 500: Erster Mini-PC kommt mit austauschbarem LPCAMM2-Speicher",
+    "title": "Neue Absatzchancen für NVIDIA: USA und China signalisieren Entspannung im Chipkrieg",
     "date": "2026-12-16",
     "category": "Hardware",
-    "description": "Zur CES 2027 zeigt Geekom den A10 Ultra. Der kompakte Rechner setzt auf AMDs kommende Ryzen-500-Generation und LPCAMM2-Module mit bis zu 8.533 MT/s. Wer später mehr RAM braucht, muss nicht gleich das komplette Gerät t...",
-    "url": "https://www.pcgameshardware.de/CPU-CPU-154106/News/AMD-Ryzen-500-Mini-PC-LPCAMM2-Geekom-A10-Ultra-1562704/",
-    "image": "https://www.pcgameshardware.de/screenshots/original/2026/12/Geekom-A10-Ultra-pcgh.webp",
-    "source": "PCGH"
-  },
-  {
-    "title": "Selbst Donald Trump spricht Nvidia falsch aus: Chip-Gigant stellt klar",
-    "date": "2026-12-16",
-    "category": "Hardware",
-    "description": "Das „N“ am Anfang heißt „En“: Nvidia zeigt auf X mit Häkchen und Kreuz, wie der eigene Name klingt. Vorausgegangen waren Anhörungen im US-Kongress, bei denen etliche Politiker ins Stolpern gerieten. Auch der US-Präsid...",
-    "url": "https://www.pcgameshardware.de/Grafikkarten-Grafikkarte-97980/News/Aussprache-Firmenname-richtig-Donald-Trump-1562697/",
-    "image": "https://www.pcgameshardware.de/screenshots/970x546/2026/12/NVIDIA-4800x2520-pcgh.png",
-    "source": "PCGH"
-  },
-  {
-    "title": "[PLUS] Undervolting vs. Powerlimit: Radeon RX 9070 XT und RTX 5070 Ti optimiert",
-    "date": "2026-12-16",
-    "category": "Hardware",
-    "description": "PCGH Plus: Wie zügelt man den Stromhunger aktueller GPUs: mit einem Powerlimit oder per Spannungsoptimierung? Radeon RX 9070 XT und Geforce RTX 5070 Ti geben individuelle Antworten im Test. Der Artikel stammt aus PC G...",
-    "url": "https://www.pcgameshardware.de/Grafikkarten-Grafikkarte-97980/Specials/Undervolting-vs-Underpowering-RX-9070-XT-und-RTX-5070-Ti-1488087/",
-    "image": "https://www.pcgameshardware.de/screenshots/970x546/2025/12/aufmacher_undervolting-pcgh.jpg",
-    "source": "PCGH"
-  },
-  {
-    "title": "Radeon RX 9000: AMD möchte die Preise wegen GDDR6-Speicher anheben – RDNA 4 betroffen",
-    "date": "2026-12-16",
-    "category": "Hardware",
-    "description": "Einem Bericht aus dem chinesischen Board-Channels-Forum zufolge will AMD offenbar Anfang kommenden Jahres wieder die Preise seiner Radeon-Grafikkarten erhöhen. Grund dafür sollen erwartete steigende Kosten für GDDR6-S...",
-    "url": "https://www.pcgameshardware.de/AMD-Radeon-Grafikkarte-255597/News/RX-9000-RDNA-4-AMD-hebt-Preise-bei-GDDR6-Speicher-an-1562677/",
-    "image": "https://www.pcgameshardware.de/screenshots/970x546/2026/08/Gaming-Grafikkarte-Asus-Prime-Radeon-RX-9070-XT-OC-White-Edition-guenstig-kaufen-AMD-Preiserhoehung-Speicherkrise-Amazon-Angebot-pcgh.jpg",
-    "source": "PCGH"
-  },
-  {
-    "title": "Intel Nova Lake: 55 Prozent mehr GPU-Takt, aber 32 Prozent weniger Leistung als Arrow Lake?",
-    "date": "2026-12-16",
-    "category": "Hardware",
-    "description": "Im Schatten der ersten CPU-Benchmarks von Intels künftigem X3D-Rivalen hat auch dessen integrierte Grafikeinheit ihre Spuren in der Geekbench-Datenbank hinterlassen. In einer der acht Disziplinen erzielt der Vorgänger...",
-    "url": "https://www.pcgameshardware.de/Nova-Lake-S-Codename-285922/News/Integrierte-Grafik-Performance-igpu-IGP-1562664/",
-    "image": "https://www.pcgameshardware.de/screenshots/970x546/2026/12/Intel-Core-Ultra-Nova-Lake-Chip-pcgh.jpg",
-    "source": "PCGH"
-  },
-  {
-    "title": "Radeon-GPUs mit Sicherheitslücken bis CVSS 8,5: RDNA 1 und 2 bekommen keine Updates",
-    "date": "2026-12-16",
-    "category": "Hardware",
-    "description": "AMD hat zwei Sicherheitsbulletins veröffentlicht, die auf Schwachstellen im Kontext des VBIOS diverser Radeon-Grafikkarten aufmerksam machen. Nicht bei allen greift der Chiphersteller zu Schließungsmaßnahmen.",
-    "url": "https://www.pcgameshardware.de/Sicherheit-Thema-229955/News/AMD-Radeon-RX-7900-XTX-6600-7600-VBIOS-Sicherheitsluecken-1562630/",
-    "image": "https://www.pcgameshardware.de/screenshots/970x546/2026/12/Grafikkarte_und_Alarmlicht_zentriert-pcgh.jpg",
-    "source": "PCGH"
+    "description": "Im Handelskonflikt zwischen den USA und China zeichnet sich eine mögliche Annäherung im Halbleitersektor ab.",
+    "url": "https://www.hardwareluxx.de/index.php/news/allgemein/wirtschaft/71335-neue-absatzchancen-fuer-nvidia-usa-und-china-signalisieren-entspannung-im-chipkrieg.html",
+    "image": "https://www.hardwareluxx.de/images/cdn02/uploads/2026/Dec/fancy_case_8r/usa_china_chipkooperation_680px.png",
+    "source": "HardwareLuxx"
   },
   {
     "title": "Spieler müssen weiter warten: TrendForce sieht erste Entspannung bei DDR5-Servermodulen",
@@ -225,66 +405,12 @@
     "source": "HardwareLuxx"
   },
   {
-    "title": "AMD Ryzen 500 im Mini-PC: GEEKOM plant A10 Ultra mit LPCAMM2",
+    "title": "GIGABYTE Teases an \"Ultra-Thin\" AORUS Master Gaming Laptop With Intel Nova Lake",
     "date": "2026-12-16",
     "category": "Hardware",
-    "description": "Wie VideoCardz.com berichtet, bereitet GEEKOM mit dem A10 Ultra einen neuen Mini-PC vor, der bereits auf AMDs kommender Ryzen-500-Serie aufbaut und auf austauschbarem LPCAMM2-Speicher setzt.",
-    "url": "https://www.hardwareluxx.de/index.php/news/hardware/komplettsysteme/71319-amd-ryzen-500-im-mini-pc-geekom-plant-a10-ultra-mit-lpcamm2.html",
-    "image": "https://www.hardwareluxx.de/images/cdn02/uploads/2026/Dec/swift_automation_wi/geekom_a10_amd_medusa_point_zen6_minipc_680px.png",
-    "source": "HardwareLuxx"
-  },
-  {
-    "title": "(PR) Squadron 42 Sets Course for June 30, 2027 Release",
-    "date": "2026-12-16",
-    "category": "Markt",
-    "description": "Cloud Imperium Games has announced that Squadron 42, the highly anticipated, cinematic single-player sci-fi adventure set in the expansive Star Citizen universe, will launch worldwide on June 30, 2027. Fans can wishli...",
-    "url": "https://www.techpowerup.com/355877/squadron-42-sets-course-for-june-30-2027-release",
-    "image": "https://www.techpowerup.com/img/YvuisiwJIsa2lJtk.jpg",
-    "source": "TechPowerUp"
-  },
-  {
-    "title": "(PR) UMC and Silicon Box Collaborate to Advance Panel Level Packaging Solution",
-    "date": "2026-12-16",
-    "category": "Hardware",
-    "description": "United Microelectronics Corporation (NYSE: UMC, TWSE: 2303) (\"UMC\") and Silicon Box today announced a collaboration to advance the commercialization of panel-level packaging solutions to meet the needs of next-generat...",
-    "url": "https://www.techpowerup.com/355874/umc-and-silicon-box-collaborate-to-advance-panel-level-packaging-solution",
-    "image": "https://www.techpowerup.com/img/yFERG7Z2YoCIFejF.jpg",
-    "source": "TechPowerUp"
-  },
-  {
-    "title": "Replace Per-Seat AI Subscriptions With a $69.97 Lifetime Plan to 1min.AI",
-    "date": "2026-12-16",
-    "category": "Hardware",
-    "description": "Most AI tools bill per seat, so giving a small team chat, writing, and image tools means paying for several accounts every month. A cheaper way to equip everyone is 1min.AI, a single workspace for AI chat, writing, im...",
-    "url": "https://www.techpowerup.com/355728/replace-per-seat-ai-subscriptions-with-a-usd-69-97-lifetime-plan-to-1min-ai",
-    "image": "https://www.techpowerup.com/img/TPR1iBNwQyAckQug.jpg",
-    "source": "TechPowerUp"
-  },
-  {
-    "title": "NVIDIA RTX 3070 Ti Re-Release Rumors Tip Limited Availability and Pricing Below RTX 5060 Ti",
-    "date": "2026-12-16",
-    "category": "Hardware",
-    "description": "We recently reported that NVIDIA was slated to restart production on the GeForce RTX 3070 Ti in order to fill GPU demand, with \"new\" stock expected to be available around late December or early January. However, a new...",
-    "url": "https://www.techpowerup.com/355871/nvidia-rtx-3070-ti-re-release-rumors-tip-limited-availability-and-pricing-below-rtx-5060-ti",
-    "image": "https://www.techpowerup.com/img/XXlqDTZQZ8TJzvaq.jpg",
-    "source": "TechPowerUp"
-  },
-  {
-    "title": "(PR) Micron and Apple Expand Partnership with American-made Memory",
-    "date": "2026-12-16",
-    "category": "Industrie",
-    "description": "Micron Technology, Inc. (Nasdaq: MU) and Apple (Nasdaq: AAPL) today announced a set of strategic agreements that expand their long-standing partnership. At the center of the collaboration is the development of a memor...",
-    "url": "https://www.techpowerup.com/355873/micron-and-apple-expand-partnership-with-american-made-memory",
-    "image": "https://www.techpowerup.com/img/9hYssCru0Bp7hG6n.jpg",
-    "source": "TechPowerUp"
-  },
-  {
-    "title": "(PR) Kioxia Develops EG8 Series PCIe 5.0 Client SSDs Featuring BiCS FLASH Generation 8 QLC Flash Memory",
-    "date": "2026-12-16",
-    "category": "Hardware",
-    "description": "Kioxia Corporation today announced the development of the KIOXIA EG8 Series, a new family of client solid-state drives (SSDs) supporting PCIe 5.0 and featuring KIOXIA's BiCS FLASH generation 8 quadruple-level cell (QL...",
-    "url": "https://www.techpowerup.com/355872/kioxia-develops-eg8-series-pcie-5-0-client-ssds-featuring-bics-flash-generation-8-qlc-flash-memory",
-    "image": "https://www.techpowerup.com/img/yJ8HEMXbrBKc7wFo.jpg",
+    "description": "GIGABYTE has teased a new AORUS Master gaming laptop on X with a short video, and apparently it's going to be a thin one. The company described it as \"ultra-thin on the outside\" while promising that it won't hold back...",
+    "url": "https://www.techpowerup.com/355892/gigabyte-teases-an-ultra-thin-aorus-master-gaming-laptop-with-intel-nova-lake",
+    "image": "https://www.techpowerup.com/img/v3GbxBrsuoFIICI9.jpg",
     "source": "TechPowerUp"
   },
   {
@@ -297,156 +423,30 @@
     "source": "TechPowerUp"
   },
   {
-    "title": "RTINGS Suspects Some TV Makers Are Tricking Its Tests",
+    "title": "Upcoming Geekom A10 Ultra Mini PC Packs AMD 500-Series APU and LPCAMM2 Memory, Slated for Early 2027 Launch",
     "date": "2026-12-16",
-    "category": "Software",
-    "description": "The RTINGS R&D team over on YouTube has found something interesting regarding how some TVs handle its reviews. The site, which recently found dead pixels creeping in on older WOLED TVs, spotted its own name inside an...",
-    "url": "https://www.techpowerup.com/355861/rtings-suspects-some-tv-makers-are-tricking-its-tests",
-    "image": "https://www.techpowerup.com/img/ihPkR6Rt6wjbgED3.jpg",
-    "source": "TechPowerUp"
-  },
-  {
-    "title": "Bit-Rauschen: RAM-Krise, neue CPU-Start-ups – So lief das Chipjahr 2026",
-    "date": "2026-12-15",
-    "category": "Hardware",
-    "description": "Eine externe Start-up-Firma entwickelt stärkere CPU-Kerne für Intel. Wir schauen zurück auf die Tops und Flops 2026: spannende Prozessoren, aber auch RAM-Krise.",
-    "url": "https://www.heise.de/hintergrund/Bit-Rauschen-RAM-Krise-neue-CPU-Start-ups-So-lief-das-Chipjahr-2026-11421108.html?wt_mc=rss.red.ho.ho.rdf.beitrag_plus.beitrag_plus",
-    "image": "https://www.heise.de/scale/geometry/450/q80//imgs/18/5/1/5/0/7/8/2/Aufmacher-Prozessorkolumne_Bitrauschen-c8eae93a187617c9.jpeg",
-    "source": "Heise"
-  },
-  {
-    "title": "Dienstag: Neues Design für Euro-Scheine steht fest, Niederlage für Apple",
-    "date": "2026-12-15",
     "category": "Markt",
-    "description": "EZB wählt Design für Euro-Banknoten + Apple blitzt beim Supreme Court ab + Nvidia mit Mietmodell + Preisvergleichsportale unter Druck + Wero an der Ladenkasse",
-    "url": "https://www.heise.de/news/Dienstag-Neues-Design-fuer-Euro-Scheine-steht-fest-Niederlage-fuer-Apple-11560719.html?wt_mc=rss.red.ho.ho.rdf.beitrag.beitrag",
-    "image": "https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/9/6/2/6/Wochentage-source-sans-cfe6092cb6cf45cb.png",
-    "source": "Heise"
-  },
-  {
-    "title": "Restbestände: Comeback der GeForce RTX 3070 Ti steht angeblich bevor",
-    "date": "2026-12-15",
-    "category": "Hardware",
-    "description": "Offenbar gibt es noch so einige Restbestände aus der vorletzten GeForce-Generation mit Ampere-Architektur. Die GeForce RTX 3070 Ti soll nämlich ihr Comeback feiern. Laut einem Bericht planen Gigabyte, MSI und Palit di...",
-    "url": "https://www.computerbase.de/news/grafikkarten/restbestaende-comeback-der-geforce-rtx-3070-ti-steht-angeblich-bevor.100835/",
-    "image": null,
-    "source": "ComputerBase"
-  },
-  {
-    "title": "Speicherpreise im Check: Zum Jahresende gibt es neue Höchststände",
-    "date": "2026-12-15",
-    "category": "Hardware",
-    "description": "Spaß macht uns das auch nicht mehr, doch da müssen wir alle gemeinsam durch. Seit über einem Jahr berichten wir stets zur Monatsmitte über die Preisentwicklung bei RAM, HDDs und SSDs. Und auch in diesem Monat gibt es...",
-    "url": "https://www.computerbase.de/news/storage/speicherpreise-im-check-zum-jahresende-gibt-es-neue-hoechststaende.100831/",
-    "image": null,
-    "source": "ComputerBase"
-  },
-  {
-    "title": "Xbox-PC-App: Rust-Version ist 60 % schneller und braucht 70 % weniger RAM",
-    "date": "2026-12-15",
-    "category": "Hardware",
-    "description": "Microsoft hat die Xbox-App für Windows in der Programmiersprache Rust neu geschrieben. Die von Xbox-Chefin Asha Sharma angekündigte Version soll noch schneller starten und weniger Arbeitsspeicher benötigen. Laut Micro...",
-    "url": "https://www.computerbase.de/news/apps/xbox-pc-app-rust-version-ist-60-prozent-schneller-und-braucht-70-prozent-weniger-ram.100829/",
-    "image": null,
-    "source": "ComputerBase"
-  },
-  {
-    "title": "Speicher-Offensive: Japan zieht nach TSMC auch SK Hynix an",
-    "date": "2026-12-15",
-    "category": "Hardware",
-    "description": "Was macht Japan gegenüber Europa anders? Es lockt mit massiven Subventionen modernste Chipindustrie an. Auf TSMCs zwei Fabrikbauten für fortschrittliche Chips bis in die 3-nm-Klasse folgt nun SK Hynix, die in Japan Sp...",
-    "url": "https://www.computerbase.de/news/arbeitsspeicher/chip-subventionen-sk-hynix-plant-test-und-packaging-in-japan.100826/",
-    "image": null,
-    "source": "ComputerBase"
-  },
-  {
-    "title": "Reflex 2 im Test: Nvidias neue Latenz-Technologie analysiert",
-    "date": "2026-12-15",
-    "category": "Hardware",
-    "description": "Nvidia hat – fast zwei Jahre nach der Ankündigung – überraschend Reflex 2 in The Finals veröffentlicht. Wir haben uns die Technologie mit Latenzmessungen und Benchmarks auf einer GeForce RTX 5090, RTX 5070 und RTX 406...",
-    "url": "https://www.computerbase.de/artikel/grafikkarten/nvidia-reflex-2-test-the-finals.100808/",
-    "image": null,
-    "source": "ComputerBase"
-  },
-  {
-    "title": "VRAMShare: Zehn Jahre alte Radeon wird zur VRAM-Erweiterung einer RTX 3080",
-    "date": "2026-12-15",
-    "category": "Hardware",
-    "description": "Das Open-Source-Projekt VRAMShare ermöglicht Grafikkarten von AMD und Nvidia unter Linux den direkten Zugriff auf den Grafikspeicher der jeweils anderen Karte. Selbst eine rund zehn Jahre alte Radeon RX 470 kann auf d...",
-    "url": "https://www.computerbase.de/news/grafikkarten/vramshare-macht-es-moeglich-geforce-und-radeon-teilen-sich-ihren-grafikspeicher.100819/",
-    "image": null,
-    "source": "ComputerBase"
-  },
-  {
-    "title": "Anhaltend hohe Nachfrage: Seagates HDD-Produktion für 2027 bereits weitgehend verkauft",
-    "date": "2026-12-15",
-    "category": "Markt",
-    "description": "Nicht nur bei DRAM und NAND-Flash sorgt der Ausbau der KI-Infrastruktur für eine angespannte Marktsituation.",
-    "url": "https://www.hardwareluxx.de/index.php/news/hardware/festplatten/71312-anhaltend-hohe-nachfrage-seagates-hdd-produktion-fuer-2027-bereits-weitgehend-verkauft.html",
-    "image": "https://www.hardwareluxx.de/images/cdn02/uploads/2025/Jul/otic_pixel_pi/seagate_exos_m_30tb_st30000nm004k_7_680px.jpg",
-    "source": "HardwareLuxx"
-  },
-  {
-    "title": "BSI warnt vor Sicherheitslücken im VBIOS: AMD veröffentlicht Details zu zahlreichen Schwachstellen",
-    "date": "2026-12-15",
-    "category": "Hardware",
-    "description": "Bereits Anfang Dezember berichteten wir über die von Sapphire bereitgestellten VBIOS-Updates für Grafikkarten der Radeon-RX-7000-Serie.",
-    "url": "https://www.hardwareluxx.de/index.php/news/hardware/grafikkarten/71311-bsi-warnt-vor-sicherheitsluecken-im-vbios-amd-veroeffentlicht-details-zu-zahlreichen.html",
-    "image": "https://www.hardwareluxx.de/images/cdn02/uploads/2022/Dec/vivid_waterloop_p0/sapphire-nitro-radeonrx7900xtx-00014_680px.jpg",
-    "source": "HardwareLuxx"
-  },
-  {
-    "title": "Gigabyte MO27Q54G in China veröffentlicht: WOLED-Monitor mit WQHD, 540 Hz und Dual-Modus",
-    "date": "2026-12-15",
-    "category": "Hardware",
-    "description": "In China ist seit Kurzem der Gigabyte MO27Q54G erhältlich, ein 26,5 Zoll großer Gaming-Bildschirm mit WOLED-Technologie.",
-    "url": "https://www.hardwareluxx.de/index.php/news/hardware/monitore/71309-gigabyte-mo27q54g-in-china-veroeffentlicht-woled-monitor-mit-wqhd-540-hz-und-dual-modus.html",
-    "image": "https://www.hardwareluxx.de/images/cdn02/uploads/2025/Oct/classy_commit_h2/mo27q28g_000_680px.png",
-    "source": "HardwareLuxx"
-  },
-  {
-    "title": "Rückkehr der Ampere-Generation: NVIDIA soll GeForce RTX 3070 Ti neu auflegen",
-    "date": "2026-12-15",
-    "category": "Hardware",
-    "description": "Angesichts der anhaltend angespannten Versorgungslage auf dem Grafikkartenmarkt soll NVIDIA nach der GeForce RTX 3060 mit der GeForce RTX 3070 Ti ein weiteres Modell der inzwischen mehr als fünf Jahre alten Ampere-Gen...",
-    "url": "https://www.hardwareluxx.de/index.php/news/hardware/grafikkarten/71304-rueckkehr-der-ampere-generation-nvidia-soll-geforce-rtx-3070-ti-neu-auflegen.html",
-    "image": "https://www.hardwareluxx.de/images/cdn02/uploads/2026/Dec/solid_heap_nr/nvidia_geforcertx3070ti_fe_00008_60c57eca5d4f4941b0640f656241db53_680px.jpg",
-    "source": "HardwareLuxx"
-  },
-  {
-    "title": "Abschied vom Legacy-BIOS: Microsoft macht UEFI zur zwingenden Voraussetzung",
-    "date": "2026-12-15",
-    "category": "Software",
-    "description": "Microsoft hat angekündigt, mit den kommenden Versionen von Windows 11 und Windows Server die Unterstützung des klassischen BIOS-Startmodus (Legacy BIOS) vollständig einzustellen.",
-    "url": "https://www.hardwareluxx.de/index.php/news/software/betriebssysteme/71301-abschied-vom-legacy-bios-microsoft-macht-uefi-zur-zwingenden-voraussetzung.html",
-    "image": "https://www.hardwareluxx.de/images/cdn02/uploads/2023/May/posh_engine_p1/asus-uefi-agesa-1007-2_680px.png",
-    "source": "HardwareLuxx"
-  },
-  {
-    "title": "Google Fixes Antigravity Bug That Hammered SSDs With Unnecessary Writes",
-    "date": "2026-12-15",
-    "category": "Industrie",
-    "description": "Last month, it was NVIDIA and AMD drivers hammering SSDs with unnecessary writes, but this time, it's Google's AI coding tool Antigravity. A user on Google's developer forum says it wrote about 1.01 TB to their Mac's...",
-    "url": "https://www.techpowerup.com/355859/google-fixes-antigravity-bug-that-hammered-ssds-with-unnecessary-writes",
-    "image": "https://www.techpowerup.com/img/dJ9GTtc7BEf5PQOX.jpg",
+    "description": "In preparation for CES 2027, Geekom has apparently started preparing its upcoming mini PC releases, the latest of which is the A10 Ultra slated to launch at the January tech show. According to VideoCardz, the A10 Ultr...",
+    "url": "https://www.techpowerup.com/355887/upcoming-geekom-a10-ultra-mini-pc-packs-amd-500-series-apu-and-lpcamm2-memory-slated-for-early-2027-launch",
+    "image": "https://www.techpowerup.com/img/OKpDrozn9qADMaHU.jpg",
     "source": "TechPowerUp"
   },
   {
-    "title": "Larian Promises \"Over an Hour\" of Divinity Gameplay in 2027",
-    "date": "2026-12-15",
+    "title": "EA Is Headed for Savvy Entertainment Under Saudi Arabia's PIF",
+    "date": "2026-12-16",
     "category": "Hardware",
-    "description": "Larian Studios, the game studio behind Baldur's Gate 3, announced in December 2025 that its next game would be Divinity, declaring that it would be the game studio's most ambitious game yet, however, not much has been...",
-    "url": "https://www.techpowerup.com/355856/larian-promises-over-an-hour-of-divinity-gameplay-in-2027",
-    "image": "https://www.techpowerup.com/img/YGE2OoeVtH8AH7Xy.jpg",
+    "description": "Saudi Arabia's Public Investment Fund (PIF) has announced Savvy Entertainment, the next stage of its Savvy Games Group. What's interesting is that PIF plans to bring in Electronic Arts (EA), alongside mobile publisher...",
+    "url": "https://www.techpowerup.com/355891/ea-is-headed-for-savvy-entertainment-under-saudi-arabias-pif",
+    "image": "https://www.techpowerup.com/img/81vqwLBm1SCLlWk5.jpg",
     "source": "TechPowerUp"
   },
   {
-    "title": "GTA 6 Achievement With Profane Name Keeps Getting Xbox Players Suspended",
-    "date": "2026-12-15",
+    "title": "Intel Core Ultra 7 4850K and Ultra 5 4650KF \"Nova Lake-S\" CPUs Show Up in Geekbench 7",
+    "date": "2026-12-16",
     "category": "Hardware",
-    "description": "Grand Theft Auto has never been a game that takes itself too seriously, often indulging in slapstick comedy and adult humor to keep things upbeat. However, a GTA 6 achievement, which has a profane name, keeps getting...",
-    "url": "https://www.techpowerup.com/355857/gta-6-achievement-with-profane-name-keeps-getting-xbox-players-suspended",
-    "image": "https://www.techpowerup.com/img/8ZeyhM5whRNDyfBh.jpg",
+    "description": "Two more of Intel's upcoming Core Ultra 4000 series chips just showed up in Geekbench records: the 24-core Ultra 7 4850K and the 22-core Ultra 5 4650KF. Both of these chips currently have three runs each in the databa...",
+    "url": "https://www.techpowerup.com/355890/intel-core-ultra-7-4850k-and-ultra-5-4650kf-nova-lake-s-cpus-show-up-in-geekbench-7",
+    "image": "https://www.techpowerup.com/img/QW0rCwhhX4E5p3fH.jpg",
     "source": "TechPowerUp"
   }
 ]
