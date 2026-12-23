@@ -1,5 +1,239 @@
 [
   {
+    "title": "120 Hertz: Probleme mit M5-Macs und Apples Studio Display XDR",
+    "date": "2026-12-23",
+    "category": "Hardware",
+    "description": "Offenbar schalten M5-Rechner von Apple bei Nutzung von 120-Hertz-Displays in eine Art GPU-Throttle-Modus, berichten Nutzer. Der Fehler besteht seit Längerem.",
+    "url": "https://www.heise.de/news/120-Hertz-Probleme-mit-M5-Macs-und-Apples-Studio-Display-XDR-11568914.html?wt_mc=rss.red.ho.ho.rdf.beitrag.beitrag",
+    "image": "https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/2/3/7/5/6/aufmacher-1797946044968-a00464a122540cd3.png",
+    "source": "Heise"
+  },
+  {
+    "title": "MSI: Vier QD-OLED mit RGB-Stripe und bis zu 750 Hz von 27\" bis 49\"",
+    "date": "2026-12-23",
+    "category": "Hardware",
+    "description": "MSI hat vor der CES 2027 vier neue Gaming-Monitore angekündigt. Drei davon bieten jeweils drei Kombinationen aus Auflösung und Bildwiederholfrequenz, beim vierten stehen Spielern zwei Modi zur Verfügung. Wie die neuen...",
+    "url": "https://www.computerbase.de/news/monitore/msi-vier-qd-oled-mit-rgb-stripe-und-bis-zu-750-hz-von-27-bis-49.100969/",
+    "image": null,
+    "source": "ComputerBase"
+  },
+  {
+    "title": "Hardware-Hack: 5-Euro-Raspberry-Pi verdoppelt Nvidias CUDA-Kerne",
+    "date": "2026-12-23",
+    "category": "Hardware",
+    "description": "Mithilfe eines rund fünf Euro teuren Raspberry Pi Pico hat der auf Nvidia-GPUs spezialisierte Techniker Greg Sky die Anzahl aktiver CUDA-Kerne auf der Server-Grafikkarte A30X verdoppelt. Die modifizierte Ampere-GPU ve...",
+    "url": "https://www.computerbase.de/news/grafikkarten/hardware-hack-5-euro-raspberry-pi-verdoppelt-nvidias-cuda-kerne.100959/",
+    "image": null,
+    "source": "ComputerBase"
+  },
+  {
+    "title": "(g+) Licht statt Kupfer: Wenn die Datenübertragung zum Flaschenhals der Rechenleistung wird",
+    "date": "2026-12-23",
+    "category": "Hardware",
+    "description": "Immer schnellere Prozessoren brauchen neue Verbindungen. Dabei wird Licht zum Schlüssel für die nächste Generation von Chips. Eine Analyse von Klaus Manhart (Post-Silicon, Prozessor)",
+    "url": "https://www.golem.de/news/licht-statt-kupfer-wenn-die-datenuebertragung-zum-flaschenhals-der-rechenleistung-wird-2612-216608.html",
+    "image": "https://www.golem.de/2612/216608-615187-615185_rc.jpg",
+    "source": "Golem"
+  },
+  {
+    "title": "Nvidia: Jensen Huang will keinen designierten Nachfolger benennen",
+    "date": "2026-12-23",
+    "category": "Industrie",
+    "description": "Ein neues Führungsteam soll im Ernstfall bei Nvidia den Betrieb fortführen. Einen Nachfolger will Jensen Huang allerdings nicht bestimmen. (Nvidia, KI)",
+    "url": "https://www.golem.de/news/nvidia-jensen-huang-will-keinen-designierten-nachfolger-benennen-2612-216687.html",
+    "image": "https://www.golem.de/2612/216687-615561-615559_rc.jpg",
+    "source": "Golem"
+  },
+  {
+    "title": "HP Z8 Fury G6i im Test: Die Workstation, die wir einem Mercedes vorziehen würden",
+    "date": "2026-12-23",
+    "category": "Hardware",
+    "description": "HPs neue High-End-Workstation kombiniert einen leistungsfähigen Xeon 600 mit Blackwell-GPUs. Dank durchdachtem Design bleibt sie angenehm ruhig. Ein Test von Johannes Hiltscher (Test, Prozessor)",
+    "url": "https://www.golem.de/news/hp-z8-fury-g6i-im-test-die-workstation-die-wir-einem-mercedes-vorziehen-wuerden-2612-215648.html",
+    "image": "https://www.golem.de/2612/215648-611255-611253_rc.jpg",
+    "source": "Golem"
+  },
+  {
+    "title": "Wie viel RAM braucht der Mensch? Ich habe 64 GiB und bin ein denkbar schlechtes Vorbild [Kommentar]",
+    "date": "2026-12-23",
+    "category": "Hardware",
+    "description": "Mein Chefredakteur möchte von mir wissen, wie viel Arbeitsspeicher ich angesichts der gegenwärtigen Preise für einen Gaming-PC empfehlen würde. Ausgerechnet von jemandem, der seinen RAM-Riegeln eine eigene aktive Kühl...",
+    "url": "https://www.pcgameshardware.de/RAM-Hardware-154108/Specials/Menge-Kapazitaet-ausreichend-1563174/",
+    "image": "https://www.pcgameshardware.de/screenshots/970x546/2026/09/Welchen-RAM-verdammt-noch-mal-kaufen-Aufmacher-pcgh.jpg",
+    "source": "PCGH"
+  },
+  {
+    "title": "Playstation 5 als Gaming-PC: Windows 11 läuft mittlerweile nativ auf der Sony-Konsole",
+    "date": "2026-12-23",
+    "category": "Software",
+    "description": "Eine PS5 mit Jailbreak lässt sich dank der Software PSWloader mittlerweile auch in einen Gaming-PC mit nativer Windows-11-Installation verwandeln.",
+    "url": "https://www.pcgameshardware.de/Playstation-5-Konsolen-265878/News/Sony-PS5-als-Gaming-PC-Windows-11-laeuft-mittlerweile-nativ-1563167/",
+    "image": "https://www.pcgameshardware.de/screenshots/970x546/2026/12/Playstation-5-Windows-11-laeuft-jetzt-nativ-auf-der-Konsole-pcgh.jpg",
+    "source": "PCGH"
+  },
+  {
+    "title": "Nvidia App: Ein Screenshot soll für bis zu 40 Minuten CPU-Last sorgen",
+    "date": "2026-12-23",
+    "category": "Hardware",
+    "description": "Nachdem Nvidia zuletzt Probleme mit unnötigen SSD-Schreibzugriffen seiner Geforce-Treiber adressiert hat, soll nun auch eine Funktion der Nvidia App für ungewöhnlich hohe Systemlast sorgen.",
+    "url": "https://www.pcgameshardware.de/CPU-CPU-154106/News/Nvidia-App-Screenshot-Bug-CPU-Auslastung-SSD-Schreibzugriffe-1563186/",
+    "image": "https://www.pcgameshardware.de/screenshots/970x546/2026/11/NVIDIA-GeForce-im-gruenen-Studiolicht-pcgh.jpg",
+    "source": "PCGH"
+  },
+  {
+    "title": "Windows Terminal: Microsoft ersetzt fehlerhaftes Update für CPUs ohne AVX",
+    "date": "2026-12-23",
+    "category": "Hardware",
+    "description": "Microsoft hat ein Update für Windows Terminal zurückgezogen, nachdem es auf Rechnern mit bestimmten Prozessoren zu Abstürzen gekommen war. Mittlerweile stehen korrigierte Versionen bereit.",
+    "url": "https://www.pcgameshardware.de/Windows-Software-277633/News/Windows-Terminal-Update-Abstuerze-AVX-Prozessoren-1563184/",
+    "image": "https://www.pcgameshardware.de/screenshots/970x546/2026/12/Windows-11-Wer-das-Notfall-Update-jetzt-braucht-pcgh.jpg",
+    "source": "PCGH"
+  },
+  {
+    "title": "Lossless Scaling für Linux: LSFG 4.0 und HDR sind da, aber mit Handarbeit",
+    "date": "2026-12-23",
+    "category": "Software",
+    "description": "Seit dem 21. Dezember ist die Frame Generation von Lossless Scaling mit dem Modell LSFG 4.0 und HDR-Unterstützung auch unter Linux verfügbar. Wer die Bildrate nur verdoppelt, ist laut Benchmark des Entwicklers mit LSF...",
+    "url": "https://www.pcgameshardware.de/Linux-Software-26761/News/Lossless-Scaling-LSFG-4-HDR-Frame-Generation-1563151/",
+    "image": "https://www.pcgameshardware.de/screenshots/970x546/2024/11/DLSS-pcgh.png",
+    "source": "PCGH"
+  },
+  {
+    "title": "Fünf neue OLED-Monitore zur CES 2027: ASUS setzt auf den Triple Mode",
+    "date": "2026-12-23",
+    "category": "Hardware",
+    "description": "Im Vorfeld der CES hat ASUS die Katze aus dem Sack gelassen und zahlreiche neue Displays vorgestellt.",
+    "url": "https://www.hardwareluxx.de/index.php/news/hardware/monitore/71414-fuenf-neue-oled-monitore-zur-ces-2027-asus-setzt-auf-den-triple-mode.html",
+    "image": "https://www.hardwareluxx.de/images/cdn02/uploads/2026/Dec/glad_theorem_jf/rog_thermalbridge_heat_flow___denser_680px.png",
+    "source": "HardwareLuxx"
+  },
+  {
+    "title": "Gaming-Tastatur im Lesertest: Testet die Thock V2 75% Wireless Onyx White von Endorfy!",
+    "date": "2026-12-23",
+    "category": "Hardware",
+    "description": "In Zusammenarbeit mit Endorfy suchen wir drei Hardwareluxx-Leser und Community-Mitglieder, die einer kompakten Gaming-Tastatur des Herstellers einen ausführlichen Praxistest unterziehen und einen umfangreichen Erfahru...",
+    "url": "https://www.hardwareluxx.de/index.php/news/hardware/eingabegeraete/71197-gaming-tastatur-im-lesertest-testet-die-thock-v2-75-wireless-onyx-white-von-endorfy.html",
+    "image": "https://www.hardwareluxx.de/images/cdn02/uploads/2026/Dec/lush_oc_kz/ey5d039_endorfy_thock_v2_75__wireless_onyx_white_de_01a_webp_l_680px.jpg",
+    "source": "HardwareLuxx"
+  },
+  {
+    "title": "Standortüberwachung für KI-Chips: US-Kongress verschärft Exportbestimmungen",
+    "date": "2026-12-23",
+    "category": "Hardware",
+    "description": "Der US-Kongress hat sich parteiübergreifend auf eine erhebliche Verschärfung der Exportkontrollen für Halbleiter und Anlagen zur Chipfertigung verständigt.",
+    "url": "https://www.hardwareluxx.de/index.php/news/allgemein/wirtschaft/71411-standortueberwachung-fuer-ki-chips-us-kongress-verschaerft-exportbestimmungen.html",
+    "image": "https://www.hardwareluxx.de/images/cdn02/uploads/2022/Jul/fair_shader_44/bosch_first_silicon_wafer_5_680px.jpg",
+    "source": "HardwareLuxx"
+  },
+  {
+    "title": "Intel's \"Nova Lake-P\" Xe3P Graphics Gain FP8 Support in Mesa Drivers",
+    "date": "2026-12-23",
+    "category": "Hardware",
+    "description": "Intel's upcoming \"Nova Lake-P\" variant has quietly completed all the necessary enablement in the Linux kernel modules and graphics stack, particularly for its integrated graphics. Featuring Xe3P graphics, the same as...",
+    "url": "https://www.techpowerup.com/356070/intels-nova-lake-p-xe3p-graphics-gain-fp8-support-in-mesa-drivers",
+    "image": "https://www.techpowerup.com/img/5mVjEJrhGIsEPXO9.jpg",
+    "source": "TechPowerUp"
+  },
+  {
+    "title": "Samsung and SK hynix Extend Maximum Memory Contract Terms to Seven Years",
+    "date": "2026-12-23",
+    "category": "Industrie",
+    "description": "Some of the world's largest memory manufacturers, Samsung and SK hynix, have extended the maximum duration of their long-term agreement (LTA) contracts with customers to up to seven years, an increase from the previou...",
+    "url": "https://www.techpowerup.com/356069/samsung-and-sk-hynix-extend-maximum-memory-contract-terms-to-seven-years",
+    "image": "https://www.techpowerup.com/img/CuDDRyCS6Ad4WjZ6.jpg",
+    "source": "TechPowerUp"
+  },
+  {
+    "title": "Your New Gaming PC Needs an OS, and Windows 11 Pro Is Only $9.97",
+    "date": "2026-12-23",
+    "category": "Hardware",
+    "description": "A gaming PC isn't ready to play until it has an operating system, and that license comes after the budget has already gone to the GPU, CPU, and case. To get the build running for less, consider a Microsoft Windows 11...",
+    "url": "https://www.techpowerup.com/355998/your-new-gaming-pc-needs-an-os-and-windows-11-pro-is-only-usd-9-97",
+    "image": "https://www.techpowerup.com/img/KMGT3dU7395tPhAW.jpg",
+    "source": "TechPowerUp"
+  },
+  {
+    "title": "ATK Gear Launches RS6 Cube Aluminium HE Gaming Keyboard",
+    "date": "2026-12-23",
+    "category": "Hardware",
+    "description": "ATK Gear has just announced the latest keyboard in what appears to be an ever-expanding line-up of Hall effect gaming keyboards. The new RS6 Cube builds on the same general compact, 68-key, 65% layout and design as th...",
+    "url": "https://www.techpowerup.com/356068/atk-gear-launches-rs6-cube-aluminium-he-gaming-keyboard",
+    "image": "https://www.techpowerup.com/img/dGDELiso256Xi2p9.jpg",
+    "source": "TechPowerUp"
+  },
+  {
+    "title": "The Witcher 4's Story Arcs Will Be Non-Linear and Intertwined",
+    "date": "2026-12-23",
+    "category": "Hardware",
+    "description": "With The Witcher 4 being talked about more openly following its newly released cinematic trailer at The Game Awards 2026, the game's director, Sebastian Kalemba, commented on the game's narrative design in an intervie...",
+    "url": "https://www.techpowerup.com/356066/the-witcher-4s-story-arcs-will-be-non-linear-and-intertwined",
+    "image": "https://www.techpowerup.com/img/6oelEiJqefec1HI4.jpg",
+    "source": "TechPowerUp"
+  },
+  {
+    "title": "Star Wars KOTOR Skips Day-One Xbox Game Pass Despite Trailer Inclusion",
+    "date": "2026-12-23",
+    "category": "Hardware",
+    "description": "It seems as though Saber Interactive can't catch a break when it comes to the release of the first real trailer for the upcoming Star Wars: Knights of the Old Republic. First, the trailer leaked, then it was revealed...",
+    "url": "https://www.techpowerup.com/356060/star-wars-kotor-skips-day-one-xbox-game-pass-despite-trailer-inclusion",
+    "image": "https://www.techpowerup.com/img/U0zbqY4GHQ7Pd8rO.jpg",
+    "source": "TechPowerUp"
+  },
+  {
+    "title": "Compare Up to Six AI Answers Side by Side for a One-Time $39.99",
+    "date": "2026-12-23",
+    "category": "Hardware",
+    "description": "AI models differ in what they do well, so committing to one monthly plan means giving up what the others are good at. An alternative is AskAnyModel AI Pro, a browser workspace with more than 50 AI models, including GP...",
+    "url": "https://www.techpowerup.com/355999/compare-up-to-six-ai-answers-side-by-side-for-a-one-time-usd-39-99",
+    "image": "https://www.techpowerup.com/img/dIcWH1cyn0ua8Rf6.jpg",
+    "source": "TechPowerUp"
+  },
+  {
+    "title": "Open-Source Tool \"Stuttometer\" Finds the Cause Behind PC Game Stutters",
+    "date": "2026-12-23",
+    "category": "Hardware",
+    "description": "There are plenty of tools out there that can tell you your framerate and even the frame times, but it's often hard to track down what's making the game stutter. It's even more annoying when the average framerates are...",
+    "url": "https://www.techpowerup.com/356063/open-source-tool-stuttometer-finds-the-cause-behind-pc-game-stutters",
+    "image": "https://www.techpowerup.com/img/9d9xknhHCFuCcGkq.jpg",
+    "source": "TechPowerUp"
+  },
+  {
+    "title": "LPDIMM Looks Like Laptop RAM, But Won't Work in Existing Laptops",
+    "date": "2026-12-23",
+    "category": "Hardware",
+    "description": "Longsys has recently announced LPDIMM, which puts LPDDR5 or LPDDR5X memory onto a removable stick. These chips are usually soldered onto the motherboard, but LPDIMM brings them onto modules that users can theoreticall...",
+    "url": "https://www.techpowerup.com/356062/lpdimm-looks-like-laptop-ram-but-wont-work-in-existing-laptops",
+    "image": "https://www.techpowerup.com/img/HyJZjBf32dOGDy8L.jpg",
+    "source": "TechPowerUp"
+  },
+  {
+    "title": "SK Hynix demonstriert ferroelektrischen NAND-Speicherchip mit 176 Lagen",
+    "date": "2026-12-22",
+    "category": "Hardware",
+    "description": "4D FeNAND soll schneller und sparsamer arbeiten als konventioneller NAND-Flash-Speicher mit Ladungsfallen und soll sich besser für Compute-in-Memory eignen.",
+    "url": "https://www.heise.de/news/SK-Hynix-demonstriert-ferroelektrischen-NAND-Speicherchip-mit-176-Lagen-11569921.html?wt_mc=rss.red.ho.ho.rdf.beitrag.beitrag",
+    "image": "https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/2/4/2/6/7/SK-Hynix-FeNAND-16-9-3b44f9423d84628c.jpeg",
+    "source": "Heise"
+  },
+  {
+    "title": "Nvidia ausgebremst: Intel plant KI-Chip-Offensive in China",
+    "date": "2026-12-22",
+    "category": "Hardware",
+    "description": "Intel will Hunderttausende KI-Beschleuniger vom Typ Crescent Island mit LPDDR5X-RAM an chinesische Firmen liefern. Doch schärfere Exportregeln drohen.",
+    "url": "https://www.heise.de/news/USA-beschraenken-Nvidia-Exporte-nach-China-Intel-nutzt-die-Chance-mit-GPU-D270-11569526.html?wt_mc=rss.red.ho.ho.rdf.beitrag.beitrag",
+    "image": "https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/2/4/0/6/7/newsroom-intel-gpu-d270-16-9-c296410f24d8bc24.jpeg",
+    "source": "Heise"
+  },
+  {
+    "title": "ATX-Netzteil mit eingebautem Akku überbrückt Stromausfälle",
+    "date": "2026-12-22",
+    "category": "Hardware",
+    "description": "Der Hersteller FSP zeigt auf der CES ATX-Netzteile mit integrierten LiFePO-Akkus für eine USV-Funktion; fliegende DC-Netzteile mit Akkus gibt es bereits.",
+    "url": "https://www.heise.de/news/ATX-Netzteil-mit-eingebautem-Akku-ueberbrueckt-Stromausfaelle-11569615.html?wt_mc=rss.red.ho.ho.rdf.beitrag.beitrag",
+    "image": "https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/2/4/1/1/3/FSP-PSU-BBU-EnerXCube-16-9-85167e6be2438e08.jpeg",
+    "source": "Heise"
+  },
+  {
     "title": "Claude Opus 5.6 schlägt Fable 5.2 in Benchmarks zum halben Tokenpreis",
     "date": "2026-12-22",
     "category": "Software",
@@ -9,13 +243,31 @@
     "source": "Heise"
   },
   {
-    "title": "Günstige Mini-PCs im Test: Asus NUC 16 gegen lüfterlose Zotac ZBox CI451 nano",
+    "title": "MATCH Act & Co. sind Gesetz: Neue China-Sanktionen treffen ASML und japanische Firmen (Update)",
     "date": "2026-12-22",
     "category": "Software",
-    "description": "Mini-PCs mit Wildcat-Lake-CPUs bieten Wi-Fi 7 und Thunderbolt 4 zum moderaten Preis. Wir prüfen zwei davon auf Leistung, Lautstärke und Linux-Tauglichkeit.",
-    "url": "https://www.heise.de/tests/Guenstige-Mini-PCs-im-Test-Asus-NUC-16-gegen-luefterlose-Zotac-ZBox-CI451-nano-11515439.html?wt_mc=rss.red.ho.ho.rdf.beitrag_plus.beitrag_plus",
-    "image": "https://www.heise.de/scale/geometry/450/q80//imgs/18/5/1/9/6/6/9/9/chh.Wildcat_L-2038295441-ONLINE-wod-00063c76c49cbec1.jpeg",
-    "source": "Heise"
+    "description": "Nach einer Nachtsitzung im Senat am Sonntag wurde am Montag im US-Kongress der MATCH Act durchgebracht. Er sieht härtere Sanktionen vor, die natürlich in erster Linie auf China zielen. Betroffen sind nun neben europäi...",
+    "url": "https://www.computerbase.de/news/wirtschaft/match-act-und-co-sind-gesetz-neue-china-sanktionen-treffen-asml-und-japanische-firmen.100951/",
+    "image": null,
+    "source": "ComputerBase"
+  },
+  {
+    "title": "31,5 und 26,5 Zoll: Asus zeigt fünf neue Gaming-Monitore mit RGB-QD-OLED",
+    "date": "2026-12-22",
+    "category": "Hardware",
+    "description": "Vor der CES 2027 hat Asus zwei 31,5-Zoll-Gaming-Monitore mit drei wählbaren Kombinationen aus Auflösung und Bildwiederholrate angekündigt: den ROG Swift OLED PG32UCDN und den ROG Strix OLED XG32UCDMG. Neu sind außerde...",
+    "url": "https://www.computerbase.de/news/monitore/31-5-und-26-5-zoll-asus-zeigt-fuenf-neue-gaming-monitore-mit-rgb-qd-oled.100957/",
+    "image": null,
+    "source": "ComputerBase"
+  },
+  {
+    "title": "Stuttometer: Open-Source-Tool fahndet nach Ursachen von Mikro­rucklern",
+    "date": "2026-12-22",
+    "category": "Hardware",
+    "description": "Selbst hohe Bildraten sind kein Garant für ein flüssiges Spielerlebnis. Einzelne aus der Reihe tanzende Frametimes lassen sich mit gängigen Werkzeugen leicht aufspüren, die Suche nach deren Ursachen ist hingegen ungle...",
+    "url": "https://www.computerbase.de/news/gaming/stuttometer-open-source-tool-fahndet-nach-ursachen-von-mikrorucklern.100954/",
+    "image": null,
+    "source": "ComputerBase"
   },
   {
     "title": "Windows 11 26H1: Letzter Insider-Build ver­bes­sert Suche, Audio und Braille",
@@ -54,31 +306,58 @@
     "source": "ComputerBase"
   },
   {
-    "title": "LPDIMM: Longsys kündigt LPDDR auf steckbarem Modul an",
+    "title": "US-Gesetz: ASML will trotz Match Act mehr DUV-Belichter bauen",
     "date": "2026-12-22",
-    "category": "Hardware",
-    "description": "LPDDR5 ist sparsamer und schneller als DDR5-RAM, wird aber bislang meist verlötet. LPDIMM soll eine kostengünstige Alternative zu LPCAMM werden. (RAM, Notebook)",
-    "url": "https://www.golem.de/news/lpdimm-longsys-kuendigt-lpddr-auf-steckbarem-modul-an-2612-216652.html",
-    "image": "https://www.golem.de/2612/216652-615379-615377_rc.jpg",
+    "category": "Industrie",
+    "description": "Die Verabschiedung des Match Acts stößt in Europa und Japan auf Kritik. ASML bleibt trotz möglicher Auswirkungen auf das China-Geschäft optimistisch. (Halbleiterfertigung, Politik)",
+    "url": "https://www.golem.de/news/us-gesetz-asml-will-trotz-match-act-mehr-duv-belichter-bauen-2612-216669.html",
+    "image": "https://www.golem.de/2612/216669-615472-615470_rc.jpg",
     "source": "Golem"
   },
   {
-    "title": "Kernel-Release: Linux 7.4 bringt HDMI 2.1 für AMD-GPUs, Zen6- und M4-Support",
+    "title": "Statt Android & iPadOS: Linux-Tablet aus Europa mit 16 GiB RAM und optional E-Ink-Rückseite",
     "date": "2026-12-22",
     "category": "Hardware",
-    "description": "Der neue Linux-Kernel bringt umfassende Neuerungen und Unterstützung für AMD- und Apple-CPUs. Die nächste LTS-Version wird er aber wohl nicht. (Linux, Apple)",
-    "url": "https://www.golem.de/news/kernel-release-linux-7-4-bringt-hdmi-2-1-fuer-amd-gpus-zen6-und-m4-support-2612-216635.html",
-    "image": "https://www.golem.de/2612/216635-615350-615348_rc.jpg",
-    "source": "Golem"
+    "description": "Ein Linux-Tablet aus Europa fordert Android und iPadOS heraus: Jolla setzt auf 16 GiB RAM, Sailfish OS und eine optionale E-Ink-Rückseite.",
+    "url": "https://www.pcgameshardware.de/Tablet-Hardware-274791/News/Statt-Android-und-iPadOS-Linux-Tablet-aus-Europa-16-GiB-RAM-optional-E-Ink-Rueckseite-1563145/",
+    "image": "https://www.pcgameshardware.de/screenshots/970x546/2026/12/Jolla-Smartpad-pcgh.webp",
+    "source": "PCGH"
   },
   {
-    "title": "Exportkontrollen für KI-Chips: Europa soll bei neuen US-Chipkontrollen mitmachen",
+    "title": "20 Jahre nach Prey: Fans modernisieren legendären Shooter mit Vulkan und Raytracing",
+    "date": "2026-12-22",
+    "category": "Software",
+    "description": "Nach 20 Jahren erhält der Shooter Prey von Human Head Studios einen neuen Anstrich. Ein Fan-Projekt nutzt eine Open-Source-Engine und macht den Shooter auf modernen Geräten spielbar. Neben Grafik wurden auch noch Soun...",
+    "url": "https://www.pcgameshardware.de/Prey-Spiel-28425/News/Fans-modernisieren-Shooter-1563130/",
+    "image": "https://www.pcgameshardware.de/screenshots/970x546/2026/12/prey1_1600-pcgh.jpg",
+    "source": "PCGH"
+  },
+  {
+    "title": "Lieferstopp bei NVIDIA: Intel winkt Milliardengeschäft mit der GPU D270 in China",
+    "date": "2026-12-22",
+    "category": "Industrie",
+    "description": "Die zunehmenden Einschränkungen beim Export von KI-Beschleunigern nach China könnten ausgerechnet Intel zu einem größeren Erfolg im Geschäft mit Rechenzentrums-GPUs verhelfen.",
+    "url": "https://www.hardwareluxx.de/index.php/news/allgemein/wirtschaft/71410-lieferstopp-bei-nvidia-intel-winkt-milliardengeschaeft-mit-der-gpu-d270-in-china.html",
+    "image": "https://www.hardwareluxx.de/images/cdn02/uploads/2026/Nov/calm_automation_2p/intelgpud270_001_680px.png",
+    "source": "HardwareLuxx"
+  },
+  {
+    "title": "LPDIMM: Longsys bringt LPDDR5X mit nur einem Speicherchip auf ein SO-DIMM",
     "date": "2026-12-22",
     "category": "Hardware",
-    "description": "Ein neues Gesetzespaket soll China in der KI-Entwicklung beschränken. China und die EU kündigen Widerstand gegen die Auflagen an. (KI, Nvidia)",
-    "url": "https://www.golem.de/news/exportkontrollen-fuer-ki-chips-europa-soll-bei-neuen-us-chipkontrollen-mitmachen-2612-216638.html",
-    "image": "https://www.golem.de/2612/216638-615324-615322_rc.jpg",
-    "source": "Golem"
+    "description": "Der chinesische Speicherhersteller Longsys, zu dem unter anderem die Marke Lexar gehört, hat mit dem LPDIMM ein neues Speichermodul vorgestellt, welches die Vorteile von LPDDR5 und LPDDR5X mit der Austauschbarkeit kla...",
+    "url": "https://www.hardwareluxx.de/index.php/news/hardware/arbeitsspeicher/71409-lpdimm-longsys-bringt-lpddr5x-mit-nur-einem-speicherchip-auf-ein-so-dimm.html",
+    "image": "https://www.hardwareluxx.de/images/cdn02/uploads/2026/Dec/jovial_engine_hj/longsys_lpdimm_680px.jpg",
+    "source": "HardwareLuxx"
+  },
+  {
+    "title": "MATCH Act: ASML warnt vor beschleunigter Entwicklung chinesischer Lithografiesysteme",
+    "date": "2026-12-22",
+    "category": "Industrie",
+    "description": "Der niederländische Lithografieanlagenhersteller ASML hat sich in einer Stellungnahme zu den möglichen Auswirkungen des vom US-Kongress verabschiedeten MATCH Act geäußert.",
+    "url": "https://www.hardwareluxx.de/index.php/news/allgemein/wirtschaft/71408-match-act-asml-warnt-vor-beschleunigter-entwicklung-chinesischer-lithografiesysteme.html",
+    "image": "https://www.hardwareluxx.de/images/cdn02/uploads/2026/Nov/bright_shader_tp/twinscan_nxt_2150i_1920x1080px_680px.png",
+    "source": "HardwareLuxx"
   },
   {
     "title": "Vom Chatbot zum KI-Agenten: Wie NVIDIA die nächste Stufe der KI vorantreibt",
@@ -99,354 +378,75 @@
     "source": "HardwareLuxx"
   },
   {
-    "title": "(PR) Samsung Unveils New Soundbar Lineup Ahead of CES 2027, Led by Flagship HW-Q1000J",
-    "date": "2026-12-22",
-    "category": "Industrie",
-    "description": "Samsung Electronics today unveiled its 2027 soundbar lineup, announcing new models ahead of CES 2027. The lineup is led by the HW-Q1000J, which introduces dedicated bottom audio channels that complement surround and o...",
-    "url": "https://www.techpowerup.com/356038/samsung-unveils-new-soundbar-lineup-ahead-of-ces-2027-led-by-flagship-hw-q1000j",
-    "image": "https://www.techpowerup.com/img/Y65UrZj5e9mfAuHn.jpg",
-    "source": "TechPowerUp"
-  },
-  {
-    "title": "(PR) AMD EPYC 9006 SP8 Server CPUs Now in Production, Platforms Shipping 1H 2027",
+    "title": "New ASRock B760 Boards Keep DDR4 Alive on LGA1700",
     "date": "2026-12-22",
     "category": "Hardware",
-    "description": "AMD EPYC 9006 SP8 Server CPUs are now in production. The lead 128-core SKU has reached production readiness, with partner platforms on track to begin shipping in the first half of 2027. These processors help customers...",
-    "url": "https://www.techpowerup.com/356037/amd-epyc-9006-sp8-server-cpus-now-in-production-platforms-shipping-1h-2027",
-    "image": "https://www.techpowerup.com/img/nwqJhrBslx6R1idG.jpg",
+    "description": "Intel's Raptor Lake Next platform is all but confirmed, and rumors point to a launch in sync with Nova Lake right at the start of 2027. With that platform in mind, ASRock has just released two new B760 boards with DDR...",
+    "url": "https://www.techpowerup.com/356059/new-asrock-b760-boards-keep-ddr4-alive-on-lga1700",
+    "image": "https://www.techpowerup.com/img/qt70vh6YUnFqqBjl.jpg",
     "source": "TechPowerUp"
   },
   {
-    "title": "Your New Gaming PC Needs an OS, and Windows 11 Pro Is Only $9.97",
-    "date": "2026-12-22",
-    "category": "Hardware",
-    "description": "A gaming PC isn't ready to play until it has an operating system, and that license comes after the budget has already gone to the GPU, CPU, and case. To get the build running for less, consider a Microsoft Windows 11...",
-    "url": "https://www.techpowerup.com/355998/your-new-gaming-pc-needs-an-os-and-windows-11-pro-is-only-usd-9-97",
-    "image": "https://www.techpowerup.com/img/KMGT3dU7395tPhAW.jpg",
-    "source": "TechPowerUp"
-  },
-  {
-    "title": "(PR) ROG Announces Next-Gen OLED Gaming Monitors for CES 2027",
-    "date": "2026-12-22",
-    "category": "Hardware",
-    "description": "ASUS Republic of Gamers (ROG), the No. 1 OLED monitor brand with a 21.7% global OLED monitor market share in Q3 2026, today announced its newest OLED gaming monitors for CES 2027. Building on this leadership in OLED g...",
-    "url": "https://www.techpowerup.com/356036/rog-announces-next-gen-oled-gaming-monitors-for-ces-2027",
-    "image": "https://www.techpowerup.com/img/c5CNRq07pmI3vCyB.jpg",
-    "source": "TechPowerUp"
-  },
-  {
-    "title": "Chinese Hyperscalers Order Two Million Intel \"Crescent Island\" GPUs Worth $20 Billion",
-    "date": "2026-12-22",
-    "category": "Hardware",
-    "description": "Intel's latest \"Crescent Island\" GPUs are reportedly in high demand among Chinese hyperscalers, with ByteDance, Alibaba, and Tencent among the customers ordering $20 billion worth of these GPUs. According to Reuters,...",
-    "url": "https://www.techpowerup.com/356035/chinese-hyperscalers-order-two-million-intel-crescent-island-gpus-worth-usd-20-billion",
-    "image": "https://www.techpowerup.com/img/9rMBVcwNsDGVEmho.jpg",
-    "source": "TechPowerUp"
-  },
-  {
-    "title": "Prciz GMA-I Launches as Newcomer Brand's First Gaming Mouse: 43 g, PAW 3955, and 8 kHz Polling for $105",
+    "title": "Rapoo Announces VTCS Hall Effect Gaming Mouse Switches With Adjustable Audio and Tactile Feedback and Actuation",
     "date": "2026-12-22",
     "category": "Markt",
-    "description": "Prciz has just launched as a new peripherals brand, simultaneously announcing its first gaming mouse, the GMA-I, which is a compact, lightweight gaming mouse designed for versatility and low-latency gaming. The GMA-I...",
-    "url": "https://www.techpowerup.com/356033/prciz-gma-i-launches-as-newcomer-brands-first-gaming-mouse-43-g-paw-3955-and-8-khz-polling-for-usd-105",
-    "image": "https://www.techpowerup.com/img/aHFpYquGr0nRDL6C.jpg",
+    "description": "Logitech appears to have opened the floodgates with its launch of the G Pro X2 Superstrike, launching other mouse and peripherals brands into a frenzy of magnetic and otherwise analogue mouse switches, like Keychron's...",
+    "url": "https://www.techpowerup.com/356058/rapoo-announces-vtcs-hall-effect-gaming-mouse-switches-with-adjustable-audio-and-tactile-feedback-and-actuation",
+    "image": "https://www.techpowerup.com/img/HcBjlghmbqg9418U.jpg",
     "source": "TechPowerUp"
   },
   {
-    "title": "Compare Up to Six AI Answers Side by Side for a One-Time $39.99",
+    "title": "Xbox Outage Locked Some Players Out of Their Own Digital Games",
     "date": "2026-12-22",
     "category": "Hardware",
-    "description": "AI models differ in what they do well, so committing to one monthly plan means giving up what the others are good at. An alternative is AskAnyModel AI Pro, a browser workspace with more than 50 AI models, including GP...",
-    "url": "https://www.techpowerup.com/355999/compare-up-to-six-ai-answers-side-by-side-for-a-one-time-usd-39-99",
-    "image": "https://www.techpowerup.com/img/dIcWH1cyn0ua8Rf6.jpg",
+    "description": "If there was ever a bad time for Xbox sign-ins to stop working, it's three days before Christmas. That's exactly what happened on Tuesday around 10:30 UTC, when some people reportedly failed to log in, and others got...",
+    "url": "https://www.techpowerup.com/356056/xbox-outage-locked-some-players-out-of-their-own-digital-games",
+    "image": "https://www.techpowerup.com/img/ajNMmYQlDVKYgrsk.jpg",
     "source": "TechPowerUp"
   },
   {
-    "title": "Upcoming Xbox Elite Series 3 Controller Leak Reveals Custom Halo and Fable Faceplates",
+    "title": "Gigabyte Aero Aion Slim Gaming Laptop Joins RTX Spark Lineup for 2027",
     "date": "2026-12-22",
     "category": "Hardware",
-    "description": "We've previously seen numerous leaks detailing the upcoming Xbox Elite Series 3 controller, including mention of the removable faceplate, but a new leak out of Windows Insider has shown off three potential first-party...",
-    "url": "https://www.techpowerup.com/356032/upcoming-xbox-elite-series-3-controller-leak-reveals-custom-halo-and-fable-faceplates",
-    "image": "https://www.techpowerup.com/img/QqypTtCAa4rOUInd.jpg",
+    "description": "It was recently revealed that HP would be launching an NVIDIA RTX Spark gaming laptop at or around CES 2027, alongside the Lenovo Legion 7n, and now, according to a recent leak posted by @94G8LA on X, it seems as thou...",
+    "url": "https://www.techpowerup.com/356054/gigabyte-aero-aion-slim-gaming-laptop-joins-rtx-spark-lineup-for-2027",
+    "image": "https://www.techpowerup.com/img/RcF4TT0BrodtnHY2.jpg",
     "source": "TechPowerUp"
   },
   {
-    "title": "HP Joins Lenovo on RTX Spark Gaming Laptop Train with Leaked HyperX Omen Transcend 14",
+    "title": "Epic's AI Enthusiasm Stops at Fortnite",
+    "date": "2026-12-22",
+    "category": "Industrie",
+    "description": "Epic Games is now taking heat for telling people they can't train AI on Fortnite. This comes from the company that is famously pushing AI and whose CEO recently claimed that AI could help build a GTA 6-sized game with...",
+    "url": "https://www.techpowerup.com/356055/epics-ai-enthusiasm-stops-at-fortnite",
+    "image": "https://www.techpowerup.com/img/Njg2l7VRAgYw8njQ.jpg",
+    "source": "TechPowerUp"
+  },
+  {
+    "title": "Modder Activates Disabled Cores on NVIDIA's A30X Using a Raspberry Pi",
     "date": "2026-12-22",
     "category": "Hardware",
-    "description": "Not long ago, news broke of a new NVIDIA RTX Spark-powered Lenovo Legion 7n gaming laptop, which would purportedly be the first full-fat gaming laptop to make use of the NVIDIA RTX Spark SoC, but it now seems as thoug...",
-    "url": "https://www.techpowerup.com/356031/hp-joins-lenovo-on-rtx-spark-gaming-laptop-train-with-leaked-hyperx-omen-transcend-14",
-    "image": "https://www.techpowerup.com/img/LXeGovuv9nVXSt5y.jpg",
+    "description": "The NVIDIA A30X is an Ampere-based accelerator card, but more than half of the GA100 GPU cores inside it are switched off from the factory. A technician who repairs and upgrades NVIDIA cards, going by Greg Sky on X, h...",
+    "url": "https://www.techpowerup.com/356053/modder-activates-disabled-cores-on-nvidias-a30x-using-a-raspberry-pi",
+    "image": "https://www.techpowerup.com/img/OUhQurD6yVfuMDbt.jpg",
     "source": "TechPowerUp"
   },
   {
-    "title": "Star Wars KOTOR Was \"Rewritten From Scratch\" For Voiced Protagonists",
+    "title": "SteamOS 3.10 Update Enables NVIDIA Support with \"No Hacky Workarounds\"",
     "date": "2026-12-22",
-    "category": "Hardware",
-    "description": "A new look at the upcoming Star Wars: Knights of the Old Republic remake was revealed at The Game Awards 2026 show in a trailer that almost never made it thanks to a prior leak. Following that reveal, some of the game...",
-    "url": "https://www.techpowerup.com/356029/star-wars-kotor-was-rewritten-from-scratch-for-voiced-protagonists",
-    "image": "https://www.techpowerup.com/img/5BpWZ2iholULg9bl.jpg",
-    "source": "TechPowerUp"
-  },
-  {
-    "title": "Lawsuit Demanding Tariff Refunds on PlayStation Price Hikes Dismissed",
-    "date": "2026-12-22",
-    "category": "Hardware",
-    "description": "After the US Supreme Court declared the sweeping import tariffs imposed in early 2025 illegal, tariffs paid by companies—tariffs which were passed on to consumers in the form of price increases—were forcibly refunded...",
-    "url": "https://www.techpowerup.com/356021/lawsuit-demanding-tariff-refunds-on-playstation-price-hikes-dismissed",
-    "image": "https://www.techpowerup.com/img/nJWeEe4NWCMdGlCd.jpg",
-    "source": "TechPowerUp"
-  },
-  {
-    "title": "MSI's Doctor Doom RTX 5070 Listed in the US for $939.99",
-    "date": "2026-12-22",
-    "category": "Hardware",
-    "description": "The MSI GeForce RTX 5070 12G Doctor Doom Edition OC is now available at Newegg and MSI's own store for $939.99. When we covered the Taiwan launch earlier, MSI hadn't shared the price or its plans for other regions. No...",
-    "url": "https://www.techpowerup.com/356027/msis-doctor-doom-rtx-5070-listed-in-the-us-for-usd-939-99",
-    "image": "https://www.techpowerup.com/img/pEjBzdsoIrTdF6ej.jpg",
-    "source": "TechPowerUp"
-  },
-  {
-    "title": "GTA 6 Mod Brings 120 FPS to PS5 Pro Using Frame Generation",
-    "date": "2026-12-22",
-    "category": "Hardware",
-    "description": "Most of our readers are familiar with the tremendous progress modders have made on the PC side when it comes to Grand Theft Auto 6. In fact, since our last update, unofficial GTA 6 PC ports have reached perfectly play...",
-    "url": "https://www.techpowerup.com/356026/gta-6-mod-brings-120-fps-to-ps5-pro-using-frame-generation",
-    "image": "https://www.techpowerup.com/img/wnlxdbuJYkMfS77H.jpg",
-    "source": "TechPowerUp"
-  },
-  {
-    "title": "ASUS Shows First Glimpse of New ROG Zephyrus Laptops for CES 2027",
-    "date": "2026-12-22",
-    "category": "Hardware",
-    "description": "It has been almost ten years since ASUS showed off the first ROG Zephyrus at Computex 2017. Now, ASUS has just confirmed the next batch of these laptops for CES 2027 with a short teaser on X. The clip doesn't give muc...",
-    "url": "https://www.techpowerup.com/356025/asus-shows-first-glimpse-of-new-rog-zephyrus-laptops-for-ces-2027",
-    "image": "https://www.techpowerup.com/img/26epJFrLMzevTtLj.jpg",
-    "source": "TechPowerUp"
-  },
-  {
-    "title": "Thermaltake Launches Xaser II Heritage Mid-Tower Chassis",
-    "date": "2026-12-22",
-    "category": "Hardware",
-    "description": "Thermaltake listed on its website the new Xaser II Heritage mid-tower chassis. The first Xaser II chassis was introduced in 2002 and gained popularity during the LAN-party era. The updated PC case keeps the original d...",
-    "url": "https://www.techpowerup.com/356019/thermaltake-launches-xaser-ii-heritage-mid-tower-chassis",
-    "image": "https://www.techpowerup.com/img/ESURF9eBpZcBozXp.jpg",
-    "source": "TechPowerUp"
-  },
-  {
-    "title": "Benchmark-Verbote: Firmen untersagen Tests ihrer Produkte",
-    "date": "2026-12-21",
     "category": "Software",
-    "description": "Laut einer Stanford-Studie verbieten immer mehr Tech-Konzerne unabhängige Tests und drohen Forschern bei Benchmarks mit rechtlichen Schritten.",
-    "url": "https://www.heise.de/news/Benchmark-Verbote-Firmen-untersagen-Tests-ihrer-Produkte-11568552.html?wt_mc=rss.red.ho.ho.rdf.beitrag.beitrag",
-    "image": "https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/2/3/5/7/5/shutterstock_2276252513-5b7fe251ccac3214.jpeg",
-    "source": "Heise"
-  },
-  {
-    "title": "Wettbewerb: EU-Kommission prüft Nvidias Milliardenübernahme von Hugging Face",
-    "date": "2026-12-21",
-    "category": "Industrie",
-    "description": "Die EU-Kommission prüft Nvidias Kauf der KI-Plattform Hugging Face – auf eigenen Wunsch des Chipkonzerns.",
-    "url": "https://www.heise.de/news/Wettbewerb-EU-Kommission-prueft-Nvidias-Milliardenuebernahme-von-Hugging-Face-11568524.html?wt_mc=rss.red.ho.ho.rdf.beitrag.beitrag",
-    "image": "https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/2/3/5/6/1/shutterstock_1742705531-9eff1da32d26760b.jpeg",
-    "source": "Heise"
-  },
-  {
-    "title": "Deal mit Micron: Apple kauft Modemspeicher für Milliarden – made in USA",
-    "date": "2026-12-21",
-    "category": "Hardware",
-    "description": "Apple hat mit dem Speicherproduzenten Micron einen neuen Deal abgeschlossen. Dieser soll in Virginia LPDDR5X-RAM bauen – für Apples Modems.",
-    "url": "https://www.heise.de/news/Deal-mit-Micron-Apple-kauft-Modemspeicher-fuer-Milliarden-made-in-USA-11568223.html?wt_mc=rss.red.ho.ho.rdf.beitrag.beitrag",
-    "image": "https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/2/3/4/0/5/aufmacher-1797856227354-7c0bd0fc873320be.png",
-    "source": "Heise"
-  },
-  {
-    "title": "Mini-PCs statt Grafikkarten: Palit bringt kleine PCs mit Nvidia RTX Spark und AMD-Chips",
-    "date": "2026-12-21",
-    "category": "Hardware",
-    "description": "Innerhalb einer Woche hat sich Palit als Anbieter von (AI-)Mini-PC-Systemen positioniert. Nvidia RTX Spark, aber auch AMD Strix Halo sind dabei, abgerundet wird das Angebot durch ein System auf Basis einer ziemlich al...",
-    "url": "https://www.computerbase.de/news/pc-systeme/mini-pcs-statt-grafikkarten-palit-bringt-kleine-pcs-mit-nvidia-rtx-spark-und-amd-chips.100935/",
-    "image": null,
-    "source": "ComputerBase"
-  },
-  {
-    "title": "EnerXCube 450-M: Akku-ATX-Netzteil überbrückt Stromausfälle",
-    "date": "2026-12-21",
-    "category": "Hardware",
-    "description": "Der taiwanische Netzteilhersteller FSP integriert mit der EnerXCube-Serie eine Notstromversorgung in zwei ATX-Netzteile. Bei einem Stromausfall übernimmt ein eingebauter Akku die Versorgung des Rechners, der sich auch...",
-    "url": "https://www.computerbase.de/news/netzteile/enerxcube-450-m-akku-atx-netzteil-ueberbrueckt-stromausfaelle.100933/",
-    "image": null,
-    "source": "ComputerBase"
-  },
-  {
-    "title": "AiO-Wasserkühlung im Lesertest: Testet die Sigma L36 PRO von Ocypus!",
-    "date": "2026-12-21",
-    "category": "Hardware",
-    "description": "In Zusammenarbeit mit Ocypus suchen wir drei Hardwareluxx-Leser und Community-Mitglieder, die eine aktuelle Hochleistungs-AiO des Herstellers ausführlich auf den Prüfstand und einen umfangreichen Testbericht darüber f...",
-    "url": "https://www.hardwareluxx.de/index.php/news/hardware/wasserkuehlung/71200-aio-wasserkuehlung-im-lesertest-testet-die-sigma-l36-pro-von-ocypus.html",
-    "image": "https://www.hardwareluxx.de/images/cdn02/uploads/2026/Mar/tops_bit_1b/ocypus_sigma_l36_pro_00_680px.jpg",
-    "source": "HardwareLuxx"
-  },
-  {
-    "title": "Mehr als GeForce-Grafikkarten: PC Partner liefert erste Blackwell-Server aus",
-    "date": "2026-12-21",
-    "category": "Hardware",
-    "description": "Der Hardwarehersteller PC Partner Technology Pte. Limited hat die Markteinführung und den Beginn der Auslieferung von GPU-Servern auf Basis der Blackwell-Architektur von NVIDIA bekannt gegeben.",
-    "url": "https://www.hardwareluxx.de/index.php/news/allgemein/wirtschaft/71384-mehr-als-geforce-grafikkarten-pc-partner-liefert-erste-blackwell-server-aus.html",
-    "image": "https://www.hardwareluxx.de/images/cdn02/uploads/2026/Dec/lively_sensor_r8/zrs_326v2_fs_gn1_image03_680px.jpg",
-    "source": "HardwareLuxx"
-  },
-  {
-    "title": "MSI Joins the RTX 3070 Ti Comeback With Two Ventus 3X Plus Cards",
-    "date": "2026-12-21",
-    "category": "Hardware",
-    "description": "As our regular readers know, the five-year-old RTX 3070 Ti has been making a sad comeback recently. We have already covered the Gainward and GIGABYTE models, and now MSI is joining the \"party\" with two of its own RTX...",
-    "url": "https://www.techpowerup.com/356023/msi-joins-the-rtx-3070-ti-comeback-with-two-ventus-3x-plus-cards",
-    "image": "https://www.techpowerup.com/img/wG7hTzWfiNTHdLwf.jpg",
+    "description": "Valve recently announced the new SteamOS 3.10.2 update as the latest iteration of SteamOS 3.10 in the preview channel, with the official Steam patch notes citing a \"small update\" for the Linux distribution. Among othe...",
+    "url": "https://www.techpowerup.com/356051/steamos-3-10-update-enables-nvidia-support-with-no-hacky-workarounds",
+    "image": "https://www.techpowerup.com/img/NYQTOGJ1KVBOJJqX.jpg",
     "source": "TechPowerUp"
   },
   {
-    "title": "MSI Readies the MEG Z990 ACE for Intel Nova Lake-S",
-    "date": "2026-12-21",
+    "title": "MSI Launches Intel Arc B390-Powered Gaming Laptop",
+    "date": "2026-12-22",
     "category": "Hardware",
-    "description": "We now have a first look at the high end of MSI's Z990 lineup for Intel Nova Lake desktop CPUs. The MEG Z990 ACE showed up in a short teaser on X recently, after MSI had already teased the MAG Z990 Tomahawk and MPG Z9...",
-    "url": "https://www.techpowerup.com/356022/msi-readies-the-meg-z990-ace-for-intel-nova-lake-s",
-    "image": "https://www.techpowerup.com/img/tzyriEACIiJyfxtq.jpg",
-    "source": "TechPowerUp"
-  },
-  {
-    "title": "Bungie Head Promises \"Home for Guardians Beyond Destiny 2\" in 2027",
-    "date": "2026-12-21",
-    "category": "Hardware",
-    "description": "By now, we know that Bungie is putting more than a bit of its development resources behind getting Destiny 2 back up and running. Following that announcement, which confirmed that Bungie would be un-vaulting old conte...",
-    "url": "https://www.techpowerup.com/356017/bungie-head-promises-home-for-guardians-beyond-destiny-2-in-2027",
-    "image": "https://www.techpowerup.com/img/LrnGir9J45UY5WvE.jpg",
-    "source": "TechPowerUp"
-  },
-  {
-    "title": "Zephyr Teases Radeon RX 7900 XTX With a Radeon VII Look",
-    "date": "2026-12-21",
-    "category": "Hardware",
-    "description": "The AMD Radeon VII wasn't really a hit, and even Radeon fans would admit it. However, one thing it had going for it was the design, which was extremely eye-catching even if it was quite simplistic. Fans of the Radeon...",
-    "url": "https://www.techpowerup.com/356018/zephyr-teases-radeon-rx-7900-xtx-with-a-radeon-vii-look",
-    "image": "https://www.techpowerup.com/img/whJicavn9MhNnRKb.jpg",
-    "source": "TechPowerUp"
-  },
-  {
-    "title": "Valve Blocks Third-Party Steam Events As Alternatives to Next Fest Swamp Review Process",
-    "date": "2026-12-21",
-    "category": "Hardware",
-    "description": "Valve previously announced that it was canceling the Steam Next Fest that it had planned for February 2027 due to an influx of low-effort games overwhelming its current review and approval process. While the idea was...",
-    "url": "https://www.techpowerup.com/356016/valve-blocks-third-party-steam-events-as-alternatives-to-next-fest-swamp-review-process",
-    "image": "https://www.techpowerup.com/img/EShFAHQGS4WlaHZh.jpg",
-    "source": "TechPowerUp"
-  },
-  {
-    "title": "Intel Secures $2.2 Billion Order for \"Crescent Island\" GPUs",
-    "date": "2026-12-21",
-    "category": "Industrie",
-    "description": "Intel's GPU rollout strategy might finally be showing some upside, as CEO Lip-Bu Tan disclosed that the company has a single customer committing to nearly $2.2 billion worth of \"Crescent Island\" GPUs. While these type...",
-    "url": "https://www.techpowerup.com/356012/intel-secures-usd-2-2-billion-order-for-crescent-island-gpus",
-    "image": "https://www.techpowerup.com/img/KRvHGoU1R0DVlKWb.jpg",
-    "source": "TechPowerUp"
-  },
-  {
-    "title": "(PR) Longsys Launches Its First LPDIMM, Bringing Low-Power, High-Bandwidth Memory to Edge AI Devices",
-    "date": "2026-12-21",
-    "category": "Hardware",
-    "description": "Longsys today launched its first LPDIMM, a pluggable LPDDR5/5X memory module in a SODIMM-compatible form factor. Designed for next-generation laptops, high-performance Mini PCs and Edge AI inference devices, it combin...",
-    "url": "https://www.techpowerup.com/356011/longsys-launches-its-first-lpdimm-bringing-low-power-high-bandwidth-memory-to-edge-ai-devices",
-    "image": "https://www.techpowerup.com/img/Gdd2ADFU3v4rnXf1.jpg",
-    "source": "TechPowerUp"
-  },
-  {
-    "title": "AMD's Open-Source HDMI 2.1 Support Lands in Linux 7.4",
-    "date": "2026-12-21",
-    "category": "Software",
-    "description": "After several years of waiting, Linux kernel version 7.4 is bringing AMD's open-source HDMI 2.1 support to AMDGPU drivers. Besides the standard video output previously supported by HDMI 2.0 in the GPU driver, HDMI 2.1...",
-    "url": "https://www.techpowerup.com/356010/amds-open-source-hdmi-2-1-support-lands-in-linux-7-4",
-    "image": "https://www.techpowerup.com/img/f5gMt9DyicsIWC4v.jpg",
-    "source": "TechPowerUp"
-  },
-  {
-    "title": "(PR) ESGAMING Introduces TORRENT PRO Series AIO Liquid Coolers with Vortex Lighting",
-    "date": "2026-12-21",
-    "category": "Hardware",
-    "description": "ESGAMING, a PC gaming hardware brand, introduces the TORRENT PRO Series, a lineup of 360 mm and 240 mm all-in-one (AIO) liquid coolers featuring a distinctive vortex-inspired pump head with dynamic lighting effects. T...",
-    "url": "https://www.techpowerup.com/356009/esgaming-introduces-torrent-pro-series-aio-liquid-coolers-with-vortex-lighting",
-    "image": "https://www.techpowerup.com/img/BT9pvKzqmqmFD0yr.jpg",
-    "source": "TechPowerUp"
-  },
-  {
-    "title": "(PR) IQUNIX Unveils EV63 Pink Samurai Gaming Keyboard",
-    "date": "2026-12-21",
-    "category": "Hardware",
-    "description": "IQUNIX officially introduces the EV63 Pink Samurai, a new pink edition of its EV63 Hall Effect gaming keyboard, designed for gamers who want to stand out without compromising competitive performance. Going beyond a si...",
-    "url": "https://www.techpowerup.com/356007/iqunix-unveils-ev63-pink-samurai-gaming-keyboard",
-    "image": "https://www.techpowerup.com/img/Byk818M3mB4RSxwP.jpg",
-    "source": "TechPowerUp"
-  },
-  {
-    "title": "(PR) PALIT Expands Its Mini PC Lineup with AMD Ryzen",
-    "date": "2026-12-21",
-    "category": "Hardware",
-    "description": "PALIT unveils three new AMD-powered mini PCs designed to address a wide range of computing needs, from demanding local AI workloads to everyday productivity. Powered by the AMD Ryzen AI Max+ 395 processor, the PALIT X...",
-    "url": "https://www.techpowerup.com/356006/palit-expands-its-mini-pc-lineup-with-amd-ryzen",
-    "image": "https://www.techpowerup.com/img/mPjhdQo0fTksoMFS.jpg",
-    "source": "TechPowerUp"
-  },
-  {
-    "title": "(PR) Samsung Display's QD-OLED Earns QuantumChroma Verification",
-    "date": "2026-12-21",
-    "category": "Hardware",
-    "description": "Samsung Display's proprietary self-emissive display technology, QD-OLED, has passed QuantumChroma verification conducted by UL Solutions, a global safety science company, demonstrating its distinctive color performanc...",
-    "url": "https://www.techpowerup.com/356005/samsung-displays-qd-oled-earns-quantumchroma-verification",
-    "image": "https://www.techpowerup.com/img/8LwHNwgJjVK1nQID.jpg",
-    "source": "TechPowerUp"
-  },
-  {
-    "title": "(PR) QNAP Introduces 60+8-Bay 4U High-Density NAS with Dual Intel Xeon Scalable Processors",
-    "date": "2026-12-21",
-    "category": "Hardware",
-    "description": "QNAP Systems, Inc., a leading innovator in storage, networking, and data protection solutions, today launched the 4U high-density NAS TDS-h6889AXU-RP. Featuring 60 x 3.5-inch SAS/SATA drive bays and 8 x 2.5-inch rear...",
-    "url": "https://www.techpowerup.com/356004/qnap-introduces-60-8-bay-4u-high-density-nas-with-dual-intel-xeon-scalable-processors",
-    "image": "https://www.techpowerup.com/img/yTAvHQ8JIupaC13G.jpg",
-    "source": "TechPowerUp"
-  },
-  {
-    "title": "(PR) Phison Launches Multiple PQC SSD Controllers Powered by Its Proprietary PQC IP Technology",
-    "date": "2026-12-21",
-    "category": "Hardware",
-    "description": "Phison Electronics (8299 TT), a leading provider of NAND controller ICs and AI storage solutions, today announced that it is further advancing its proprietary Post-Quantum Cryptography (PQC) technology. Phison has int...",
-    "url": "https://www.techpowerup.com/356003/phison-launches-multiple-pqc-ssd-controllers-powered-by-its-proprietary-pqc-ip-technology",
-    "image": "https://www.techpowerup.com/img/TEZAOWpmDe5JhAjC.jpg",
-    "source": "TechPowerUp"
-  },
-  {
-    "title": "(PR) Kioxia Begins Research and Development of Self-Healing SSDs for Space Environments",
-    "date": "2026-12-21",
-    "category": "Hardware",
-    "description": "Kioxia Corporation, a world leader in memory solutions, announced today that it has been awarded funding for its \"Research and Development of a Self-Recovering SSD Using Thermal Effects to Address Cosmic Rays and Temp...",
-    "url": "https://www.techpowerup.com/356002/kioxia-begins-research-and-development-of-self-healing-ssds-for-space-environments",
-    "image": "https://www.techpowerup.com/img/4bxwR7KaaLQCYaPi.jpg",
-    "source": "TechPowerUp"
-  },
-  {
-    "title": "(PR) AAEON Releases HPC-ARSC COM-HPC Client Size C for up to 125W Intel Core Ultra Series 2 Processors",
-    "date": "2026-12-21",
-    "category": "Hardware",
-    "description": "AAEON (Stock Code: 6579), a leading designer and manufacturer of Computer-on-Modules, today announced the release of the HPC-ARSC, a COM-HPC Client Size C with support for up to 125 W Intel Core Ultra Series 2 Process...",
-    "url": "https://www.techpowerup.com/356001/aaeon-releases-hpc-arsc-com-hpc-client-size-c-for-up-to-125w-intel-core-ultra-series-2-processors",
-    "image": "https://www.techpowerup.com/img/nUGWfzHDrlDx80B0.jpg",
-    "source": "TechPowerUp"
-  },
-  {
-    "title": "Samsung Targets 160,000 Wafers per Month for HBM4E Production by 2027",
-    "date": "2026-12-21",
-    "category": "Industrie",
-    "description": "We are slowly closing in on 2026, and memory makers around the world seemingly have no intention of holding back their expansion plans for the prized HBM memory. According to a report from South Korean media, Samsung...",
-    "url": "https://www.techpowerup.com/356000/samsung-targets-160-000-wafers-per-month-for-hbm4e-production-by-2027",
-    "image": "https://www.techpowerup.com/img/WGXwBbcsQd65vpQy.jpg",
+    "description": "MSI has officially launched the Cyborg 15 C3M, an updated version of its Cyborg entry-level gaming laptops, now powered by the Intel Core Ultra X7 358H and its Arc B390 iGPU, with no dGPU in sight. The new Cyborg 15 C...",
+    "url": "https://www.techpowerup.com/356050/msi-launches-intel-arc-b390-powered-gaming-laptop",
+    "image": "https://www.techpowerup.com/img/rUBXZF0sGg9vCSfi.jpg",
     "source": "TechPowerUp"
   }
 ]
