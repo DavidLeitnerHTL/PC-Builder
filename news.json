@@ -1,5 +1,95 @@
 [
   {
+    "title": "Server mit AMD Epyc 9006 Venice: Asus-Server verteilt 192 PCIe-Leitungen über Kupferkabel",
+    "date": "2027-01-02",
+    "category": "Hardware",
+    "description": "Statt klassischer PCIe-Steckplätze verwendet das Asus-K16-SP8-DD32-Mainboard MCIO- und MXIO-Anschlüsse. (Mainboard, Prozessor)",
+    "url": "https://www.golem.de/news/server-mit-amd-epyc-9006-venice-asus-server-verteilt-192-pcie-leitungen-ueber-kupferkabel-2701-216869.html",
+    "image": "https://www.golem.de/2701/216869-616554-616552_rc.jpg",
+    "source": "Golem"
+  },
+  {
+    "title": "Kernel-Patch für AMD Zen 1 bis Zen 4: Linux beschleunigt Speicherfreigabe auf AMD-CPUs",
+    "date": "2027-01-02",
+    "category": "Hardware",
+    "description": "Nur 67 gelöschte Codezeilen bringen in einem Einzeltest bis zu acht Prozent mehr Leistung, doch nicht alle Ryzen-Nutzer profitieren. (Linux, Prozessor)",
+    "url": "https://www.golem.de/news/kernel-patch-fuer-amd-zen-1-bis-zen-4-linux-beschleunigt-speicherfreigabe-auf-amd-cpus-2701-216867.html",
+    "image": "https://www.golem.de/2701/216867-616550-616548_rc.jpg",
+    "source": "Golem"
+  },
+  {
+    "title": "ASUS: Teaser zu neuer Grafikkarte mit drei Lüftern sorgt für Wirbel",
+    "date": "2027-01-02",
+    "category": "Hardware",
+    "description": "Pünktlich zur CES 2027 teilt Asus einen Teaser, in dem verhüllte Hardware-Komponenten zu sehen sind. Eine Grafikkarte mit drei Lüftern sorgt im Licht der bisherigen Diskussion für Aufsehen, denn eine neue Generation w...",
+    "url": "https://www.pcgameshardware.de/CES-Consumer-Electronics-Show-Event-123240/News/ASUS-Teaser-Grafikkarte-drei-Luefter-keine-neue-Generation-1563649/",
+    "image": "https://www.pcgameshardware.de/screenshots/970x546/2027/01/Asus-CES-2027-Teaser-edited-pcgh.jpg",
+    "source": "PCGH"
+  },
+  {
+    "title": "[PLUS] KI-Revolution auf dem Gaming-PC: Was „Strata“ selbst aus älterer Hardware herausholt",
+    "date": "2027-01-02",
+    "category": "Software",
+    "description": "125 Milliarden Parameter und keine RTX 5090 nötig: „Strata“ bringt leistungsfähige KI selbst auf betagte Gaming-PCs. Wir zeigen mit eigenen Benchmarks, was die kostenlose Engine wirklich leistet, wie einfach der Einst...",
+    "url": "https://www.pcgameshardware.de/Kuenstliche-Intelligenz-Hardware-279517/Specials/strata-ki-test-125-milliarden-parameter-gaming-pc-1559417/",
+    "image": "https://www.pcgameshardware.de/screenshots/970x546/2026/11/Lokale-KI-im-Gaming-Setup-pcgh.jpg",
+    "source": "PCGH"
+  },
+  {
+    "title": "Modder baut sich seine eigene KFC-Konsole: Gaming-PC und frittiertes Hähnchen in einem",
+    "date": "2027-01-02",
+    "category": "Hardware",
+    "description": "Nach sechs Jahren Funkstille wagt sich ein Modder an die vergessene KFConsole. In dieser Konsole soll ein Gaming-PC und ein Warmhalte-System für Chicken Wings Platz haben. Der Modder hat das Ganze in einem Airfryer ge...",
+    "url": "https://www.pcgameshardware.de/Hardware-Thema-130320/News/Modder-baut-KFC-Konsole-1563644/",
+    "image": "https://www.pcgameshardware.de/screenshots/970x546/2020/12/KFConsole-PC-Konsole-mit-Geforce-RTX-und-Warmhaltekammer-fuer-Chicken-Wings-6--pcgh.jpg",
+    "source": "PCGH"
+  },
+  {
+    "title": "DDR4 und Ryzen 5000 gefragt: AM4-Plattform führt die Preisvergleichs-Charts an",
+    "date": "2027-01-02",
+    "category": "Hardware",
+    "description": "Ein Blick in die Top 100 des Preisvergleichs Geizhals offenbart zum Jahreswechsel ein durchaus interessantes Bild.",
+    "url": "https://www.hardwareluxx.de/index.php/news/hardware/prozessoren/71449-ddr4-und-ryzen-5000-gefragt-am4-plattform-fuehrt-die-preisvergleichs-charts-an.html",
+    "image": "https://www.hardwareluxx.de/images/cdn02/uploads/2025/Jun/blithe_cores_2q/img_9378_680px.jpg",
+    "source": "HardwareLuxx"
+  },
+  {
+    "title": "67 Codezeilen weniger: Linux 7.5 beschleunigt Speicherfreigabe auf AMD-Prozessoren",
+    "date": "2027-01-02",
+    "category": "Hardware",
+    "description": "Mit dem kommenden Linux-Kernel 7.5 können Nutzer von AMD-Prozessoren auf Basis der Zen-1- bis Zen-4-Architektur von einer effizienteren Speicherverwaltung profitieren.",
+    "url": "https://www.hardwareluxx.de/index.php/news/hardware/prozessoren/71446-67-codezeilen-weniger-linux-7-5-beschleunigt-speicherfreigabe-auf-amd-prozessoren.html",
+    "image": "https://www.hardwareluxx.de/images/cdn02/uploads/2022/Apr/neat_theorem_um/amd-ryzen7-5800x3d-artikel-01_680px.jpg",
+    "source": "HardwareLuxx"
+  },
+  {
+    "title": "12VHPWR und 12V-2x6: 289 Schadensfälle im Jahr 2026 dokumentiert",
+    "date": "2027-01-02",
+    "category": "Hardware",
+    "description": "Auch im Jahr 2026 sorgten verschmorte Stromanschlüsse an Grafikkarten und Netzteilen regelmäßig für Schlagzeilen.",
+    "url": "https://www.hardwareluxx.de/index.php/news/hardware/grafikkarten/71445-12vhpwr-und-12v-2x6-289-schadensfaelle-im-jahr-2026-dokumentiert.html",
+    "image": "https://www.hardwareluxx.de/images/cdn02/uploads/2025/Feb/avid_server_2p/img_9028_680px.jpg",
+    "source": "HardwareLuxx"
+  },
+  {
+    "title": "Free Tool Unlocks RTX 2070 Super's Hidden Cores, Matching the RTX 2080 Super",
+    "date": "2027-01-02",
+    "category": "Hardware",
+    "description": "We recently covered a series of developments related to the free tool nv-uefi-unlocker, which lets users enable locked cores on their GPUs. We already saw examples of unlocked cores on RTX 40-series cards as well as t...",
+    "url": "https://www.techpowerup.com/356319/free-tool-unlocks-rtx-2070-supers-hidden-cores-matching-the-rtx-2080-super",
+    "image": "https://www.techpowerup.com/img/zx8aCYDDP7TSeuBQ.jpg",
+    "source": "TechPowerUp"
+  },
+  {
+    "title": "Nach Microslop: Wie Microsoft Windows 11 verbessert hat. Und wo es hakt",
+    "date": "2027-01-01",
+    "category": "Software",
+    "description": "Anfang 2026 trendete der Begriff Microslop. Bei Windows 11 knarzte es an so vielen Stellen, dass sich die Reputation des Betriebssystems auf einem Tiefpunkt befand. Microsoft versprach eine Kurskorrektur und ein Jahr...",
+    "url": "https://www.computerbase.de/news/betriebssysteme/design-ki-kontenzwang-wo-microsoft-windows-11-verbessert-hat-und-wo-es-hakt.101057/",
+    "image": null,
+    "source": "ComputerBase"
+  },
+  {
     "title": "Linux-Jahresrückblick 2026: Gaming-Leistung, Steam Machine, Fortnite & Anti-Cheat",
     "date": "2027-01-01",
     "category": "Software",
@@ -7,6 +97,33 @@
     "url": "https://www.computerbase.de/artikel/betriebssysteme/linux-jahresrueckblick-2026.100925/",
     "image": null,
     "source": "ComputerBase"
+  },
+  {
+    "title": "[PLUS] Die besten GPU- und CPU-Paare: Prozessor und Grafikkarte perfekt kombinieren",
+    "date": "2027-01-01",
+    "category": "Hardware",
+    "description": "PCGH Plus: Welcher Prozessor passt zu welcher Grafikkarte? Lohnt sich das Upgrade oder bremst da was? Wir haben wieder Tag und Nacht gebencht, um Ihnen aktuelle Antworten auf diese Fragen zu liefern. Der Artikel stamm...",
+    "url": "https://www.pcgameshardware.de/CPU-CPU-154106/Specials/Prozessor-und-Grafikkarte-perfekt-kombinieren-1546462/",
+    "image": "https://www.pcgameshardware.de/screenshots/970x546/2026/06/aufmacher_CPU-GPU_Dreamteams2026-pcgh.jpg",
+    "source": "PCGH"
+  },
+  {
+    "title": "Tears of the Kingdom: PC-Port kombiniert DLSS mit FSR 3 und ruckelt weniger",
+    "date": "2027-01-01",
+    "category": "Hardware",
+    "description": "TotK Recomp 0.6.0 kombiniert auf Geforce RTX erstmals DLSS mit FSR 3 Frame Generation. Radeon-iGPUs rechnen unter Windows deutlich schneller und Ruckler werden seltener. Das Steam Deck geht beim Leistungsplus allerdin...",
+    "url": "https://www.pcgameshardware.de/The-Legend-of-Zelda-Tears-of-the-Kingdom-Spiel-67721/News/C-Port-TotK-Recomp-0-6-0-DLSS-FSR-3-Frame-Generation-1563637/",
+    "image": "https://www.pcgameshardware.de/screenshots/970x546/2027/01/Zelda-PCGH-4K-pcgh.jpg",
+    "source": "PCGH"
+  },
+  {
+    "title": "RTX 5080 OC vs. RTX 5090 - Extrem-Tuning im Test: Das und mehr in PCGH 02/27",
+    "date": "2027-01-01",
+    "category": "Hardware",
+    "description": "Die PCGH 02/2027 vergleicht eine übertaktete RTX 5080 mit einer RTX 5090. Außerdem: Zen 6 plus DDR6 unter der Lupe, drei Gaming-Beamer sowie zwei Mäuse, ein Luxus-Controller und ein Headset im PCGH-Check. Das und mehr...",
+    "url": "https://www.pcgameshardware.de/PC-Games-Hardware-Brands-18366/Specials/PCGH-02-2027-Magazin-316-DVD-Download-PDF-1563095/",
+    "image": "https://www.pcgameshardware.de/screenshots/970x546/2026/12/Abobanner_2024_Artikel-pcgh.jpg",
+    "source": "PCGH"
   },
   {
     "title": "Hoffnung in der Speicherkrise: SSD-Speicher soll bereits Anfang 2027 wieder günstiger werden",
@@ -72,6 +189,60 @@
     "source": "HardwareLuxx"
   },
   {
+    "title": "Mechrevo's Next X3D Gaming Laptop Could Feature AMD's Unreleased Ryzen 7 9800HX3D",
+    "date": "2027-01-01",
+    "category": "Hardware",
+    "description": "Continuing its recent run of CES 2027 teases, Mechrevo has hinted at a new Jiaolong 16 Pro gaming laptop, and this is the one getting AMD's 3D V-Cache. The poster went up on December 31, and it only says the laptop ha...",
+    "url": "https://www.techpowerup.com/356318/mechrevos-next-x3d-gaming-laptop-could-feature-amds-unreleased-ryzen-7-9800hx3d",
+    "image": "https://www.techpowerup.com/img/361utOO9FFipcL8i.jpg",
+    "source": "TechPowerUp"
+  },
+  {
+    "title": "Your New Gaming PC Needs an OS, and Windows 11 Pro Is Only $9.97",
+    "date": "2027-01-01",
+    "category": "Hardware",
+    "description": "A gaming PC isn't ready to play until it has an operating system, and that license comes after the budget has already gone to the GPU, CPU, and case. To get the build running for less, consider a Microsoft Windows 11...",
+    "url": "https://www.techpowerup.com/355998/your-new-gaming-pc-needs-an-os-and-windows-11-pro-is-only-usd-9-97",
+    "image": "https://www.techpowerup.com/img/KMGT3dU7395tPhAW.jpg",
+    "source": "TechPowerUp"
+  },
+  {
+    "title": "ASUS Teases a New Triple-Fan Graphics Card for CES 2027",
+    "date": "2027-01-01",
+    "category": "Software",
+    "description": "ASUS has just hinted at a mysterious new triple-fan graphics card in its latest CES 2027 teaser. The poster went up on the ROG China Weibo account on January 1, but it only carries regular ASUS branding. ROG has its o...",
+    "url": "https://www.techpowerup.com/356316/asus-teases-a-new-triple-fan-graphics-card-for-ces-2027",
+    "image": "https://www.techpowerup.com/img/3NAycteRka9dqCQ7.jpg",
+    "source": "TechPowerUp"
+  },
+  {
+    "title": "Free Oblivion Remake \"Skyblivion\" Arrives March 20",
+    "date": "2027-01-01",
+    "category": "Hardware",
+    "description": "The Elder Scrolls IV: Oblivion turns 21 on March 20, and that's the day Skyblivion comes out. The volunteer team at TESRenewal revealed the date on December 31, along with over 30 minutes of new footage. This mod rebu...",
+    "url": "https://www.techpowerup.com/356315/free-oblivion-remake-skyblivion-arrives-march-20",
+    "image": "https://www.techpowerup.com/img/3DsVkjhgiPkjjjyg.jpg",
+    "source": "TechPowerUp"
+  },
+  {
+    "title": "AMD Wants to Keep AM4 Going in 2027",
+    "date": "2027-01-01",
+    "category": "Angebote",
+    "description": "AMD's AM4 is the socket that just won't quit, and surprisingly, it looks like AMD isn't done with it yet. In a New Year Q&A with AKIBA PC Hotline, a presales representative from AMD Japan listed extended AM4 support a...",
+    "url": "https://www.techpowerup.com/356314/amd-wants-to-keep-am4-going-in-2027",
+    "image": "https://www.techpowerup.com/img/wyID0CKw3ZJuEmbp.jpg",
+    "source": "TechPowerUp"
+  },
+  {
+    "title": "Compare Up to Six AI Answers Side by Side for a One-Time $39.99",
+    "date": "2027-01-01",
+    "category": "Hardware",
+    "description": "AI models differ in what they do well, so committing to one monthly plan means giving up what the others are good at. An alternative is AskAnyModel AI Pro, a browser workspace with more than 50 AI models, including GP...",
+    "url": "https://www.techpowerup.com/355999/compare-up-to-six-ai-answers-side-by-side-for-a-one-time-usd-39-99",
+    "image": "https://www.techpowerup.com/img/dIcWH1cyn0ua8Rf6.jpg",
+    "source": "TechPowerUp"
+  },
+  {
     "title": "Microsoft Support Reportedly Used Third-Party Tool to Activate Windows 11",
     "date": "2027-01-01",
     "category": "Hardware",
@@ -135,66 +306,12 @@
     "source": "ComputerBase"
   },
   {
-    "title": "[PLUS] Tuning-Guide: Geforce RTX 5080 im Griff - Mehr Fps, weniger Lärm, höhere Effizienz",
-    "date": "2026-12-31",
-    "category": "Hardware",
-    "description": "PCGH Plus: Ganzer Generationssprung, halber Leistungshüpfer - das ist Nvidias Geforce RTX 5080. Wie viel Tuning lässt sie zu? Gelingt der Satz über die Zehn-Prozent-Hürde? Bühne frei, jetzt spricht sie für sich selbst...",
-    "url": "https://www.pcgameshardware.de/Geforce-RTX-5080-Grafikkarte-281030/Specials/Tuning-Geforce-RTX-5080-im-Griff-1469747/",
-    "image": "https://www.pcgameshardware.de/screenshots/970x546/2025/04/aufmacher_tuning_geforce_RTX2080-pcgh.jpg",
-    "source": "PCGH"
-  },
-  {
-    "title": "RTX 5080 OC vs. RTX 5090 - Extrem-Tuning im Test: Das und mehr in PCGH 02/27",
-    "date": "2026-12-31",
-    "category": "Hardware",
-    "description": "Die PCGH 02/2027 vergleicht eine übertaktete RTX 5080 mit einer RTX 5090. Außerdem: Zen 6 plus DDR6 unter der Lupe, drei Gaming-Beamer sowie zwei Mäuse, ein Luxus-Controller und ein Headset im PCGH-Check. Das und mehr...",
-    "url": "https://www.pcgameshardware.de/PC-Games-Hardware-Brands-18366/Specials/PCGH-02-2027-Magazin-316-DVD-Download-PDF-1563095/",
-    "image": "https://www.pcgameshardware.de/screenshots/970x546/2026/12/Abobanner_2024_Artikel-pcgh.jpg",
-    "source": "PCGH"
-  },
-  {
-    "title": "Asus Crosshair 2006: AM5-Mainboard mit Retro-Styling im aktuellen PCGH-Test-Parcours",
-    "date": "2026-12-31",
-    "category": "Hardware",
-    "description": "Zur Feier von 20 Jahren Republic of Gamers hat Asus das „Crosshair 2006“ auf den Markt gebracht, ein topaktuelles X870E-Mainboard für AMD Ryzen 9000, aber im Stil der ersten ROG-Platine von 2006. PCGH prüft, was hinte...",
-    "url": "https://www.pcgameshardware.de/Mainboard-Hardware-154107/Tests/Asus-Crosshair-2006-X870E-Review-1562796/",
-    "image": "https://www.pcgameshardware.de/screenshots/970x546/2026/12/MSI_X870EAce-pcgh.jpg",
-    "source": "PCGH"
-  },
-  {
-    "title": "Geforce-Grafikkarten: Modder schalten bis zu 71 Prozent mehr CUDA-Kerne frei",
-    "date": "2026-12-31",
-    "category": "Hardware",
-    "description": "Modder entdecken neue Möglichkeiten, brachliegende Hardware-Ressourcen älterer Grafikkarten zu nutzen. Die Ergebnisse fallen je nach GPU unterschiedlich aus. Allerdings gibt es technische Grenzen und einige Risiken be...",
-    "url": "https://www.pcgameshardware.de/Nvidia-Geforce-Grafikkarte-255598/News/Modder-schalten-bis-zu-71-Prozent-mehr-CUDA-Kerne-frei-1563589/",
-    "image": "https://www.pcgameshardware.de/screenshots/970x546/2026/11/NVIDIA-GeForce-im-gruenen-Studiolicht-pcgh.jpg",
-    "source": "PCGH"
-  },
-  {
-    "title": "RDNA 5: AMDs Testmuster geben sich offenbar als RX 9070 aus",
-    "date": "2026-12-31",
-    "category": "Hardware",
-    "description": "AMD erprobt den RDNA-5-Grafikprozessor Alpha Trion 2 laut einem Leak in drei Ausbaustufen. Einige der Testmuster geben sich dabei offenbar als Radeon RX 9070 aus. Über die potenzielle Leistung sagen die Benchmarks hin...",
-    "url": "https://www.pcgameshardware.de/Grafikkarten-Grafikkarte-97980/News/AMD-RDNA-5-Radeon-RX-9070-Alpha-Trion-2-Compute-Units-1563588/",
-    "image": "https://www.pcgameshardware.de/screenshots/970x546/2026/12/RDNA-5-Radeon-Aluminium-4K-pcgh.jpg",
-    "source": "PCGH"
-  },
-  {
     "title": "Colorful Preps Dual-Fan GeForce RTX 5080 Mini",
     "date": "2026-12-31",
     "category": "Hardware",
     "description": "It's not often you see a truly high-end GPU get a compact version, but apparently, that's what's coming for the GeForce RTX 5080. Videocardz reports that Colorful is working on a GeForce RTX 5080 Mini, which would sit...",
     "url": "https://www.techpowerup.com/356302/colorful-preps-dual-fan-geforce-rtx-5080-mini",
     "image": "https://www.techpowerup.com/img/INIQE6njEAuUJhFW.jpg",
-    "source": "TechPowerUp"
-  },
-  {
-    "title": "Your New Gaming PC Needs an OS, and Windows 11 Pro Is Only $9.97",
-    "date": "2026-12-31",
-    "category": "Hardware",
-    "description": "A gaming PC isn't ready to play until it has an operating system, and that license comes after the budget has already gone to the GPU, CPU, and case. To get the build running for less, consider a Microsoft Windows 11...",
-    "url": "https://www.techpowerup.com/355998/your-new-gaming-pc-needs-an-os-and-windows-11-pro-is-only-usd-9-97",
-    "image": "https://www.techpowerup.com/img/KMGT3dU7395tPhAW.jpg",
     "source": "TechPowerUp"
   },
   {
@@ -222,15 +339,6 @@
     "description": "Warframe has been around for over a decade, and, as you'd expect from a game that's been around that long, it has been through a number of different eras. The latest iteration of Warframe has seen damage numbers skyro...",
     "url": "https://www.techpowerup.com/356297/warframe-design-director-hints-at-weird-and-challenging-plans-in-2027",
     "image": "https://www.techpowerup.com/img/c4EXFUAi6iAZPHNv.jpg",
-    "source": "TechPowerUp"
-  },
-  {
-    "title": "Compare Up to Six AI Answers Side by Side for a One-Time $39.99",
-    "date": "2026-12-31",
-    "category": "Hardware",
-    "description": "AI models differ in what they do well, so committing to one monthly plan means giving up what the others are good at. An alternative is AskAnyModel AI Pro, a browser workspace with more than 50 AI models, including GP...",
-    "url": "https://www.techpowerup.com/355999/compare-up-to-six-ai-answers-side-by-side-for-a-one-time-usd-39-99",
-    "image": "https://www.techpowerup.com/img/dIcWH1cyn0ua8Rf6.jpg",
     "source": "TechPowerUp"
   },
   {
@@ -340,113 +448,5 @@
     "url": "https://www.computerbase.de/news/prozessoren/core-ultra-9-4990-k-x-bfc-fake-screenshots-aber-vorserienmodelle-unterwegs.101034/",
     "image": null,
     "source": "ComputerBase"
-  },
-  {
-    "title": "Ampere-Comeback: Die GeForce RTX 3070 Ti 8 GB ist auch in Deutschland zurück",
-    "date": "2026-12-30",
-    "category": "Hardware",
-    "description": "Die GeForce RTX 3070 Ti (Test) ist zurück in Deutschland. Nachdem mehrere OEMs die ursprünglich im Jahr 2021 vorgestellte Ampere-Grafikkarte zuletzt erneut ins Portfolio aufgenommen hatten und erste Händler Ware in As...",
-    "url": "https://www.computerbase.de/news/grafikkarten/ampere-comeback-die-geforce-rtx-3070-ti-8-gb-ist-auch-in-deutschland-zurueck.101033/",
-    "image": null,
-    "source": "ComputerBase"
-  },
-  {
-    "title": "Cubi NUC AI+ (3MG) im Test: MSIs derzeit stärkster kubischer Mini-PC",
-    "date": "2026-12-30",
-    "category": "Software",
-    "description": "Nach dem MSI Cubi NUC AI (1UMG) (Test) mit Core Ultra 100 „Meteor Lake“ haben wir uns jetzt das aktuelle Modell Cubi NUC AI+ (3MG) mit Core Ultra 300 „Panther Lake“ angesehen. Dessen Topmodell mit Core Ultra 9 386H kl...",
-    "url": "https://www.computerbase.de/artikel/pc-systeme/msi-cubi-nuc-ai-3mg-mini-pc-test.100807/",
-    "image": null,
-    "source": "ComputerBase"
-  },
-  {
-    "title": "Für mehr RAM: SK Hynix kauft für 6,53 Mrd. Euro DUV-System bei ASML ein",
-    "date": "2026-12-30",
-    "category": "Industrie",
-    "description": "SK Hynix hat zum Jahresende per Börsenmeldung bekannt gegeben, noch einen milliardenschweren Einkauf bei ASML in die Wege geleitet zu haben. Dabei geht es dieses Mal um DUV-Lithografiesysteme, die trotz des medialen F...",
-    "url": "https://www.computerbase.de/news/wirtschaft/fuer-mehr-ram-sk-hynix-kauft-fuer-6-53-mrd-euro-duv-system-bei-asml-ein.101031/",
-    "image": null,
-    "source": "ComputerBase"
-  },
-  {
-    "title": "Linux kann es besser: MacBook Pro hält ohne macOS im Leerlauf doppelt so lange durch",
-    "date": "2026-12-30",
-    "category": "Hardware",
-    "description": "Apple entwickelt die Prozessoren seiner Macs ebenso selbst wie das Betriebssystem macOS. Unter Linux benötigt ein MacBook Pro mit M4 Max im Leerlauf jedoch deutlich weniger Energie, wie Messungen eines Entwicklers des...",
-    "url": "https://www.computerbase.de/news/betriebssysteme/linux-kann-es-besser-macbook-pro-haelt-ohne-macos-im-leerlauf-doppelt-so-lange-durch.101028/",
-    "image": null,
-    "source": "ComputerBase"
-  },
-  {
-    "title": "Dateiversionverlauf: In Windows integriertes Backup ist seit Monaten kaputt",
-    "date": "2026-12-30",
-    "category": "Software",
-    "description": "Eigentlich hat Microsoft schon im September einen Patch für den Dateiversionsverlauf in Windows gebracht. User haben weiter Probleme. (Windows 11, Microsoft)",
-    "url": "https://www.golem.de/news/dateiversionverlauf-in-windows-integriertes-backup-ist-seit-monaten-kaputt-2612-216826.html",
-    "image": "https://www.golem.de/2612/216826-616345-616343_rc.jpg",
-    "source": "Golem"
-  },
-  {
-    "title": "Bis zu 71 % mehr Shader: Ältere GeForce-Grafikkarten profitieren von Freischaltung",
-    "date": "2026-12-30",
-    "category": "Hardware",
-    "description": "Nachdem es ersten Nutzern gelungen ist, deaktivierte Funktionseinheiten auf Grafikkarten der GeForce-RTX-40-Serie freizuschalten, häufen sich inzwischen auch die Erfolgsmeldungen für ältere GPU-Generationen.",
-    "url": "https://www.hardwareluxx.de/index.php/news/hardware/grafikkarten/71439-bis-zu-71-mehr-shader-aeltere-geforce-grafikkarten-profitieren-von-freischaltung.html",
-    "image": "https://www.hardwareluxx.de/images/cdn02/uploads/2025/Mar/catchy_sensor_fh/nvidia-gn22-gpu_680px.jpeg",
-    "source": "HardwareLuxx"
-  },
-  {
-    "title": "Nova Lake-S in CPU-Z: Core Ultra 9 4990X BFC im Single- und Multi-Threaded-Benchmarkvergleich",
-    "date": "2026-12-30",
-    "category": "Hardware",
-    "description": "Wenige Tage vor der CES 2027 ist ein weiteres Benchmark-Ergebnis des vermeintlichen Spitzenmodells der kommenden Nova-Lake-S-Generation von Intel aufgetaucht.",
-    "url": "https://www.hardwareluxx.de/index.php/news/hardware/prozessoren/71438-nova-lake-s-in-cpu-z-core-ultra-9-4990x-bfc-im-single-und-multi-threaded-benchmarkvergleich.html",
-    "image": "https://www.hardwareluxx.de/tmpl/android-chrome-192x192.png",
-    "source": "HardwareLuxx"
-  },
-  {
-    "title": "96 GB Grafikspeicher: Moore Threads stellt die MTT S180 für Gaming und KI vor",
-    "date": "2026-12-30",
-    "category": "Hardware",
-    "description": "Im Rahmen der MUSA Developer Conference 2026 in Peking hat, wie vor einigen Tagen angekündigt, der chinesische GPU-Entwickler Moore Threads mit der MTT S180 seine neueste Grafikkartengeneration vorgestellt.",
-    "url": "https://www.hardwareluxx.de/index.php/news/hardware/grafikkarten/71429-96-gb-grafikspeicher-moore-threads-stellt-die-mtt-s180-fuer-gaming-und-ki-vor.html",
-    "image": "https://www.hardwareluxx.de/images/cdn02/uploads/2026/Dec/well_waterloop_pm/mtt_s180_1_680px.jpeg",
-    "source": "HardwareLuxx"
-  },
-  {
-    "title": "AMD's 22-Core \"Medusa Point\" APU Could Show Up in a Mechrevo Laptop at CES",
-    "date": "2026-12-30",
-    "category": "Hardware",
-    "description": "Mechrevo's latest CES 2027 teaser features Medusa, the mythical Greek monster, so it isn't too hard to guess which chip it's about. The Chinese laptop brand put out a poster on December 30 with the snake-haired figure...",
-    "url": "https://www.techpowerup.com/356278/amds-22-core-medusa-point-apu-could-show-up-in-a-mechrevo-laptop-at-ces",
-    "image": "https://www.techpowerup.com/img/mHEEmXKi7GpDkESD.jpg",
-    "source": "TechPowerUp"
-  },
-  {
-    "title": "Modder Rebuilds the First GTA in 3D With Cars From GTA 3 and Bikes From Vice City",
-    "date": "2026-12-30",
-    "category": "Hardware",
-    "description": "The modding scene has been hyper-focused on GTA 6 lately, as we have extensively covered; however, one modder went all the way back to where it all started. Indah Solagracia Arie Tiranda has turned the original 1997 G...",
-    "url": "https://www.techpowerup.com/356277/modder-rebuilds-the-first-gta-in-3d-with-cars-from-gta-3-and-bikes-from-vice-city",
-    "image": "https://www.techpowerup.com/img/MNCqS1BkqeGZzRYW.jpg",
-    "source": "TechPowerUp"
-  },
-  {
-    "title": "Warhammer 40,000: Dark Heresy Delayed for Further Polish and Potential Multi-Platform Launch",
-    "date": "2026-12-30",
-    "category": "Markt",
-    "description": "Warhammer 40,000: Dark Heresy is an upcoming CRPG from Owlcat Games, the same studio behind the upcoming The Expanse: Osiris Reborn. Dark Heresy was originally meant to launch on January 28, 2027, but that launch has...",
-    "url": "https://www.techpowerup.com/356274/warhammer-40-000-dark-heresy-delayed-for-further-polish-and-potential-multi-platform-launch",
-    "image": "https://www.techpowerup.com/img/uYM8dGHjYrZOYTKu.jpg",
-    "source": "TechPowerUp"
-  },
-  {
-    "title": "NVIDIA GTX 1650 Gets Its Disabled RT and Tensor Cores Back Through a Free Tool",
-    "date": "2026-12-30",
-    "category": "Hardware",
-    "description": "The humble GTX 1650 was never meant for ray tracing or DLSS, at least not officially. It could still run them, but not at any useable frame rate because it lacks dedicated RT and Tensor cores. However, one owner's car...",
-    "url": "https://www.techpowerup.com/356276/nvidia-gtx-1650-gets-its-disabled-rt-and-tensor-cores-back-through-a-free-tool",
-    "image": "https://www.techpowerup.com/img/yABUEDJHwI5DR2gm.jpg",
-    "source": "TechPowerUp"
   }
 ]
